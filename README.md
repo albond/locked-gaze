@@ -1,112 +1,154 @@
 <p align="center">
-  <img src="Resources/AppIcon.png" alt="Locked Gaze app icon" width="160">
+  <img src="Resources/AppIcon.png" alt="Locked Gaze app icon" width="150">
 </p>
 
 <h1 align="center">Locked Gaze</h1>
 <p align="center"><strong>Keep your eyes on the conversation.</strong><br>Eye-contact correction for your Mac. Private by design.</p>
 
 <p align="center">
-  <a href="https://apps.apple.com/app/id6814174298"><img src="https://tools.applemediaservices.com/api/badges/download-on-the-mac-app-store/black/en-us?size=250x83" alt="Download on the Mac App Store" height="50"></a>
+  <a href="https://apps.apple.com/app/id6814174298">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://tools.applemediaservices.com/api/badges/download-on-the-mac-app-store/white/en-us?size=250x83">
+      <img src="https://tools.applemediaservices.com/api/badges/download-on-the-mac-app-store/black/en-us?size=250x83" alt="Download on the Mac App Store" height="50">
+    </picture>
+  </a>
 </p>
-<p align="center">Free. No subscriptions. No hidden payments.</p>
+<p align="center"><sub>Free. No subscriptions. No hidden payments.</sub></p>
 
 <p align="center">
-  <a href="LICENSE"><img src="https://img.shields.io/badge/Source_license-MIT-blue?style=flat-square" alt="Source code license: MIT"></a>
+  <a href="LICENSE"><img src="https://img.shields.io/badge/License-AGPL--3.0--only-blue?style=flat-square" alt="License: AGPL-3.0-only"></a>
   <a href="#download-for-mac"><img src="https://img.shields.io/badge/macOS-14%2B-000?logo=apple&amp;logoColor=white&amp;style=flat-square" alt="macOS 14 or later"></a>
   <a href="#download-for-mac"><img src="https://img.shields.io/badge/Apple_Silicon-M2_or_newer-555?logo=apple&amp;logoColor=white&amp;style=flat-square" alt="Apple Silicon M2 or newer; see requirements"></a>
   <a href="https://developer.apple.com/documentation/swiftui"><img src="https://img.shields.io/badge/SwiftUI-%2B%20AppKit-1F6FEB?style=flat-square" alt="SwiftUI and AppKit"></a>
   <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/Source-1.2.0-E57B4F?style=flat-square" alt="Source version 1.2.0 — see what's new"></a>
 </p>
-
 <p align="center">
   <a href="#your-conversation-your-mac"><img src="https://img.shields.io/badge/Processing-On--device-2EA043?style=flat-square" alt="On-device processing"></a>
-  <a href="#your-conversation-your-mac"><img src="https://img.shields.io/badge/Privacy-First-2EA043?style=flat-square" alt="Privacy first"></a>
-  <a href="#your-conversation-your-mac"><img src="https://img.shields.io/badge/Works-Offline-2EA043?style=flat-square" alt="Offline gaze correction"></a>
+  <a href="#your-conversation-your-mac"><img src="https://img.shields.io/badge/Works-Offline-2EA043?style=flat-square" alt="Works offline"></a>
+  <a href="#your-conversation-your-mac"><img src="https://img.shields.io/badge/Recording-None-2EA043?style=flat-square" alt="No recording"></a>
   <a href="https://github.com/albond/locked-gaze"><img src="https://img.shields.io/github/stars/albond/locked-gaze?style=flat-square" alt="Star Locked Gaze on GitHub"></a>
-  <a href="#support-the-project"><img src="https://img.shields.io/badge/Donate-USDC%20%E2%80%A2%20USDT%20%E2%80%A2%20EURC-7B3FE4?logo=ethereum&amp;logoColor=white&amp;style=flat-square" alt="Donate USDC, USDT, or EURC"></a>
+  <a href="#support-the-project"><img src="https://img.shields.io/badge/Tip_jar-BTC%20%E2%80%A2%20ETH%20%E2%80%A2%20USDC%20%E2%80%A2%20USDT%20%E2%80%A2%20EURC-E57B4F?style=flat-square" alt="Tip jar: BTC, ETH, USDC, USDT, or EURC"></a>
 </p>
 
 <p align="center">
-  <a href="#a-small-app-with-a-clear-purpose">Features</a> · <a href="#your-conversation-your-mac">Privacy</a> · <a href="#three-simple-steps">How it works</a> · <a href="#download-for-mac">Download</a> · <a href="CHANGELOG.md">What's New</a> · <a href="https://github.com/albond/locked-gaze">Star on GitHub</a> · <a href="#support-the-project">Donate</a>
+  <a href="#three-modes-one-camera">How it works</a> · <a href="#your-conversation-your-mac">Privacy</a> · <a href="#one-click-from-control-center">Control Center</a> · <a href="#web-meetings-on-managed-macs">Browser</a> · <a href="#download-for-mac">Download</a> · <a href="CHANGELOG.md">What's New</a> · <a href="#support-the-project">Tip jar</a>
 </p>
 
 Reading notes, following a presentation, or watching the person on screen can pull your gaze away from the camera. Locked Gaze helps bring it back, so you can focus on what you want to say.
 
-*Real screenshots of Locked Gaze. The camera shows a sample video.*
-
-![Preview window: in the original camera view on the left she looks down; in the Locked Gaze view on the right she looks at the camera.](Resources/Screenshots/01-preview.jpg)
+<p align="center">
+  <picture><source media="(prefers-color-scheme: dark)" srcset="Resources/Screenshots/readme/night/01-preview.jpg"><img width="92%" src="Resources/Screenshots/readme/01-preview.jpg" alt="Preview window: in the original camera view on the left she looks down; in the Locked Gaze view on the right she looks at the camera."></picture>
+</p>
+<p align="center"><sub>Preview shows your camera and the corrected view side by side before a call. The camera shows a sample video; the dark-mode pictures are redrawn from real screenshots.</sub></p>
 
 ## Your conversation, your Mac
 
-Your camera frames stay on your Mac. Eye-contact correction runs entirely on your device, without uploading video for processing. Locked Gaze does not record your camera feed.
+<table>
+  <tr>
+    <td align="center" width="33%" valign="top"><br><img src="Resources/Stickers/on-device.svg" width="72" alt=""><br><strong>On your device</strong><br><sub>Eye-contact correction runs entirely on your Mac. Video is never uploaded for processing.</sub><br><br></td>
+    <td align="center" width="33%" valign="top"><br><img src="Resources/Stickers/offline.svg" width="72" alt=""><br><strong>Offline</strong><br><sub>No account, no network access, no analytics. Locked Gaze works the same on a plane.</sub><br><br></td>
+    <td align="center" width="33%" valign="top"><br><img src="Resources/Stickers/nothing-recorded.svg" width="72" alt=""><br><strong>Nothing recorded</strong><br><sub>Your camera frames stay on your Mac. Locked Gaze does not record your camera feed.</sub><br><br></td>
+  </tr>
+</table>
 
-## A small app with a clear purpose
+## Three modes, one camera
 
-- **Eye contact, with less effort.** Gaze correction designed for conversations, presentations, and interviews.
-- **A home in your menu bar.** Switch between Off, Pass-through, and Locked Gaze whenever you like.
-- **Pass-through when you need it.** Keep the Locked Gaze camera in a call and send your original video, with no camera switch.
-- **One click from Control Center or the desktop.** On macOS 26 or later, add the Locked Gaze, Pass-through, and Locked Gaze Off controls side by side, add Mode and Camera for a panel with a three-way switch and your cameras, or put the Locked Gaze widget on your desktop.
-- **See it before your call.** Preview shows your camera and the corrected view side by side, without starting a meeting. Nothing is recorded.
-- **Your choice of camera.** Select a webcam or use your iPhone through Continuity Camera.
-- **A camera you can select.** Choose **Locked Gaze** in video apps that support macOS virtual cameras.
-- **Web meetings on managed Macs.** If your organization blocks camera extensions, Browser mode adds **Locked Gaze Camera** to Google Meet, Microsoft Teams, Zoom, Webex, Jitsi, Whereby, Slack, Discord and Preply in Safari or Chrome, and any other site you turn on from the extension button. Video goes from Locked Gaze to your browser on your Mac only.
-- **Made for Apple Silicon.** Local processing built around your Mac.
+<picture><source media="(prefers-color-scheme: dark)" srcset="Resources/Screenshots/readme/night/02-menu.jpg"><img align="right" width="50%" hspace="12" src="Resources/Screenshots/readme/02-menu.jpg" alt="The Locked Gaze menu in the menu bar: Off, Pass-through and Locked Gaze, then Source Camera and Preview."></picture>
 
-## Three simple steps
+Choose **Locked Gaze** once as the camera in your video app, then switch from the menu bar whenever you like.
 
-After granting camera access and enabling the camera extension:
+- **Locked Gaze** brings your gaze back toward the camera.
+- **Pass-through** sends your original video, with no camera switch in the call.
+- **Off** stops the camera.
 
-1. Keep **Automatic (System Preferred)** selected, or choose your source camera in Locked Gaze.
-2. Choose **Locked Gaze** in the menu bar.
-3. Select **Locked Gaze** as the camera in your video app.
+Pick a webcam as the source, or use your iPhone through Continuity Camera. **Preview** shows both views before a call; nothing is recorded.
 
-Choose **Pass-through** to send your original video without leaving the Locked Gaze camera, or **Off** to stop the camera.
-
-![The Locked Gaze menu in the menu bar: Off, Pass-through and Locked Gaze, then Source Camera and Preview.](Resources/Screenshots/02-menu.jpg)
+<br clear="all">
 
 ## One click from Control Center
 
-On **macOS 26 or later**, add the **Locked Gaze**, **Pass-through**, and **Locked Gaze Off** controls to Control Center and place them side by side: the lit control shows the current mode, and clicking another one switches to it. **Mode and Camera** opens a panel with a three-way switch and the list of source cameras. The **Locked Gaze** desktop widget offers the same three-way switch in light, dark, tinted, and clear styles. You can also keep using the menu bar.
+<picture><source media="(prefers-color-scheme: dark)" srcset="Resources/Screenshots/readme/night/03-control-center.jpg"><img align="left" width="46%" hspace="12" src="Resources/Screenshots/readme/03-control-center.jpg" alt="Control Center with the Off, Pass-through and Locked Gaze controls and the Mode and Camera button, next to its panel with the mode switch and source cameras."></picture>
 
-![Control Center with the Off, Pass-through and Locked Gaze controls and the Mode and Camera button, next to its panel with the mode switch and source cameras.](Resources/Screenshots/03-control-center.jpg)
+On **macOS 26 or later**, add the **Locked Gaze**, **Pass-through** and **Locked Gaze Off** controls side by side: the lit control shows the current mode, and clicking another one switches to it.
 
-![The Locked Gaze widget on the desktop, next to the Calendar widgets, showing On with the Locked Gaze position selected.](Resources/Screenshots/04-widget.jpg)
+**Mode and Camera** opens a panel with a three-way switch and the list of source cameras.
+
+<br clear="all">
+
+## A switch on your desktop
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="Resources/Screenshots/readme/night/04-widget.jpg"><img align="right" width="50%" hspace="12" src="Resources/Screenshots/readme/04-widget.jpg" alt="The Locked Gaze widget on the desktop, next to the Calendar widgets, showing On with the Locked Gaze position selected."></picture>
+
+The **Locked Gaze** widget shows the current mode and changes it in one click. It comes in light, dark, tinted and clear styles.
+
+You can also keep using the menu bar.
+
+<br clear="all">
+
+## Web meetings on managed Macs
+
+If your organization blocks camera extensions, Browser mode adds **Locked Gaze Camera** to web meetings in Safari or Chrome: Google Meet, Microsoft Teams, Zoom, Webex, Jitsi, Whereby, Slack, Discord and Preply, and any other site you turn on from the extension button. Video goes from Locked Gaze straight to your browser on your Mac; nothing is sent online.
 
 ## Download for Mac
 
-Locked Gaze is available **free on the Mac App Store**. Download the ready-to-use app with everything needed for on-device gaze correction included.
+<p align="center">
+  <a href="https://apps.apple.com/app/id6814174298">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="https://tools.applemediaservices.com/api/badges/download-on-the-mac-app-store/white/en-us?size=250x83">
+      <img src="https://tools.applemediaservices.com/api/badges/download-on-the-mac-app-store/black/en-us?size=250x83" alt="Download on the Mac App Store" height="44">
+    </picture>
+  </a>
+</p>
 
-[Download Locked Gaze on the Mac App Store](https://apps.apple.com/app/id6814174298)
-
-[What's new in 1.2.0](CHANGELOG.md#120): Browser mode for web meetings in Safari and Chrome on Macs that block the Locked Gaze camera. The source version badge refers to this repository; the App Store page shows the version currently available to download.
-
-[Follow Locked Gaze on GitHub](https://github.com/albond/locked-gaze) and give it a star to bookmark the project. The source edition includes the native application and model interface specifications. Model weights are not included; building a working gaze-correction app requires compatible models supplied separately.
+Locked Gaze is available **free on the Mac App Store**, ready to use with everything needed for on-device gaze correction included.
 
 Requires **macOS 14 Sonoma or later** and an **Apple M2 or newer chip**, including base, Pro, Max, and Ultra models. Camera access and approval of the Locked Gaze camera extension are required.
 
+[What's new in 1.2.0](CHANGELOG.md#120): Browser mode for web meetings in Safari and Chrome on Macs that block the Locked Gaze camera. The source version badge refers to this repository; the App Store page shows the version currently available to download.
+
+The source edition here includes the native application and model interface specifications. Model weights are not included; building a working gaze-correction app requires compatible models supplied separately. [Give the project a star](https://github.com/albond/locked-gaze) to follow it.
+
 ## Support the project
 
-Locked Gaze is free, with no subscriptions or hidden payments. If you find it useful, [give the project a star](https://github.com/albond/locked-gaze) or leave an optional tip to support development. Donations do not unlock features; the app is complete for everyone.
+Locked Gaze is free, with no subscriptions or hidden payments, and it stays that way. Keeping it in the Mac App Store is not free for me, though: Apple charges a yearly Apple Developer Program fee, and if it is not paid, the app disappears from the App Store for everyone. If you find Locked Gaze useful, [give the project a star](https://github.com/albond/locked-gaze) or leave an optional tip. Tips first go to that yearly fee, then to the time spent on new features. Tips do not unlock anything; the app is complete for everyone.
 
-### Tip jar
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="Resources/Donate/ethereum-dark.svg">
+    <img src="Resources/Donate/ethereum-light.svg" alt="Tip jar for Ethereum and Polygon: ETH, USDC, USDT and EURC on Ethereum, USDC and USDT on Polygon, with a QR code of the address" width="45%">
+  </picture>
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="Resources/Donate/bitcoin-dark.svg">
+    <img src="Resources/Donate/bitcoin-light.svg" alt="Tip jar for Bitcoin, with a QR code of the address" width="45%">
+  </picture>
+</p>
 
-Support Locked Gaze with an optional donation:
+**Ethereum and Polygon**: ETH, USDC, USDT, EURC on Ethereum; USDC, USDT on Polygon
 
 ```text
 0xF734F20bFeB7ddb3f0519ADAfbBa056939c9C261
 ```
 
-| Network | Accepted tokens |
-| --- | --- |
-| Polygon | USDC · USDT |
-| Ethereum mainnet | USDC · USDT · EURC |
+**Bitcoin**: BTC
 
-Choose one of these networks in your wallet and verify the recipient address before sending. Network fees are separate from the donation.
+```text
+bc1qshpa2d4hn2femkhkct72zsh2h9p0mc4lnmethu
+```
+
+Choose one of these networks in your wallet and check the recipient address before sending. Network fees are separate from the tip.
 
 Thank you for helping keep Locked Gaze simple, private, and free.
 
+## License and authorship
+
+Copyright (C) 2026 albond.
+
+Locked Gaze is free software: you can redistribute it and modify it under the terms of the [GNU Affero General Public License, version 3](LICENSE) (AGPL-3.0-only), as published by the Free Software Foundation. It comes with no warranty. You may use it in free or paid products, but anyone who shares a changed version, or lets people use it over a network, must publish its complete source code under the same license. Code released up to version 1.2.0 remains available under MIT; see [licensing and third-party notices](THIRD_PARTY_NOTICES.md).
+
+The app's design, ideas and algorithms are mine as well: how it corrects gaze, switches modes and keeps your camera private, and the features that follow. If your work builds on them, please credit *Locked Gaze by albond* and link to this repository.
+
 ## Project information
 
-Original application source code and documentation are licensed under [MIT](LICENSE). Model weights and separately licensed third-party components are outside that grant; see [third-party notices](THIRD_PARTY_NOTICES.md).
+This repository holds the source code of the app, its documentation and its policies. Model weights are not included, and third-party components keep their own licenses; see [licensing and third-party notices](THIRD_PARTY_NOTICES.md).
 
 [Model interfaces](Models/README.md) · [Privacy policy](PRIVACY.md) · [Security](SECURITY.md) · [Contributing](CONTRIBUTING.md) · [Code of conduct](CODE_OF_CONDUCT.md)

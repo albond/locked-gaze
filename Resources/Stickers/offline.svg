@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="120" height="120" viewBox="0 0 120 120" role="img"
+  aria-label="Offline">
+  <title>Offline</title>
+  <defs>
+    <linearGradient id="peach" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#F8B48F"/>
+      <stop offset="1" stop-color="#E57B4F"/>
+    </linearGradient>
+    <filter id="lift" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="3" stdDeviation="3.5" flood-color="#3A2620" flood-opacity="0.28"/>
+    </filter>
+  </defs>
+  <circle cx="60" cy="58" r="50" fill="#FFFFFF" filter="url(#lift)"/>
+  <circle cx="60" cy="58" r="45" fill="url(#peach)"/>
+  <circle cx="92" cy="90" r="15" fill="#8CCBE0" stroke="#FFFFFF" stroke-width="4"/>
+  <circle cx="87" cy="89" r="2.2" fill="#FFFFFF"/><circle cx="93" cy="89" r="2.2" fill="#FFFFFF"/>
+  <circle cx="99" cy="89" r="2.2" fill="#FFFFFF"/>
+  <g transform="translate(0 -2)">
+      <path d="M60 30 C63 30 65 33 65 37 V52 L88 64 V71 L65 64 V79 L72 85 V90 L60 86 L48 90 V85 L55 79 V64
+               L32 71 V64 L55 52 V37 C55 33 57 30 60 30 Z" fill="#FFFFFF"/>
+  </g>
+</svg>

@@ -25,8 +25,11 @@ hardware or macOS versions that you have not tested.
 
 Use English for code, documentation, and interface text. Preserve applicable
 copyright notices. Only contribute material you have the right to submit.
-Contributions to MIT-covered code are provided under the project's
-[MIT License](LICENSE). Third-party material must retain its own license.
+Contributions are licensed under the project's
+[AGPL-3.0-only](LICENSE) license. By submitting one, you also grant albond a
+perpetual, worldwide, non-exclusive, royalty-free right to distribute your
+contribution under other terms, including in the Mac App Store edition of
+Locked Gaze. Third-party material must retain its own license.
 
 Do not include model weights, compiled models, personal camera frames,
 credentials, or signing material in a pull request.

@@ -2,15 +2,30 @@
 
 ## Project code
 
-Original Locked Gaze source code and accompanying documentation are provided
-under the [MIT License](LICENSE), copyright 2026 albond, except where a file
-or directory states different terms. Retain the copyright and permission
-notice when redistributing MIT-covered material.
+Copyright (C) 2026 albond. Original Locked Gaze source code and accompanying
+documentation are licensed under the
+[GNU Affero General Public License, version 3 only](LICENSE) (AGPL-3.0-only),
+except where a file or directory states different terms.
 
-Model weights, compiled models, and model packages are not covered by this
-MIT grant. Any separately supplied model artifacts require their own applicable
-terms. The source-code license does not grant rights to third-party models,
-datasets, trademarks, or services.
+In short: you may use, study, modify and share this code in free or paid
+products, as long as you keep the copyright notices and credit albond, and you
+release the complete source of your version under the AGPL-3.0, including when
+people use it over a network. This summary does not replace the license text.
+
+### Earlier releases
+
+Locked Gaze 1.2.0 and earlier were published under the MIT License. Code as
+published in those releases remains available under the MIT License; the last
+MIT-licensed state of the public repository is commit
+[`274f4e4`](https://github.com/albond/locked-gaze/tree/274f4e4744fc30005f471c44f626dbcc4ccdc5aa).
+Every change made after version 1.2.0 is licensed only under AGPL-3.0-only.
+
+### Models
+
+Model weights, compiled models, and model packages are not covered by the
+source-code license. Any separately supplied model artifacts require their own
+applicable terms. The source-code license does not grant rights to third-party
+models, datasets, trademarks, or services.
 
 ## OpenCV
 
@@ -25,7 +40,7 @@ The full license is preserved in [OpenCV-LICENSE.txt](LICENSES/OpenCV-LICENSE.tx
 The OpenCV build links its Carotene / Tegra HAL implementation. Applicable
 BSD-style copyright and license headers are reproduced in
 [Carotene-NOTICES.txt](LICENSES/Carotene-NOTICES.txt). This component retains
-its own terms and is not relicensed under the project's MIT license.
+its own terms and is not relicensed under the project's AGPL-3.0-only license.
 
 ## Apple frameworks
 
