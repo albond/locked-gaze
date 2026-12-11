@@ -1,6 +1,6 @@
 # Privacy policy
 
-Effective date: November 23, 2026
+Effective date: December 11, 2026
 
 Product: Locked Gaze
 
@@ -12,9 +12,29 @@ Contact: [albond.dev@proton.me](mailto:albond.dev@proton.me)
 
 Locked Gaze uses the camera you select to correct eye contact on your Mac.
 Frames are processed locally and passed through temporary memory buffers to
-the Locked Gaze virtual camera. The application does not record your camera
-feed or upload frames for processing. It does not require an account and
-does not include advertising, analytics, or a third-party telemetry service.
+the Locked Gaze virtual camera. The application does not save your camera feed
+or upload frames for processing; your Away avatar, described below, is made at
+your request and kept only in memory. It does not require an
+account and does not include advertising, analytics, or a third-party telemetry
+service.
+
+## Away avatar
+
+When you choose Away, Locked Gaze asks you to look at a dot on the screen and
+blink once, and keeps two pictures from your camera: one with your eyes open
+and one with them closed. It makes your avatar from them on your Mac. The
+pictures and the avatar stay in memory, are never written to disk or sent
+anywhere, and are gone when you quit Locked Gaze or make a new avatar.
+While you use Away, the virtual camera sends this avatar instead of your live
+camera, and applications receiving it may transmit or record it like any other
+video. To decide whether to remind you to mute, Locked Gaze checks whether any
+microphone on your Mac is in use; it does not access or listen to microphones.
+
+While Away is on, and only if you allow it when macOS asks, Locked Gaze also
+follows how loud the sound played by your Mac is, so that your avatar can nod
+while somebody speaks in the call. It uses only the loudness, at that moment.
+The sound is never recorded, kept or sent anywhere. This needs macOS 14.2 or
+later.
 
 ## Virtual camera output
 
@@ -53,6 +73,8 @@ after app updates.
 
 Camera permission allows access to your selected camera. Camera Extension
 approval enables the virtual camera to supply output to other applications.
+Permission to capture system audio lets your Away avatar react to speech in the
+call; Away works without it.
 You control these permissions in macOS System Settings.
 
 The application stores your selected camera identifier, the selected mode when
@@ -80,8 +102,9 @@ as needed to handle the request; contact the address above about deletion.
 
 ## Your choices
 
-Deactivate Locked Gaze or quit it to stop its camera processing. Revoke
-camera permission or disable its Camera Extension in System Settings to
+Deactivate Locked Gaze or quit it to stop its camera processing; quit it to
+delete your Away avatar. Revoke camera permission or disable its Camera
+Extension in System Settings to
 remove the corresponding access. Turn off or remove the Locked Gaze browser
 extensions in Safari or Chrome at any time. You may uninstall the application
 at any time. Contact the maintainer for questions about this policy.
