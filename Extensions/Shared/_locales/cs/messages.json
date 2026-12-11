@@ -1,0 +1,32 @@
+{
+  "extensionDescription": {
+    "message": "Jen pro Macy, které blokují kameru Locked Gaze: přidá ji do webových schůzek. Jinak nechte vypnuté."
+  },
+  "buttonTurnOn": {
+    "message": "Kliknutím použijete Locked Gaze Camera na tomto webu"
+  },
+  "buttonTurnOff": {
+    "message": "Locked Gaze Camera je na tomto webu zapnutá. Kliknutím ji vypnete."
+  },
+  "buttonAlwaysOn": {
+    "message": "Locked Gaze Camera je na tomto webu zapnutá"
+  },
+  "buttonInsecure": {
+    "message": "Locked Gaze Camera funguje jen na zabezpečených webech (https)"
+  },
+  "starting": {
+    "message": "Spouštění Locked Gaze…"
+  },
+  "notRunning": {
+    "message": "Locked Gaze není spuštěno"
+  },
+  "notAvailable": {
+    "message": "Locked Gaze není k dispozici"
+  },
+  "chooseBrowser": {
+    "message": "Vyberte „Prohlížeč“ v nabídce Locked Gaze"
+  },
+  "setUpChrome": {
+    "message": "Otevřete Locked Gaze a vyberte „Nastavit Google Chrome“"
+  }
+}

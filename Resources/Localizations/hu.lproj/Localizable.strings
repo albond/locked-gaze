@@ -1,0 +1,250 @@
+/* Magyar (hu)
+   Left: the English text used in the code, do not change it. Right: the translation, edit it freely.
+   Keep %@, %lld and %d: they are replaced with a name or a number. */
+
+/* Mode names */
+"Off" = "Ki";
+"Pass-through" = "Eredeti";
+"Locked Gaze" = "Locked Gaze";
+"Away" = "Szünet";
+"Browser" = "Böngésző";
+
+/* Camera state and Dock badge */
+"Web" = "Web";
+"Starting…" = "Indítás…";
+"On" = "Be";
+"Pass" = "Ered.";
+"Stopping…" = "Leállítás…";
+
+/* Menu, alerts */
+"Source Camera" = "Forráskamera";
+"Application resources are missing." = "Az alkalmazás erőforrásai hiányoznak.";
+"Preview…" = "Előnézet…";
+"Set Up Google Chrome…" = "Google Chrome beállítása…";
+"Set Up Virtual Camera Again…" = "Virtuális kamera újbóli beállítása…";
+"Settings…" = "Beállítások…";
+"🙏 Please Rate Our App" = "🙏 Értékelje az appunkat";
+"Quit Locked Gaze" = "Kilépés a Locked Gaze appból";
+"Locked Gaze is closing." = "A Locked Gaze bezárul.";
+"This Mac blocks the Locked Gaze camera" = "Ez a Mac letiltja a Locked Gaze kamerát";
+"Use Locked Gaze in the Browser" = "A Locked Gaze használata a böngészőben";
+"Not Now" = "Most nem";
+"The virtual camera is ready. Choose Pass-through or Locked Gaze to use it in other apps." = "A virtuális kamera készen áll. Ha más appokban szeretné használni, válassza az „Eredeti” vagy a „Locked Gaze” módot.";
+"The camera did not start. Check the source camera, then choose Away again." = "A kamera nem indult el. Ellenőrizze a forráskamerát, majd válassza újra a „Szünet” módot.";
+"Your microphone is in use" = "A mikrofonja használatban van";
+"Make sure you have muted it in the call, to avoid awkward situations. Away replaces only your video." = "Győződjön meg róla, hogy a hívásban elnémította a mikrofont, különben a többiek kínos dolgokat is hallhatnak. A „Szünet” csak a videót helyettesíti, a hangot nem.";
+"Microphone" = "Mikrofon";
+"OK" = "OK";
+"This Mac blocks the Locked Gaze virtual camera, so %@ is unavailable. Choose Browser to use Locked Gaze in meetings in your web browser, or choose Set Up Virtual Camera Again in the menu after your IT administrator allows it." = "Ez a Mac letiltja a Locked Gaze virtuális kamerát, ezért a következő mód nem érhető el: „%@”. Ha a webböngészőben tartott értekezleteken szeretné használni a Locked Gaze appot, válassza a „Böngésző” módot, vagy ha a rendszergazda már engedélyezte a kamerát, válassza a menü „Virtuális kamera újbóli beállítása” parancsát.";
+"Away starts from Pass-through or Locked Gaze. Choose one of them first, then Away." = "A „Szünet” az „Eredeti” vagy a „Locked Gaze” módból indítható. Először válassza ezek egyikét, majd a „Szünet” módot.";
+"Set Up Google Chrome?" = "Beállítja a Google Chrome böngészőt?";
+"To use Locked Gaze in web meetings in Chrome (Google Meet, Microsoft Teams, Zoom and others), add the Locked Gaze extension to Chrome. In Safari, turn on Locked Gaze Camera in Safari Settings > Extensions instead. You can do this later from the menu." = "Ha a Chrome-ban tartott webes értekezleteken (Google Meet, Microsoft Teams, Zoom és mások) szeretné használni a Locked Gaze appot, adja hozzá a Locked Gaze bővítményt a Chrome-hoz. Safari esetén ehelyett kapcsolja be a Locked Gaze Camera bővítményt itt: Safari > Beállítások > Bővítmények. Ezt később is megteheti a menüből.";
+"Set Up Chrome…" = "Chrome beállítása…";
+
+/* Source Camera menu */
+"Automatic (System Preferred)" = "Automatikus (a rendszer választása)";
+"Selected Camera Unavailable" = "A kiválasztott kamera nem érhető el";
+"No Cameras Connected" = "Nincs csatlakoztatott kamera";
+
+/* Mode and Camera panel */
+"Hide Source Cameras" = "Forráskamerák elrejtése";
+"Show Source Cameras" = "Forráskamerák megjelenítése";
+"Mode" = "Mód";
+
+/* What's New, permission window, About */
+"Apple M%@ or a newer chip" = "Apple M%@ vagy újabb chip";
+"Locked Gaze requires %@. This Mac has: %@." = "A Locked Gaze követelménye: %@. Ebben a Macben lévő chip: %@.";
+"Away wherever you switch modes" = "„Szünet” mindenhol, ahol módot válthat";
+"Choose Away in the menu, the Mode and Camera panel, the widget or Control Center. If a microphone is in use, Locked Gaze reminds you to mute it in the call." = "Válassza a „Szünet” módot a menüben, a „Mód és kamera” panelen, a widgetben vagy a Vezérlőközpontban. Ha egy mikrofon használatban van, a Locked Gaze emlékezteti, hogy némítsa el a hívásban.";
+"Natural Eye Movements" = "Természetes szemmozgás";
+"Choose it in Settings: your gaze stays on the camera but now and then moves a little, as people's eyes do, just below the camera or along a line of text. Settings can also show Browser mode." = "A „Beállítások” ablakban választható: a tekintete a kamerán marad, de időnként kicsit elmozdul, ahogy az emberi szem szokott, közvetlenül a kamera alá vagy egy szövegsor mentén. A „Beállítások” ablakban a „Böngésző” mód is megjeleníthető.";
+"Kept only in memory" = "Csak a memóriában tárolódik";
+"The Away avatar is never saved and is gone when you quit Locked Gaze. During Away, your call receives it like your live video." = "A szüneti avatar soha nem kerül mentésre, és eltűnik, amikor kilép a Locked Gaze appból. A „Szünet” módban a hívás ugyanúgy kapja meg, mint az élő videót.";
+"Private by design" = "Az adatvédelem jegyében tervezve";
+"Cancel" = "Mégsem";
+"Check Again" = "Újraellenőrzés";
+"Your camera frames stay on your Mac." = "A kamera képei a Macen maradnak.";
+"Keep your eyes on the conversation." = "Tartsa a tekintetét a beszélgetésen.";
+"Version %@" = "%@ verzió";
+"On-device" = "A Macen fut";
+"Private" = "Privát";
+"Offline" = "Offline";
+"Stay present. Stay yourself." = "Legyen jelen. Maradjon önmaga.";
+"A little help with eye contact, so you can focus on the people on your screen." = "Egy kis segítség a szemkontaktushoz, hogy a képernyőn látható emberekre figyelhessen.";
+"No video uploads. No saved recordings: your Away avatar stays in memory until you quit." = "Nincs videófeltöltés. Nincsenek mentett felvételek: a szüneti avatarja a memóriában marad, amíg ki nem lép.";
+"Follow on GitHub" = "Követés a GitHubon";
+"Open github.com/albond/locked-gaze in your browser" = "A github.com/albond/locked-gaze megnyitása a böngészőben";
+"Follow Locked Gaze on GitHub" = "A Locked Gaze követése a GitHubon";
+"Made for Mac by albond" = "Macre készítette: albond";
+
+/* What's New window */
+"What's New" = "Újdonságok";
+"Locked Gaze %@" = "Locked Gaze %@";
+"Continue" = "Folytatás";
+"What's New in Locked Gaze" = "A Locked Gaze újdonságai";
+
+/* Settings */
+"Settings" = "Beállítások";
+"About" = "Névjegy";
+"Eye Movements" = "Szemmozgás";
+"Your gaze stays exactly on the camera." = "A tekintete pontosan a kamerán marad.";
+"Your gaze stays on the camera, but now and then moves a little, as people's eyes do: just below the camera, or along a line of text, then back." = "A tekintete a kamerán marad, de időnként kicsit elmozdul, ahogy az emberi szem szokott: közvetlenül a kamera alá vagy egy szövegsor mentén, majd vissza.";
+"Reading direction" = "Olvasási irány";
+"Browser Mode" = "Böngésző mód";
+"Show Browser mode" = "A „Böngésző” mód megjelenítése";
+"Always on here: your Mac's management blocks the Locked Gaze camera, so meetings in Safari or Chrome are the way to use Locked Gaze." = "Itt mindig be van kapcsolva: a Mac felügyelete letiltja a Locked Gaze kamerát, ezért a Locked Gaze csak a Safariban vagy a Chrome-ban tartott értekezleteken használható.";
+"Use Locked Gaze in meetings in Safari or Chrome, without the Locked Gaze camera. Adds Browser to the menu and the Mode and Camera panel." = "A Locked Gaze használata a Safariban vagy a Chrome-ban tartott értekezleteken, a Locked Gaze kamera nélkül. A „Böngésző” mód megjelenik a menüben és a „Mód és kamera” panelen.";
+"Changes apply right away, also during a call." = "A módosítások azonnal érvénybe lépnek, hívás közben is.";
+"Locked Gaze Settings" = "A Locked Gaze beállításai";
+
+/* Settings: choices */
+"Look Straight" = "Egyenes tekintet";
+"Left to Right" = "Balról jobbra";
+"Right to Left" = "Jobbról balra";
+
+/* Preview window */
+"Preview" = "Előnézet";
+"Original" = "Eredeti";
+"Preview frames stay on your Mac and are never saved." = "Az előnézet képei a Macen maradnak, és soha nem kerülnek mentésre.";
+"Away: calls see the avatar on the right while you are away." = "„Szünet”: a hívás résztvevői a jobb oldali avatart látják, amíg Ön távol van.";
+"Locked Gaze is off. Choose Locked Gaze to send the view on the right to calls." = "A Locked Gaze ki van kapcsolva. Ha a jobb oldali képet szeretné elküldeni a hívásokba, válassza a „Locked Gaze” módot.";
+"Locked Gaze is off. Choose Browser to send the view on the right to calls." = "A Locked Gaze ki van kapcsolva. Ha a jobb oldali képet szeretné elküldeni a hívásokba, válassza a „Böngésző” módot.";
+"Pass-through: calls receive the original view on the left." = "„Eredeti”: a hívások a bal oldali eredeti képet kapják.";
+"Calls using the Locked Gaze camera see the view on the right." = "A Locked Gaze kamerát használó hívásokban a jobb oldali kép látható.";
+"Away: calls see your avatar while your camera rests." = "„Szünet”: a hívás résztvevői az avatarját látják, amíg a kamerája pihen.";
+"Browser: meetings in your web browser that choose Locked Gaze Camera see the view on the right." = "„Böngésző”: a webböngészőben tartott értekezleteken, ahol a Locked Gaze Camera van kiválasztva, a jobb oldali kép látható.";
+"View" = "Nézet";
+"Show the corrected camera or your Away avatar on the right" = "A korrigált kamerakép vagy a szüneti avatar megjelenítése a jobb oldalon";
+"Source camera for the preview and the Locked Gaze camera" = "Az előnézet és a Locked Gaze kamera forráskamerája";
+"Locked Gaze view" = "A Locked Gaze képe";
+"Original camera view" = "A kamera eredeti képe";
+"Starting camera…" = "Kamera indítása…";
+"Preview unavailable" = "Az előnézet nem érhető el";
+"Locked Gaze Preview" = "Locked Gaze – Előnézet";
+
+/* Away */
+"Done" = "Kész";
+
+/* Away problems */
+"The Away avatar could not be created or shown (error %d)." = "A szüneti avatart nem sikerült elkészíteni vagy megjeleníteni (hiba: %d).";
+
+/* Permission windows */
+"Camera Access Required" = "Kamera-hozzáférés szükséges";
+"Camera access is restricted on this Mac. Check Screen Time, or ask your device administrator. After access is allowed, click Check Again." = "A kamera-hozzáférés korlátozva van ezen a Macen. Ellenőrizze a Képernyőidő beállításait, vagy forduljon az eszköz rendszergazdájához. A hozzáférés engedélyezése után kattintson az „Újraellenőrzés” gombra.";
+"Turn on Locked Gaze in System Settings > Privacy & Security > Camera. Then click Check Again to continue." = "Kapcsolja be a Locked Gaze appot itt: Rendszerbeállítások > Adatvédelem és biztonság > Kamera. A folytatáshoz kattintson az „Újraellenőrzés” gombra.";
+"Open Camera Extensions and turn on Locked Gaze. Then return here and click Check Again." = "Nyissa meg a Kamerabővítmények részt, és kapcsolja be a Locked Gaze appot. Ezután térjen vissza ide, és kattintson az „Újraellenőrzés” gombra.";
+"Open Camera Extensions…" = "Kamerabővítmények megnyitása…";
+"Open Privacy & Security and allow the Locked Gaze camera extension. Then return here and click Check Again." = "Nyissa meg az Adatvédelem és biztonság részt, és engedélyezze a Locked Gaze kamerabővítményt. Ezután térjen vissza ide, és kattintson az „Újraellenőrzés” gombra.";
+"Open Privacy & Security…" = "Adatvédelem és biztonság megnyitása…";
+"Camera Extension Approval Required" = "A kamerabővítményt engedélyezni kell";
+"Open System Settings…" = "Rendszerbeállítások megnyitása…";
+
+/* Camera extension */
+"Allow the Locked Gaze camera extension in System Settings, then click Check Again. On macOS 15 or later, open General > Login Items & Extensions > Camera Extensions. On macOS 14, open Privacy & Security." = "Engedélyezze a Locked Gaze kamerabővítményt a Rendszerbeállítások ablakban, majd kattintson az „Újraellenőrzés” gombra. macOS 15 vagy újabb rendszeren nyissa meg ezt: Általános > Indítóelemek és bővítmények > Kamerabővítmények. macOS 14 rendszeren nyissa meg az Adatvédelem és biztonság részt.";
+"Restart your Mac to finish installing the camera extension." = "A kamerabővítmény telepítésének befejezéséhez indítsa újra a Macet.";
+"Your organization's policy for this Mac blocks the Locked Gaze camera extension, so other apps can't use the Locked Gaze camera. Ask your IT administrator to allow this system extension: %@. Choose Browser to use Locked Gaze in meetings in your web browser; Preview still works." = "A szervezet erre a Macre vonatkozó szabályzata letiltja a Locked Gaze kamerabővítményt, ezért más appok nem használhatják a Locked Gaze kamerát. Kérje meg a rendszergazdát, hogy engedélyezze ezt a rendszerbővítményt: %@. Ha a webböngészőben tartott értekezleteken szeretné használni a Locked Gaze appot, válassza a „Böngésző” módot. Az „Előnézet” továbbra is működik.";
+
+/* Chrome setup window */
+"Save the Locked Gaze Extension for Chrome" = "A Chrome-hoz készült Locked Gaze bővítmény mentése";
+"Choose where to keep the extension folder. Chrome loads it from here, so keep the folder; Locked Gaze updates it after app updates." = "Válassza ki, hol legyen a bővítmény mappája. A Chrome innen tölti be, ezért őrizze meg a mappát. Az app frissítései után a Locked Gaze ezt is frissíti.";
+"Save" = "Mentés";
+"Connect Google Chrome" = "Google Chrome csatlakoztatása";
+"Click Save so that the Locked Gaze extension in Google Chrome can receive video from Locked Gaze. The file tells Chrome where the Locked Gaze helper is; nothing leaves your Mac." = "Kattintson a „Mentés” gombra, hogy a Google Chrome Locked Gaze bővítménye videót kaphasson a Locked Gaze apptól. A fájl megmondja a Chrome-nak, hol található a Locked Gaze segédprogramja. Semmi nem hagyja el a Macet.";
+"Add Locked Gaze to Chrome" = "A Locked Gaze hozzáadása a Chrome-hoz";
+"Do these steps once, in order." = "Végezze el egyszer ezeket a lépéseket, sorrendben.";
+"Save the extension folder" = "Mentse a bővítmény mappáját";
+"Saved to %@. Keep this folder: Chrome loads the extension from it." = "Mentés helye: %@. Őrizze meg ezt a mappát: a Chrome innen tölti be a bővítményt.";
+"Locked Gaze includes the Chrome extension. Choose where to save its folder, for example Documents." = "A Locked Gaze tartalmazza a Chrome-bővítményt. Válassza ki, hová menti a mappáját, például a Dokumentumok mappába.";
+"Save Extension Folder…" = "Bővítménymappa mentése…";
+"Show in Finder" = "Megjelenítés a Finderben";
+"Save Elsewhere…" = "Mentés máshová…";
+"Let Chrome start Locked Gaze" = "Engedélyezze, hogy a Chrome elindítsa a Locked Gaze appot";
+"Done. Chrome can reach Locked Gaze on this Mac; nothing goes online." = "Kész. A Chrome eléri a Locked Gaze appot ezen a Macen. Semmi nem kerül fel az internetre.";
+"Save a small file in Chrome's folder; the save window opens there with the name filled in. Just click Save." = "Mentsen egy kis fájlt a Chrome mappájába. A mentési ablak a megfelelő helyen nyílik meg, kitöltött névvel. Csak kattintson a „Mentés” gombra.";
+"Allow Chrome…" = "Chrome engedélyezése…";
+"Open Chrome's Extensions page" = "Nyissa meg a Chrome „Bővítmények” oldalát";
+"Chrome does not let apps open this page, so go there by its address: click Chrome's address bar, paste with ⌘V and press Return." = "A Chrome nem engedi, hogy appok nyissák meg ezt az oldalt, ezért a címével nyissa meg: kattintson a Chrome címsorába, illessze be a címet a ⌘V billentyűkkel, majd nyomja meg a Return billentyűt.";
+"Copied — Open Chrome Again" = "Másolva – A Chrome megnyitása újra";
+"Copy Address and Open Chrome" = "Cím másolása és a Chrome megnyitása";
+"Turn on Developer mode" = "Kapcsolja be a „Fejlesztői mód” kapcsolót";
+"The switch is in the top-right corner of that page." = "A kapcsoló az oldal jobb felső sarkában található.";
+"Click Load unpacked" = "Kattintson a „Kicsomagolt elemek betöltése” gombra";
+"Choose the folder you saved in step 1: %@." = "Válassza ki az 1. lépésben mentett mappát: %@.";
+"Choose the folder you saved in step 1." = "Válassza ki az 1. lépésben mentett mappát.";
+"Pick the camera in your meeting" = "Válassza ki a kamerát az értekezleten";
+"In Google Meet, Microsoft Teams, Zoom, Webex, Jitsi, Whereby, Slack or Discord in Chrome, choose Locked Gaze Camera, with Browser selected in Locked Gaze. Chrome asks once per site to allow the camera." = "A Chrome-ban futó Google Meet, Microsoft Teams, Zoom, Webex, Jitsi, Whereby, Slack vagy Discord szolgáltatásban válassza a Locked Gaze Camera kamerát, miközben a Locked Gaze appban a „Böngésző” mód van kiválasztva. A Chrome webhelyenként egyszer kér engedélyt a kamera használatára.";
+"Copy" = "Másolás";
+"Copy the address" = "Cím másolása";
+"Address: chrome://extensions" = "Cím: chrome://extensions";
+"Step %lld, done" = "%lld. lépés, kész";
+"Step %lld" = "%lld. lépés";
+
+/* Camera problems */
+"Turn on Locked Gaze in System Settings > Privacy & Security > Camera." = "Kapcsolja be a Locked Gaze appot itt: Rendszerbeállítások > Adatvédelem és biztonság > Kamera.";
+"Could not connect to the camera." = "Nem sikerült csatlakozni a kamerához.";
+"The camera could not start." = "A kamerát nem sikerült elindítani.";
+"The camera stream was interrupted. Reconnect your camera and choose the mode again." = "Megszakadt a kamera képe. Csatlakoztassa újra a kamerát, és válassza ki újra a módot.";
+"The source camera was disconnected." = "A forráskamera kapcsolata megszakadt.";
+"Away could not start. Choose it again." = "A „Szünet” módot nem sikerült elindítani. Válassza ki újra.";
+"The source camera could not start again. Choose the mode again, or choose Off." = "A forráskamerát nem sikerült újraindítani. Válassza ki újra a módot, vagy válassza a „Ki” lehetőséget.";
+"The source camera did not send a picture, so Away keeps playing. Choose the mode again, or choose Off." = "A forráskamera nem küldött képet, ezért a „Szünet” mód folytatódik. Válassza ki újra a módot, vagy válassza a „Ki” lehetőséget.";
+
+/* Camera problems: state */
+"The camera is changing state. Try again in a moment." = "A kamera éppen állapotot vált. Próbálja újra egy pillanat múlva.";
+
+/* Camera problems: modes */
+"Away starts from Pass-through, Locked Gaze or Browser. Choose one of them first, then Away." = "A „Szünet” az „Eredeti”, a „Locked Gaze” vagy a „Böngésző” módból indítható. Először válassza ezek egyikét, majd a „Szünet” módot.";
+
+/* Camera problems: choice of camera */
+"The selected camera is unavailable. Reconnect it or choose another source camera." = "A kiválasztott kamera nem érhető el. Csatlakoztassa újra, vagy válasszon másik forráskamerát.";
+"Connect a webcam or an iPhone using Continuity Camera." = "Csatlakoztasson egy webkamerát vagy egy iPhone-t a Folytonossági kamera segítségével.";
+
+/* Virtual camera problems */
+"The virtual camera service did not respond. Choose the mode again." = "A virtuális kamera szolgáltatása nem válaszolt. Válassza ki újra a módot.";
+"The virtual camera connection was interrupted. Choose the mode again." = "Megszakadt a kapcsolat a virtuális kamerával. Válassza ki újra a módot.";
+"The virtual camera stopped responding. Choose the mode again." = "A virtuális kamera nem válaszol. Válassza ki újra a módot.";
+
+/* Virtual camera problems: start */
+"macOS has not connected the virtual camera yet. Wait a moment and choose the mode again." = "A macOS még nem csatlakoztatta a virtuális kamerát. Várjon egy kicsit, és válassza ki újra a módot.";
+
+/* Technical problem */
+"Locked Gaze ran into a technical problem (%@). Quit Locked Gaze and open it again." = "Technikai probléma történt a Locked Gaze appban (%@). Lépjen ki a Locked Gaze appból, majd nyissa meg újra.";
+
+/* Widget */
+"Switch between Off, Pass-through, Locked Gaze and Away." = "Váltás a „Ki”, az „Eredeti”, a „Locked Gaze” és a „Szünet” mód között.";
+
+/* Control Center */
+"Locked Gaze ›" = "Locked Gaze ›";
+"Mode and Camera" = "Mód és kamera";
+"Open a panel to switch the mode and choose the source camera." = "Panel megnyitása, ahol módot válthat, és kiválaszthatja a forráskamerát.";
+"Correct eye contact. Add Pass-through, Away, Browser and Off next to it for a full mode switch." = "A szemkontaktus korrigálása. Adja hozzá mellé az „Eredeti”, a „Szünet”, a „Böngésző” és a „Ki” vezérlőt is, hogy minden mód között válthasson.";
+"Send your original camera through the Locked Gaze camera." = "A kamera eredeti képének küldése a Locked Gaze kamerán keresztül.";
+"Locked Gaze Off" = "Locked Gaze ki";
+"Stop the Locked Gaze camera." = "A Locked Gaze kamera leállítása.";
+"Show your Away avatar while you are away. If you have none yet, Locked Gaze asks you to create one." = "A szüneti avatar megjelenítése, amíg Ön távol van. Ha még nincs avatarja, a Locked Gaze megkéri, hogy készítsen egyet.";
+"Correct eye contact for meetings in your web browser only." = "A szemkontaktus korrigálása csak a webböngészőben tartott értekezleteken.";
+
+/* Shortcuts and Control Center actions */
+"Open Locked Gaze and try again." = "Nyissa meg a Locked Gaze appot, és próbálja újra.";
+"Choose Locked Gaze Mode" = "Locked Gaze mód kiválasztása";
+"Switch Locked Gaze off, to pass-through, to eye contact correction, to your Away avatar, or to eye contact correction for web browsers only." = "A Locked Gaze kikapcsolása, vagy váltás a kamera eredeti képére, a szemkontaktus korrigálására, a szüneti avatarra vagy a szemkontaktus csak webböngészőkben működő korrigálására.";
+"Set Locked Gaze" = "Váltás erre: Locked Gaze";
+"Turn eye contact correction on, or switch Locked Gaze off." = "A szemkontaktus korrigálásának bekapcsolása vagy a Locked Gaze kikapcsolása.";
+"Set Pass-through" = "Váltás erre: Eredeti";
+"Send the original camera through Locked Gaze, or switch Locked Gaze off." = "A kamera eredeti képének küldése a Locked Gaze appon keresztül, vagy a Locked Gaze kikapcsolása.";
+"Switch Locked Gaze Off" = "Locked Gaze kikapcsolása";
+"Set Away" = "Váltás erre: Szünet";
+"Show your Away avatar while you are away, or switch Locked Gaze off." = "A szüneti avatar megjelenítése, amíg Ön távol van, vagy a Locked Gaze kikapcsolása.";
+"Set Browser" = "Váltás erre: Böngésző";
+"Correct eye contact for meetings in your web browser only, or switch Locked Gaze off." = "A szemkontaktus korrigálása csak a webböngészőben tartott értekezleteken, vagy a Locked Gaze kikapcsolása.";
+"Show Locked Gaze Mode and Camera" = "A Locked Gaze „Mód és kamera” paneljének megjelenítése";
+"Open a panel to switch the Locked Gaze mode and choose the source camera." = "Panel megnyitása, ahol válthat a Locked Gaze módjai között, és kiválaszthatja a forráskamerát.";
+"Look at the dot and blink once" = "Nézzen a pontra, és pislogjon egyet";
+"Stay in view, alone, with nothing in front of your face" = "Maradjon a képben egyedül, és ne legyen semmi az arca előtt";
+"Ready" = "Kész";
+"Done. You can step away." = "Kész. Most már elmehet.";
+"Locked Gaze could not see your face. Sit in front of the camera and choose Away again." = "A Locked Gaze nem látta az arcát. Üljön a kamera elé, és válassza újra a „Szünet” módot.";
+"Locked Gaze did not see you blink. Choose Away again, look at the dot and blink once." = "A Locked Gaze nem észlelt pislogást. Válassza újra a „Szünet” módot, nézzen a pontra, és pislogjon egyet.";
+"The camera stopped sending frames. Choose Away again." = "A kamera nem küld több képet. Válassza újra a „Szünet” módot.";
+"Choose Away once to see it here" = "Válassza egyszer a „Szünet” módot, hogy itt lássa";
+"Choose Away when you step away, look at the dot in the middle of the screen and blink once. The call sees your avatar while your camera rests. Choose Pass-through or Locked Gaze to come back." = "Amikor távozik, válassza a „Szünet” módot, nézzen a képernyő közepén lévő pontra, és pislogjon egyet. A hívás többi résztvevője az avatarját látja, amíg a kamerája pihen. A visszatéréshez válassza az „Eredeti” vagy a „Locked Gaze” módot.";

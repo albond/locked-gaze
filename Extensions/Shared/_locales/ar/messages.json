@@ -1,0 +1,32 @@
+{
+  "extensionDescription": {
+    "message": "فقط لأجهزة Mac التي تحظر كاميرا Locked Gaze: تضيفها إلى اجتماعات الويب. في غير ذلك، اتركها متوقفة."
+  },
+  "buttonTurnOn": {
+    "message": "انقر لاستخدام Locked Gaze Camera على هذا الموقع"
+  },
+  "buttonTurnOff": {
+    "message": "تم تشغيل Locked Gaze Camera على هذا الموقع. انقر لإيقافها."
+  },
+  "buttonAlwaysOn": {
+    "message": "تم تشغيل Locked Gaze Camera على هذا الموقع"
+  },
+  "buttonInsecure": {
+    "message": "لا تعمل Locked Gaze Camera إلا على المواقع الآمنة (https)"
+  },
+  "starting": {
+    "message": "جارٍ بدء Locked Gaze…"
+  },
+  "notRunning": {
+    "message": "تطبيق Locked Gaze ليس قيد التشغيل"
+  },
+  "notAvailable": {
+    "message": "تطبيق Locked Gaze غير متاح"
+  },
+  "chooseBrowser": {
+    "message": "اختر “المتصفح” من قائمة Locked Gaze"
+  },
+  "setUpChrome": {
+    "message": "افتح Locked Gaze واختر “إعداد Google Chrome”"
+  }
+}

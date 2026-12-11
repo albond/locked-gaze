@@ -11,16 +11,21 @@
 
   const toPage = (message, transfer) => window.postMessage({ [TAG]: "bridge", ...message }, location.origin, transfer);
 
+  // The page's script cannot read the extension's translations (_locales), so it gets them here.
+  const text = (key) => chrome.i18n.getMessage(key);
+  const sendTexts = () => toPage({ type: "texts", starting: text("starting"), notRunning: text("notRunning"), direction: text("@@bidi_dir") });
+
   function start() {
+    sendTexts();
     if (port) return;
     port = chrome.runtime.connect({ name: "relay" });
     port.onMessage.addListener((message) => {
-      if (message.error) return toPage({ type: "error", message: message.error, detail: message.detail });
+      if (message.error) return toPage({ type: "error", message: (message.code && text(message.code)) || message.error, detail: message.detail });
       if (!message.jpeg) return;
       const jpeg = decode(message.jpeg).buffer;
       toPage({ type: "frame", seq: message.seq, t0: message.t0, jpeg }, [jpeg]);
     });
-    port.onDisconnect.addListener(() => { port = null; toPage({ type: "error", message: "Locked Gaze is not running" }); });
+    port.onDisconnect.addListener(() => { port = null; toPage({ type: "error", message: text("notRunning") }); });
     port.postMessage({ cmd: "start", source: "app" });
   }
 
@@ -37,4 +42,5 @@
     if (data.type === "stop") stop();
   });
   window.addEventListener("pagehide", stop);
+  sendTexts();
 })();

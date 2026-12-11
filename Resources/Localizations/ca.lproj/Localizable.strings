@@ -1,0 +1,250 @@
+/* Català (ca)
+   Left: the English text used in the code, do not change it. Right: the translation, edit it freely.
+   Keep %@, %lld and %d: they are replaced with a name or a number. */
+
+/* Mode names */
+"Off" = "Apagat";
+"Pass-through" = "Original";
+"Locked Gaze" = "Locked Gaze";
+"Away" = "Absència";
+"Browser" = "Navegador";
+
+/* Camera state and Dock badge */
+"Web" = "Web";
+"Starting…" = "S’està iniciant…";
+"On" = "Encès";
+"Pass" = "Orig.";
+"Stopping…" = "S’està aturant…";
+
+/* Menu, alerts */
+"Source Camera" = "Càmera d’origen";
+"Application resources are missing." = "Falten recursos de l’app.";
+"Preview…" = "Previsualització…";
+"Set Up Google Chrome…" = "Configura Google Chrome…";
+"Set Up Virtual Camera Again…" = "Torna a configurar la càmera virtual…";
+"Settings…" = "Configuració…";
+"🙏 Please Rate Our App" = "🙏 Valora la nostra app";
+"Quit Locked Gaze" = "Surt de l’app Locked Gaze";
+"Locked Gaze is closing." = "Locked Gaze s’està tancant.";
+"This Mac blocks the Locked Gaze camera" = "Aquest Mac bloqueja la càmera Locked Gaze";
+"Use Locked Gaze in the Browser" = "Fes servir Locked Gaze al navegador";
+"Not Now" = "Ara no";
+"The virtual camera is ready. Choose Pass-through or Locked Gaze to use it in other apps." = "La càmera virtual està a punt. Tria “Original” o “Locked Gaze” per fer-la servir en altres apps.";
+"The camera did not start. Check the source camera, then choose Away again." = "La càmera no s’ha iniciat. Comprova la càmera d’origen i torna a triar “Absència”.";
+"Your microphone is in use" = "El teu micròfon s’està fent servir";
+"Make sure you have muted it in the call, to avoid awkward situations. Away replaces only your video." = "Assegura’t d’haver-lo silenciat a la trucada. Si no, els altres podrien sentir alguna cosa compromesa. “Absència” només substitueix el vídeo, no el so.";
+"Microphone" = "Micròfon";
+"OK" = "OK";
+"This Mac blocks the Locked Gaze virtual camera, so %@ is unavailable. Choose Browser to use Locked Gaze in meetings in your web browser, or choose Set Up Virtual Camera Again in the menu after your IT administrator allows it." = "Aquest Mac bloqueja la càmera virtual Locked Gaze i, per això, “%@” no està disponible. Tria “Navegador” per fer servir Locked Gaze a les reunions del navegador web, o bé tria “Torna a configurar la càmera virtual” al menú quan l’administrador de TI ho permeti.";
+"Away starts from Pass-through or Locked Gaze. Choose one of them first, then Away." = "“Absència” s’inicia des d’“Original” o “Locked Gaze”. Tria primer un d’aquests modes i després “Absència”.";
+"Set Up Google Chrome?" = "Vols configurar Google Chrome?";
+"To use Locked Gaze in web meetings in Chrome (Google Meet, Microsoft Teams, Zoom and others), add the Locked Gaze extension to Chrome. In Safari, turn on Locked Gaze Camera in Safari Settings > Extensions instead. You can do this later from the menu." = "Per fer servir Locked Gaze en reunions web a Chrome (Google Meet, Microsoft Teams, Zoom i altres), afegeix l’extensió Locked Gaze a Chrome. A Safari, activa Locked Gaze Camera a Configuració de Safari > Extensions. Ho pots fer més tard des del menú.";
+"Set Up Chrome…" = "Configura Chrome…";
+
+/* Source Camera menu */
+"Automatic (System Preferred)" = "Automàtica (preferida del sistema)";
+"Selected Camera Unavailable" = "La càmera seleccionada no està disponible";
+"No Cameras Connected" = "No hi ha cap càmera connectada";
+
+/* Mode and Camera panel */
+"Hide Source Cameras" = "Amaga les càmeres d’origen";
+"Show Source Cameras" = "Mostra les càmeres d’origen";
+"Mode" = "Mode";
+
+/* What's New, permission window, About */
+"Apple M%@ or a newer chip" = "un xip Apple M%@ o posterior";
+"Locked Gaze requires %@. This Mac has: %@." = "Locked Gaze requereix %@. Aquest Mac té: %@.";
+"Away wherever you switch modes" = "“Absència”, allà on canviïs de mode";
+"Choose Away in the menu, the Mode and Camera panel, the widget or Control Center. If a microphone is in use, Locked Gaze reminds you to mute it in the call." = "Tria “Absència” al menú, al tauler “Mode i càmera”, al widget o al centre de control. Si s’està fent servir un micròfon, Locked Gaze et recorda que el silenciïs a la trucada.";
+"Natural Eye Movements" = "Moviments naturals dels ulls";
+"Choose it in Settings: your gaze stays on the camera but now and then moves a little, as people's eyes do, just below the camera or along a line of text. Settings can also show Browser mode." = "Tria’ls a Configuració: la mirada es manté a la càmera, però de tant en tant es mou una mica, com la de tothom, just per sota de la càmera o al llarg d’una línia de text. A Configuració també pots mostrar el mode Navegador.";
+"Kept only in memory" = "Només a la memòria";
+"The Away avatar is never saved and is gone when you quit Locked Gaze. During Away, your call receives it like your live video." = "L’avatar d’absència no es desa mai i desapareix quan surts de Locked Gaze. Amb “Absència”, la trucada el rep igual que el teu vídeo en directe.";
+"Private by design" = "Privacitat des del disseny";
+"Cancel" = "Cancel·la";
+"Check Again" = "Torna a comprovar";
+"Your camera frames stay on your Mac." = "Les imatges de la càmera no surten del teu Mac.";
+"Keep your eyes on the conversation." = "Mantén la mirada en la conversa.";
+"Version %@" = "Versió %@";
+"On-device" = "Al teu Mac";
+"Private" = "Privat";
+"Offline" = "Sense connexió";
+"Stay present. Stay yourself." = "A prop dels altres. Sempre tu.";
+"A little help with eye contact, so you can focus on the people on your screen." = "Una petita ajuda amb el contacte visual perquè et centris en les persones de la pantalla.";
+"No video uploads. No saved recordings: your Away avatar stays in memory until you quit." = "No es puja cap vídeo. No es desa cap gravació: el teu avatar d’absència es manté a la memòria fins que surts.";
+"Follow on GitHub" = "Segueix a GitHub";
+"Open github.com/albond/locked-gaze in your browser" = "Obre github.com/albond/locked-gaze al navegador";
+"Follow Locked Gaze on GitHub" = "Segueix Locked Gaze a GitHub";
+"Made for Mac by albond" = "Fet per a Mac per albond";
+
+/* What's New window */
+"What's New" = "Novetats";
+"Locked Gaze %@" = "Locked Gaze %@";
+"Continue" = "Continua";
+"What's New in Locked Gaze" = "Novetats de Locked Gaze";
+
+/* Settings */
+"Settings" = "Configuració";
+"About" = "Quant a";
+"Eye Movements" = "Moviments dels ulls";
+"Your gaze stays exactly on the camera." = "La mirada es manté fixa a la càmera.";
+"Your gaze stays on the camera, but now and then moves a little, as people's eyes do: just below the camera, or along a line of text, then back." = "La mirada es manté a la càmera, però de tant en tant es mou una mica, com la de tothom: just per sota de la càmera o al llarg d’una línia de text, i després hi torna.";
+"Reading direction" = "Direcció de lectura";
+"Browser Mode" = "Mode Navegador";
+"Show Browser mode" = "Mostra el mode Navegador";
+"Always on here: your Mac's management blocks the Locked Gaze camera, so meetings in Safari or Chrome are the way to use Locked Gaze." = "Aquí sempre està activat: la gestió del teu Mac bloqueja la càmera Locked Gaze i, per tant, la manera de fer servir Locked Gaze és en reunions a Safari o Chrome.";
+"Use Locked Gaze in meetings in Safari or Chrome, without the Locked Gaze camera. Adds Browser to the menu and the Mode and Camera panel." = "Fes servir Locked Gaze en reunions a Safari o Chrome sense la càmera Locked Gaze. Afegeix “Navegador” al menú i al tauler “Mode i càmera”.";
+"Changes apply right away, also during a call." = "Els canvis s’apliquen de seguida, també durant una trucada.";
+"Locked Gaze Settings" = "Configuració de Locked Gaze";
+
+/* Settings: choices */
+"Look Straight" = "Mirada fixa";
+"Left to Right" = "D’esquerra a dreta";
+"Right to Left" = "De dreta a esquerra";
+
+/* Preview window */
+"Preview" = "Previsualització";
+"Original" = "Original";
+"Preview frames stay on your Mac and are never saved." = "Les imatges de la previsualització no surten del teu Mac i no es desen mai.";
+"Away: calls see the avatar on the right while you are away." = "Absència: a les trucades es veu l’avatar de la dreta mentre no hi ets.";
+"Locked Gaze is off. Choose Locked Gaze to send the view on the right to calls." = "Locked Gaze està apagat. Tria “Locked Gaze” per enviar a les trucades la imatge de la dreta.";
+"Locked Gaze is off. Choose Browser to send the view on the right to calls." = "Locked Gaze està apagat. Tria “Navegador” per enviar a les trucades la imatge de la dreta.";
+"Pass-through: calls receive the original view on the left." = "Original: les trucades reben la imatge original de l’esquerra.";
+"Calls using the Locked Gaze camera see the view on the right." = "A les trucades que fan servir la càmera Locked Gaze es veu la imatge de la dreta.";
+"Away: calls see your avatar while your camera rests." = "Absència: a les trucades es veu el teu avatar mentre la càmera descansa.";
+"Browser: meetings in your web browser that choose Locked Gaze Camera see the view on the right." = "Navegador: a les reunions del navegador web on es tria Locked Gaze Camera es veu la imatge de la dreta.";
+"View" = "Vista";
+"Show the corrected camera or your Away avatar on the right" = "Mostra a la dreta la càmera corregida o el teu avatar d’absència";
+"Source camera for the preview and the Locked Gaze camera" = "Càmera d’origen per a la previsualització i la càmera Locked Gaze";
+"Locked Gaze view" = "Imatge de Locked Gaze";
+"Original camera view" = "Imatge original de la càmera";
+"Starting camera…" = "S’està iniciant la càmera…";
+"Preview unavailable" = "La previsualització no està disponible";
+"Locked Gaze Preview" = "Previsualització de Locked Gaze";
+
+/* Away */
+"Done" = "Fet";
+
+/* Away problems */
+"The Away avatar could not be created or shown (error %d)." = "No s’ha pogut crear o mostrar l’avatar d’absència (error %d).";
+
+/* Permission windows */
+"Camera Access Required" = "Cal accés a la càmera";
+"Camera access is restricted on this Mac. Check Screen Time, or ask your device administrator. After access is allowed, click Check Again." = "L’accés a la càmera està restringit en aquest Mac. Revisa “Temps d’ús” o consulta l’administrador del dispositiu. Quan es permeti l’accés, fes clic a “Torna a comprovar”.";
+"Turn on Locked Gaze in System Settings > Privacy & Security > Camera. Then click Check Again to continue." = "Activa Locked Gaze a Configuració del Sistema > Privacitat i seguretat > Càmera. Després, fes clic a “Torna a comprovar” per continuar.";
+"Open Camera Extensions and turn on Locked Gaze. Then return here and click Check Again." = "Obre “Extensions de càmera” i activa Locked Gaze. Després, torna aquí i fes clic a “Torna a comprovar”.";
+"Open Camera Extensions…" = "Obre Extensions de càmera…";
+"Open Privacy & Security and allow the Locked Gaze camera extension. Then return here and click Check Again." = "Obre “Privacitat i seguretat” i permet l’extensió de càmera Locked Gaze. Després, torna aquí i fes clic a “Torna a comprovar”.";
+"Open Privacy & Security…" = "Obre Privacitat i seguretat…";
+"Camera Extension Approval Required" = "Cal autoritzar l’extensió de càmera";
+"Open System Settings…" = "Obre Configuració del Sistema…";
+
+/* Camera extension */
+"Allow the Locked Gaze camera extension in System Settings, then click Check Again. On macOS 15 or later, open General > Login Items & Extensions > Camera Extensions. On macOS 14, open Privacy & Security." = "Permet l’extensió de càmera Locked Gaze a Configuració del Sistema i fes clic a “Torna a comprovar”. Al macOS 15 o posterior, obre General > Ítems d’inici de sessió i extensions > Extensions de càmera. Al macOS 14, obre “Privacitat i seguretat”.";
+"Restart your Mac to finish installing the camera extension." = "Reinicia el Mac per acabar d’instal·lar l’extensió de càmera.";
+"Your organization's policy for this Mac blocks the Locked Gaze camera extension, so other apps can't use the Locked Gaze camera. Ask your IT administrator to allow this system extension: %@. Choose Browser to use Locked Gaze in meetings in your web browser; Preview still works." = "La política de la teva organització per a aquest Mac bloqueja l’extensió de càmera Locked Gaze i, per això, les altres apps no poden fer servir la càmera Locked Gaze. Demana a l’administrador de TI que permeti aquesta extensió del sistema: %@. Tria “Navegador” per fer servir Locked Gaze a les reunions del navegador web; “Previsualització” continua funcionant.";
+
+/* Chrome setup window */
+"Save the Locked Gaze Extension for Chrome" = "Desa l’extensió Locked Gaze per a Chrome";
+"Choose where to keep the extension folder. Chrome loads it from here, so keep the folder; Locked Gaze updates it after app updates." = "Tria on vols desar la carpeta de l’extensió. Chrome la carrega des d’allà, així que no l’esborris; Locked Gaze l’actualitza quan s’actualitza l’app.";
+"Save" = "Desa";
+"Connect Google Chrome" = "Connecta Google Chrome";
+"Click Save so that the Locked Gaze extension in Google Chrome can receive video from Locked Gaze. The file tells Chrome where the Locked Gaze helper is; nothing leaves your Mac." = "Fes clic a “Desa” perquè l’extensió Locked Gaze de Google Chrome pugui rebre vídeo de Locked Gaze. L’arxiu indica a Chrome on és el component auxiliar de Locked Gaze; res no surt del teu Mac.";
+"Add Locked Gaze to Chrome" = "Afegeix Locked Gaze a Chrome";
+"Do these steps once, in order." = "Segueix aquests passos una sola vegada i en ordre.";
+"Save the extension folder" = "Desa la carpeta de l’extensió";
+"Saved to %@. Keep this folder: Chrome loads the extension from it." = "S’ha desat a %@. No esborris aquesta carpeta: Chrome hi carrega l’extensió.";
+"Locked Gaze includes the Chrome extension. Choose where to save its folder, for example Documents." = "Locked Gaze inclou l’extensió per a Chrome. Tria on vols desar-ne la carpeta, per exemple, a Documents.";
+"Save Extension Folder…" = "Desa la carpeta de l’extensió…";
+"Show in Finder" = "Mostra al Finder";
+"Save Elsewhere…" = "Desa en un altre lloc…";
+"Let Chrome start Locked Gaze" = "Permet que Chrome iniciï Locked Gaze";
+"Done. Chrome can reach Locked Gaze on this Mac; nothing goes online." = "Fet. Chrome es pot comunicar amb Locked Gaze en aquest Mac; no s’envia res a internet.";
+"Save a small file in Chrome's folder; the save window opens there with the name filled in. Just click Save." = "Desa un arxiu petit a la carpeta de Chrome; la finestra per desar s’hi obre amb el nom ja escrit. Només has de fer clic a “Desa”.";
+"Allow Chrome…" = "Permet Chrome…";
+"Open Chrome's Extensions page" = "Obre la pàgina “Extensions” de Chrome";
+"Chrome does not let apps open this page, so go there by its address: click Chrome's address bar, paste with ⌘V and press Return." = "Chrome no deixa que les apps obrin aquesta pàgina, així que ves-hi amb la seva adreça: fes clic a la barra d’adreces de Chrome, enganxa-la amb ⌘V i prem Retorn.";
+"Copied — Open Chrome Again" = "Copiada. Torna a obrir Chrome";
+"Copy Address and Open Chrome" = "Copia l’adreça i obre Chrome";
+"Turn on Developer mode" = "Activa “Mode de desenvolupador”";
+"The switch is in the top-right corner of that page." = "L’interruptor és a l’angle superior dret d’aquella pàgina.";
+"Click Load unpacked" = "Fes clic a “Carrega una extensió desempaquetada”";
+"Choose the folder you saved in step 1: %@." = "Tria la carpeta que has desat al pas 1: %@.";
+"Choose the folder you saved in step 1." = "Tria la carpeta que has desat al pas 1.";
+"Pick the camera in your meeting" = "Tria la càmera a la reunió";
+"In Google Meet, Microsoft Teams, Zoom, Webex, Jitsi, Whereby, Slack or Discord in Chrome, choose Locked Gaze Camera, with Browser selected in Locked Gaze. Chrome asks once per site to allow the camera." = "A Google Meet, Microsoft Teams, Zoom, Webex, Jitsi, Whereby, Slack o Discord a Chrome, tria Locked Gaze Camera, amb “Navegador” seleccionat a Locked Gaze. Chrome demana permís per fer servir la càmera una vegada per lloc web.";
+"Copy" = "Copia";
+"Copy the address" = "Copia l’adreça";
+"Address: chrome://extensions" = "Adreça: chrome://extensions";
+"Step %lld, done" = "Pas %lld, completat";
+"Step %lld" = "Pas %lld";
+
+/* Camera problems */
+"Turn on Locked Gaze in System Settings > Privacy & Security > Camera." = "Activa Locked Gaze a Configuració del Sistema > Privacitat i seguretat > Càmera.";
+"Could not connect to the camera." = "No s’ha pogut connectar amb la càmera.";
+"The camera could not start." = "No s’ha pogut iniciar la càmera.";
+"The camera stream was interrupted. Reconnect your camera and choose the mode again." = "S’ha interromput el senyal de la càmera. Torna a connectar la càmera i torna a triar el mode.";
+"The source camera was disconnected." = "S’ha desconnectat la càmera d’origen.";
+"Away could not start. Choose it again." = "No s’ha pogut iniciar “Absència”. Torna a triar aquest mode.";
+"The source camera could not start again. Choose the mode again, or choose Off." = "No s’ha pogut tornar a iniciar la càmera d’origen. Torna a triar el mode o tria “Apagat”.";
+"The source camera did not send a picture, so Away keeps playing. Choose the mode again, or choose Off." = "La càmera d’origen no ha enviat cap imatge i, per això, “Absència” es continua reproduint. Torna a triar el mode o tria “Apagat”.";
+
+/* Camera problems: state */
+"The camera is changing state. Try again in a moment." = "La càmera està canviant d’estat. Torna-ho a provar d’aquí a un moment.";
+
+/* Camera problems: modes */
+"Away starts from Pass-through, Locked Gaze or Browser. Choose one of them first, then Away." = "“Absència” s’inicia des d’“Original”, “Locked Gaze” o “Navegador”. Tria primer un d’aquests modes i després “Absència”.";
+
+/* Camera problems: choice of camera */
+"The selected camera is unavailable. Reconnect it or choose another source camera." = "La càmera seleccionada no està disponible. Torna-la a connectar o tria una altra càmera d’origen.";
+"Connect a webcam or an iPhone using Continuity Camera." = "Connecta una càmera web o un iPhone mitjançant Càmera de continuïtat.";
+
+/* Virtual camera problems */
+"The virtual camera service did not respond. Choose the mode again." = "El servei de càmera virtual no ha respost. Torna a triar el mode.";
+"The virtual camera connection was interrupted. Choose the mode again." = "S’ha interromput la connexió amb la càmera virtual. Torna a triar el mode.";
+"The virtual camera stopped responding. Choose the mode again." = "La càmera virtual ha deixat de respondre. Torna a triar el mode.";
+
+/* Virtual camera problems: start */
+"macOS has not connected the virtual camera yet. Wait a moment and choose the mode again." = "El macOS encara no ha connectat la càmera virtual. Espera un moment i torna a triar el mode.";
+
+/* Technical problem */
+"Locked Gaze ran into a technical problem (%@). Quit Locked Gaze and open it again." = "Locked Gaze ha tingut un problema tècnic (%@). Surt de Locked Gaze i torna’l a obrir.";
+
+/* Widget */
+"Switch between Off, Pass-through, Locked Gaze and Away." = "Canvia entre “Apagat”, “Original”, “Locked Gaze” i “Absència”.";
+
+/* Control Center */
+"Locked Gaze ›" = "Locked Gaze ›";
+"Mode and Camera" = "Mode i càmera";
+"Open a panel to switch the mode and choose the source camera." = "Obre un tauler per canviar de mode i triar la càmera d’origen.";
+"Correct eye contact. Add Pass-through, Away, Browser and Off next to it for a full mode switch." = "Corregeix el contacte visual. Afegeix al costat “Original”, “Absència”, “Navegador” i “Apagat” per tenir tots els modes a mà.";
+"Send your original camera through the Locked Gaze camera." = "Envia la imatge original de la càmera a través de la càmera Locked Gaze.";
+"Locked Gaze Off" = "Locked Gaze apagat";
+"Stop the Locked Gaze camera." = "Atura la càmera Locked Gaze.";
+"Show your Away avatar while you are away. If you have none yet, Locked Gaze asks you to create one." = "Mostra el teu avatar d’absència mentre no hi ets. Si encara no en tens cap, Locked Gaze et demana que en creïs un.";
+"Correct eye contact for meetings in your web browser only." = "Corregeix el contacte visual només a les reunions del navegador web.";
+
+/* Shortcuts and Control Center actions */
+"Open Locked Gaze and try again." = "Obre Locked Gaze i torna-ho a provar.";
+"Choose Locked Gaze Mode" = "Tria el mode de Locked Gaze";
+"Switch Locked Gaze off, to pass-through, to eye contact correction, to your Away avatar, or to eye contact correction for web browsers only." = "Apaga Locked Gaze o canvia a la imatge original, a la correcció del contacte visual, al teu avatar d’absència o a la correcció del contacte visual només per a navegadors web.";
+"Set Locked Gaze" = "Activa o desactiva Locked Gaze";
+"Turn eye contact correction on, or switch Locked Gaze off." = "Activa la correcció del contacte visual o apaga Locked Gaze.";
+"Set Pass-through" = "Activa o desactiva “Original”";
+"Send the original camera through Locked Gaze, or switch Locked Gaze off." = "Envia la imatge original de la càmera a través de Locked Gaze o apaga Locked Gaze.";
+"Switch Locked Gaze Off" = "Apaga Locked Gaze";
+"Set Away" = "Activa o desactiva “Absència”";
+"Show your Away avatar while you are away, or switch Locked Gaze off." = "Mostra el teu avatar d’absència mentre no hi ets o apaga Locked Gaze.";
+"Set Browser" = "Activa o desactiva “Navegador”";
+"Correct eye contact for meetings in your web browser only, or switch Locked Gaze off." = "Corregeix el contacte visual només a les reunions del navegador web o apaga Locked Gaze.";
+"Show Locked Gaze Mode and Camera" = "Mostra “Mode i càmera” de Locked Gaze";
+"Open a panel to switch the Locked Gaze mode and choose the source camera." = "Obre un tauler per canviar el mode de Locked Gaze i triar la càmera d’origen.";
+"Look at the dot and blink once" = "Mira el punt i parpelleja una vegada";
+"Stay in view, alone, with nothing in front of your face" = "Queda’t dins del pla, sense ningú més i sense res davant de la cara";
+"Ready" = "A punt";
+"Done. You can step away." = "Fet. Ja te’n pots anar.";
+"Locked Gaze could not see your face. Sit in front of the camera and choose Away again." = "Locked Gaze no t’ha pogut veure la cara. Posa’t davant de la càmera i torna a triar “Absència”.";
+"Locked Gaze did not see you blink. Choose Away again, look at the dot and blink once." = "Locked Gaze no ha vist cap parpelleig. Torna a triar “Absència”, mira el punt i parpelleja una vegada.";
+"The camera stopped sending frames. Choose Away again." = "La càmera ha deixat d’enviar imatges. Torna a triar “Absència”.";
+"Choose Away once to see it here" = "Tria “Absència” una vegada per veure-ho aquí";
+"Choose Away when you step away, look at the dot in the middle of the screen and blink once. The call sees your avatar while your camera rests. Choose Pass-through or Locked Gaze to come back." = "Tria “Absència” quan te’n vagis, mira el punt al centre de la pantalla i parpelleja una vegada. A la trucada es veurà el teu avatar mentre la càmera descansa. Tria “Original” o “Locked Gaze” per tornar.";

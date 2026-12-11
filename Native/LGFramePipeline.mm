@@ -44,8 +44,7 @@ vector<float> nchw(const Mat &image, bool rgb=false) {
 cv::Rect square(const Rect2f &r,float expansion) {
     Point2f center(r.x+r.width*.5f,r.y+r.height*.5f);
     float radius=std::max(r.width*.5f*(1+expansion),r.height*.5f*(1+expansion));
-    // Reject unbounded finite model values before float-to-int conversion or
-    // allocation. Ordinary model geometry and reference outputs are unchanged.
+    // Reject unbounded finite model values before float-to-int conversion or allocation.
     if(!std::isfinite(radius)||!std::isfinite(center.x)||!std::isfinite(center.y)||radius<0||radius>4096||
        std::abs(center.x)>1e6f||std::abs(center.y)>1e6f)return cv::Rect();
     int side=int(std::round(radius+radius));
@@ -120,6 +119,19 @@ struct FeatureState {
         return {float(pitchAlpha*pitch),float(yawAlpha*yaw)};
     }
 };
+// How far the head may turn, in degrees as `geometry` measures it, before the drawn eyes give way to
+// the person's own. Up to `full` the correction is whole, at `none` nothing is drawn. Between them it
+// fades; by then the decoder already follows the person's own gaze, so no second iris shows through.
+// Two large angles at once count together, so the corners of the range are cut off.
+struct Range {double full,none;};
+constexpr Range safeUp{21,26},safeDown{21,26},safeSide{27,31};
+double headStrength(Vec2f head){
+    double pitch=head[0]*180/CV_PI,yaw=std::abs(head[1])*180/CV_PI;Range vertical=pitch>0?safeUp:safeDown;pitch=std::abs(pitch);
+    auto both=[](double a,double b){return std::pow(a*a*a*a+b*b*b*b,.25);};
+    double full=both(pitch/vertical.full,yaw/safeSide.full),none=both(pitch/vertical.none,yaw/safeSide.none);
+    if(full<=1)return 1;if(none>=1)return 0;
+    double t=(1-none)/((1-none)+(full-1));return t*t*(3-2*t);
+}
 struct Geometry { Matx33f homography; Vec2f head; float depth; };
 Geometry geometry(const Points &points,int width,int height){
     double f=(width/2.)/std::tan(40*CV_PI/180);
@@ -138,7 +150,7 @@ Geometry geometry(const Points &points,int width,int height){
     Mat matrix;Rodrigues(rvec,matrix);
     Matx33d rd=matrix;Vec3d td=tvec;
     for(auto p:object)if((rd*Vec3d(p)+td)[2]<=1e-5)throw std::runtime_error("pose_behind_camera");
-    // Reconstruct from the same float32 Euler boundary as Python.
+    // Rebuild the rotation from float32 Euler angles.
     float ax=float(std::atan2(-rd(1,2),rd(2,2))),ay=float(std::asin(std::clamp(rd(0,2),-1.,1.))),az=float(std::atan2(-rd(0,1),rd(0,0)));
     float sx=std::sin(ax),cx=std::cos(ax),sy=std::sin(ay),cy=std::cos(ay),sz=std::sin(az),cz=std::cos(az);
     Matx33f rotation=Matx33f(1,0,0,0,cx,-sx,0,sx,cx)*Matx33f(cy,0,sy,0,1,0,-sy,0,cy)*Matx33f(cz,-sz,0,sz,cz,0,0,0,1);
@@ -176,15 +188,14 @@ Mat eyeMask(const std::array<Point2f,12> &points){
     }
     Mat mask=Mat::zeros(64,256,CV_8U);fillPoly(mask,polygons,Scalar(255),LINE_8,8);return mask;
 }
-void restore(Mat &frame,const Mat &patch,const vector<float>&decoded,const vector<float>&lids,const Points &points,const Matx33f&h){
+void restore(Mat &frame,const Mat &patch,const vector<float>&decoded,const vector<float>&lids,const Points &points,const Matx33f&h,float strength){
     std::array<Point2f,12> original,redirected;
     for(int i=0;i<12;i++){
         Vec3f p=h*Vec3f(points[36+i].x,points[36+i].y,1);
         if(std::abs(p[2])<1e-7)throw std::runtime_error("point_at_infinity");
         original[i]={p[0]/p[2],p[1]/p[2]};redirected[i]={(lids[i]+.5f)*256,(lids[i+12]+.5f)*64};
     }
-    // Three radius-2 dilations plus a radius-7 blur need 13 pixels of
-    // zero padding. Keep 16 on every edge instead of processing 4x the patch.
+    // Three radius-2 dilations and a radius-7 blur need 13 pixels of zero padding; every edge has 16.
     constexpr int maskBorder=16;
     Mat mask=eyeMask(original)|eyeMask(redirected),padded=Mat::zeros(64+2*maskBorder,256+2*maskBorder,CV_8U);
     mask.copyTo(padded(cv::Rect(maskBorder,maskBorder,256,64)));
@@ -194,7 +205,7 @@ void restore(Mat &frame,const Mat &patch,const vector<float>&decoded,const vecto
     Mat alpha(64,256,CV_8U);for(int y=0;y<64;y++)for(int x=0;x<256;x++)alpha.at<uchar>(y,x)=uchar(std::clamp(blurred.at<double>(y+maskBorder,x+maskBorder)+64*DBL_EPSILON*255,0.,255.));
     Mat corrected(64,256,CV_8UC3);for(int y=0;y<64;y++)for(int x=0;x<256;x++)for(int c=0;c<3;c++)corrected.at<Vec3b>(y,x)[c]=uchar(std::clamp(decoded[(2-c)*64*256+y*256+x]*255,0.f,255.f)+.5f);
     Mat sharp;Mat sharpenKernel=(Mat_<float>(3,3)<<0,-.3f,0,-.3f,2.2f,-.3f,0,-.3f,0);filter2D(corrected,sharp,CV_32F,sharpenKernel,cv::Point(-1,-1),0,BORDER_REPLICATE);
-    Mat residual(64,256,CV_32FC3);for(int y=0;y<64;y++)for(int x=0;x<256;x++)for(int c=0;c<3;c++)residual.at<Vec3f>(y,x)[c]=(std::clamp(std::floor(sharp.at<Vec3f>(y,x)[c]+.5f),0.f,255.f)-patch.at<Vec3b>(y,x)[c])*(alpha.at<uchar>(y,x)/255.f);
+    Mat residual(64,256,CV_32FC3);for(int y=0;y<64;y++)for(int x=0;x<256;x++)for(int c=0;c<3;c++)residual.at<Vec3f>(y,x)[c]=(std::clamp(std::floor(sharp.at<Vec3f>(y,x)[c]+.5f),0.f,255.f)-patch.at<Vec3b>(y,x)[c])*(alpha.at<uchar>(y,x)/255.f)*strength;
     Matx33d inverse(h.inv());std::array<Vec3d,4> corners={Vec3d(-1,-1,1),Vec3d(256,-1,1),Vec3d(256,64,1),Vec3d(-1,64,1)};
     double minx=INFINITY,miny=INFINITY,maxx=-INFINITY,maxy=-INFINITY;int sign=0;
     for(auto corner:corners){auto q=inverse*corner;if(!std::isfinite(q[2])||std::abs(q[2])<1e-8|| (sign&&((q[2]>0?1:-1)!=sign)))throw std::runtime_error("unbounded_eye_projection");sign=q[2]>0?1:-1;double x=q[0]/q[2],y=q[1]/q[2];minx=std::min(minx,x);miny=std::min(miny,y);maxx=std::max(maxx,x);maxy=std::max(maxy,y);}
@@ -204,7 +215,79 @@ void restore(Mat &frame,const Mat &patch,const vector<float>&decoded,const vecto
     Mat warped;warpPerspective(residual,warped,Mat(local),cv::Size(x1-x0,y1-y0),INTER_LINEAR,BORDER_CONSTANT,Scalar(0));
     for(int y=y0;y<y1;y++)for(int x=x0;x<x1;x++)for(int c=0;c<3;c++)frame.at<Vec3b>(y,x)[c]=uchar(std::floor(std::clamp(frame.at<Vec3b>(y,x)[c]+warped.at<Vec3f>(y-y0,x-x0)[c],0.f,255.f)+.5f));
 }
-struct State {bool tracking=false,visible=true;int visibilityCount=0;cv::Size size;Points previous;OneEuro filter;BoxState boxes;FeatureState features;};
+// A blink drawn from the eye model. Above the decoded upper lid (minus `lash` patch pixels for the
+// lashes) the decoder's lid is used; below it the frame's own pixels stay, so iris and pupil never
+// change. The lower lid rises by `lift` of its distance from the eye's corner line, following
+// `closure` (0 open, 1 shut). Near full closure the two lids meet, so the eye closes completely.
+static float lineY(const vector<Point2f>&pts,float x){
+    if(x<=pts.front().x)return pts.front().y;
+    for(size_t i=1;i<pts.size();i++)if(x<=pts[i].x){float t=(x-pts[i-1].x)/std::max(pts[i].x-pts[i-1].x,1e-3f);return pts[i-1].y+t*(pts[i].y-pts[i-1].y);}
+    return pts.back().y;
+}
+void restoreBlink(Mat &frame,const Mat &patch,const vector<float>&decoded,const vector<float>&lids,const Points &points,const Matx33f&h,
+                  float lash,float feather,float closure,float lift){
+    std::array<Point2f,12> original,redirected;
+    for(int i=0;i<12;i++){
+        Vec3f p=h*Vec3f(points[36+i].x,points[36+i].y,1);
+        if(std::abs(p[2])<1e-7)throw std::runtime_error("point_at_infinity");
+        original[i]={p[0]/p[2],p[1]/p[2]};redirected[i]={(lids[i]+.5f)*256,(lids[i+12]+.5f)*64};
+    }
+    float shut=std::clamp((closure-.6f)/.4f,0.f,1.f);shut=shut*shut*(3-2*shut);
+    // Per patch column: decoded upper edge and lifted lower edge, for the eye covering that column.
+    Mat take(64,256,CV_32F,Scalar(0));Mat mapX(64,256,CV_32F),mapY(64,256,CV_32F);
+    for(int y=0;y<64;y++)for(int x=0;x<256;x++){mapX.at<float>(y,x)=x;mapY.at<float>(y,x)=y;}
+    for(int e=0;e<2;e++){
+        const Point2f *d=&redirected[e*6],*o=&original[e*6];
+        float span=std::abs(o[3].x-o[0].x)*.25f,x0=std::min(o[0].x,d[0].x)-span,x1=std::max(o[3].x,d[3].x)+span;
+        vector<Point2f> up={d[0],d[1]+Point2f(0,lash),d[2]+Point2f(0,lash),d[3]},low={o[0],o[5],o[4],o[3]},corner={o[0],o[3]};
+        const float fall=10;
+        for(int x=std::max(0,int(x0));x<std::min(256,int(std::ceil(x1)));x++){
+            float edge=std::clamp(std::min(float(x)-x0,x1-float(x))/span,0.f,1.f);
+            float c=lineY(corner,x),lo=lineY(low,x),shift=lift*closure*std::max(lo-c,0.f)*edge,lifted=lo-shift;
+            float u=lineY(up,x);u=u+shut*std::max(lifted-u,0.f);
+            for(int y=0;y<64;y++){
+                // Decoded lid above u; own pixels (lower lid moved up by `shift`) below it.
+                if(y<u)take.at<float>(y,x)=std::max(take.at<float>(y,x),edge);
+                float w=y<=lo?std::clamp(1-(lo-y)/std::max(shift*2,1.f),0.f,1.f):std::clamp(1-(y-lo)/fall,0.f,1.f);
+                mapY.at<float>(y,x)=y+shift*w;
+            }
+        }
+    }
+    if(feather>0)GaussianBlur(take,take,cv::Size(0,0),feather);
+    Mat own;remap(patch,own,mapX,mapY,INTER_LINEAR,BORDER_REPLICATE);
+    constexpr int maskBorder=16;
+    Mat mask=eyeMask(original)|eyeMask(redirected),padded=Mat::zeros(64+2*maskBorder,256+2*maskBorder,CV_8U);
+    mask.copyTo(padded(cv::Rect(maskBorder,maskBorder,256,64)));
+    Mat kernel=(Mat_<uchar>(5,5)<<0,0,1,0,0,1,1,1,1,1,1,1,1,1,1,1,1,1,1,1,0,0,1,0,0);
+    dilate(padded,padded,kernel,cv::Point(-1,-1),4,BORDER_REPLICATE);
+    Mat blurred;padded.convertTo(blurred,CV_64F);GaussianBlur(blurred,blurred,cv::Size(15,15),3.4,0,BORDER_REPLICATE);
+    Mat corrected(64,256,CV_8UC3);for(int y=0;y<64;y++)for(int x=0;x<256;x++)for(int c=0;c<3;c++)corrected.at<Vec3b>(y,x)[c]=uchar(std::clamp(decoded[(2-c)*64*256+y*256+x]*255,0.f,255.f)+.5f);
+    Mat sharp;Mat sharpenKernel=(Mat_<float>(3,3)<<0,-.3f,0,-.3f,2.2f,-.3f,0,-.3f,0);filter2D(corrected,sharp,CV_32F,sharpenKernel,cv::Point(-1,-1),0,BORDER_REPLICATE);
+    Mat residual(64,256,CV_32FC3);
+    for(int y=0;y<64;y++)for(int x=0;x<256;x++){
+        float a=float(std::clamp(blurred.at<double>(y+maskBorder,x+maskBorder),0.,255.)/255.),k=take.at<float>(y,x);
+        for(int c=0;c<3;c++){
+            float dec=std::clamp(std::floor(sharp.at<Vec3f>(y,x)[c]+.5f),0.f,255.f),mine=own.at<Vec3b>(y,x)[c];
+            residual.at<Vec3f>(y,x)[c]=(k*dec+(1-k)*mine-patch.at<Vec3b>(y,x)[c])*a;
+        }
+    }
+    Matx33d inverse(h.inv());std::array<Vec3d,4> corners={Vec3d(-1,-1,1),Vec3d(256,-1,1),Vec3d(256,64,1),Vec3d(-1,64,1)};
+    double minx=INFINITY,miny=INFINITY,maxx=-INFINITY,maxy=-INFINITY;
+    for(auto corner:corners){auto q=inverse*corner;if(!std::isfinite(q[2])||std::abs(q[2])<1e-8)throw std::runtime_error("unbounded_eye_projection");double x=q[0]/q[2],y=q[1]/q[2];minx=std::min(minx,x);miny=std::min(miny,y);maxx=std::max(maxx,x);maxy=std::max(maxy,y);}
+    int X0=int(std::clamp(std::floor(minx)-2,0.,double(frame.cols))),Y0=int(std::clamp(std::floor(miny)-2,0.,double(frame.rows))),X1=int(std::clamp(std::ceil(maxx)+3,0.,double(frame.cols))),Y1=int(std::clamp(std::ceil(maxy)+3,0.,double(frame.rows)));
+    if(X1<=X0||Y1<=Y0)return;
+    Matx33d local=inverse;for(int i=0;i<3;i++){local(0,i)-=X0*inverse(2,i);local(1,i)-=Y0*inverse(2,i);}
+    Mat warped;warpPerspective(residual,warped,Mat(local),cv::Size(X1-X0,Y1-Y0),INTER_LINEAR,BORDER_CONSTANT,Scalar(0));
+    for(int y=Y0;y<Y1;y++)for(int x=X0;x<X1;x++)for(int c=0;c<3;c++)frame.at<Vec3b>(y,x)[c]=uchar(std::floor(std::clamp(frame.at<Vec3b>(y,x)[c]+warped.at<Vec3f>(y-Y0,x-X0)[c],0.f,255.f)+.5f));
+}
+// The eye inputs of one processed frame, kept for drawing blinks on it (avatar).
+struct EyeInputs {Mat frame,patch;vector<float> embeddings,labels;Points points;Matx33f homography;double aspect=-1;bool valid=false;};
+double eyeAspect(const Points &p){
+    double s=0;
+    for(int b:{36,42}){double w=norm(p[b]-p[b+3]);s+=(norm(p[b+1]-p[b+5])+norm(p[b+2]-p[b+4]))/(2*w);}
+    return s/2;
+}
+struct State {bool tracking=false,visible=true;int visibilityCount=0;double strength=1;cv::Size size;Points previous;OneEuro filter;BoxState boxes;FeatureState features;};
 }
 
 @implementation LGTensorBuffer
@@ -217,7 +300,13 @@ struct State {bool tracking=false,visible=true;int visibilityCount=0;cv::Size si
     NSString *_lastStatus,*_lastReason;
     NSMutableDictionary<NSString *, NSNumber *> *_stageTimings;
     std::chrono::steady_clock::time_point _stageStart;
+    Vec2f _gazeOffset;
+    EyeInputs _eyes,_closed;
+    NSData *_lastPoints;
 }
+@synthesize eyeInputsOnly = _eyeInputsOnly;
+@synthesize blinkLash = _blinkLash;
+@synthesize blinkFeather = _blinkFeather;
 @synthesize profilingEnabled = _profilingEnabled;
 - (NSDictionary<NSString *, NSNumber *> *)lastStageTimings {return _stageTimings ?: @{};}
 - (void)markStage:(NSString *)name {
@@ -225,9 +314,12 @@ struct State {bool tracking=false,visible=true;int visibilityCount=0;cv::Size si
     auto now=std::chrono::steady_clock::now();
     _stageTimings[name]=@(std::chrono::duration<double,std::milli>(now-_stageStart).count());_stageStart=now;
 }
-- (instancetype)initWithModels:(id<LGModelProvider>)models {if((self=[super init])){_models=models;[self reset];}return self;}
+- (instancetype)initWithModels:(id<LGModelProvider>)models {if((self=[super init])){_models=models;_blinkLash=2;_blinkFeather=1.5f;[self reset];}return self;}
 - (void)reset {_state=std::make_unique<State>();_lastStatus=@"idle";_lastReason=@"";_stageTimings=nil;}
 - (NSString *)lastStatus{return _lastStatus;}
+- (void)setGazeOffsetPitch:(float)pitch yaw:(float)yaw {
+    _gazeOffset={std::isfinite(pitch)?std::clamp(pitch,-.3f,.3f):0.f,std::isfinite(yaw)?std::clamp(yaw,-.5f,.5f):0.f};
+}
 - (NSString *)lastReason{return _lastReason;}
 - (void)infer:(NSString*)key inputs:(std::initializer_list<std::pair<const char*,vector<float>*>>)inputs outputs:(std::initializer_list<std::pair<const char*,vector<float>*>>)outputs {
     NSMutableDictionary *in=[NSMutableDictionary dictionary],*out=[NSMutableDictionary dictionary];
@@ -237,7 +329,7 @@ struct State {bool tracking=false,visible=true;int visibilityCount=0;cv::Size si
     for(auto &item:outputs)for(float v:*item.second)if(!std::isfinite(v))throw std::runtime_error("non_finite_model_output");
 }
 - (Mat)process:(Mat)frame {
-    auto &s=*_state;_lastStatus=@"bypass";_lastReason=@"";
+    auto &s=*_state;_lastStatus=@"bypass";_lastReason=@"";_lastPoints=nil;_eyes.valid=false;
     auto bypass=[&](NSString*reason){_lastReason=reason;return frame;};
     if(s.size!=frame.size()){_state=std::make_unique<State>();_state->size=frame.size();return [self process:frame];}
     cv::Rect crop;
@@ -282,24 +374,34 @@ struct State {bool tracking=false,visible=true;int visibilityCount=0;cv::Size si
     for(int i=0;i<68;i++){points[i]={(kpts[i]-t[1])/t[0]+crop.x,(kpts[i+68]-t[3])/t[2]+crop.y};confidenceMean+=confidence[i];}
     confidenceMean=float(confidenceMean/68);s.filter.filter(points);s.tracking=confidenceMean>=.15f;if(s.tracking)s.previous=points;
     if(confidenceMean<=.15f)return bypass(@"landmark_confidence");
+    {vector<float> xy(136);for(int i=0;i<68;i++){xy[2*i]=points[i].x;xy[2*i+1]=points[i].y;}_lastPoints=[NSData dataWithBytes:xy.data() length:xy.size()*sizeof(float)];}
     Geometry g;
     try{g=geometry(points,frame.cols,frame.rows);}catch(const std::exception&){s.tracking=false;s.filter=OneEuro();s.boxes=BoxState();return bypass(@"invalid_face_geometry");}
     double eyeMean=0;float eyeMin=INFINITY;for(int i:eyeIndices){eyeMean+=confidence[i];eyeMin=std::min(eyeMin,confidence[i]);}
     bool visible=eyeMin>=.1f&&float(eyeMean/8)>=.2f&&std::abs(g.head[0])<=float(30*CV_PI/180)&&std::abs(g.head[1])<float(35*CV_PI/180)&&g.depth<1500;
     if(visible==s.visible)s.visibilityCount=std::min(s.visibilityCount+1,5);else if(s.visibilityCount<1){s.visible=visible;s.visibilityCount=5;}else s.visibilityCount--;
     float minY=INFINITY;for(auto p:points)minY=std::min(minY,p.y);
-    if(!s.visible||int(minY)<0)return bypass(@"eyes_or_head_out_of_range");
+    if(!s.visible||int(minY)<0){s.strength=0;return bypass(@"eyes_or_head_out_of_range");}
+    if(!_eyeInputsOnly){
+        // Beyond the safe range the correction stops at once; inside it changes by small steps.
+        double wanted=headStrength(g.head);s.strength=wanted>0?std::clamp(wanted,s.strength-.2,s.strength+.1):0;
+        if(s.strength<=0)return bypass(@"head_beyond_safe_range");
+    }
     [self markStage:@"geometry_and_gating"];
     Mat patch=warpPatch(frame,g.homography);auto rgb=nchw(patch,true);vector<float>embeddings(1344),labels(12),target(2),decoded(3*64*256),lids(24);
     [self markStage:@"eye_warp"];
     [self infer:@"encoder" inputs:{{"input_image",&rgb}} outputs:{{"embeddings_flat",&embeddings},{"pseudo_labels_flat",&labels}}];
     [self markStage:@"encoder"];
+    if(_eyeInputsOnly){_eyes={frame.clone(),patch.clone(),embeddings,labels,points,g.homography,eyeAspect(points),true};return frame;}
     Vec2f goal=s.features.target(labels,points,g.head);target[0]=goal[0];target[1]=goal[1];
+    // Gaze micro-movements: a small offset from the camera, applied only while the gaze is held
+    // on the camera. It fades out as the person's own gaze is handed through, and during blinks.
+    float hold=float(1-std::max(s.features.pitchAlpha,s.features.yawAlpha));target[0]+=_gazeOffset[0]*hold;target[1]+=_gazeOffset[1]*hold;
     if(std::max(std::abs(goal[0]),std::abs(goal[1]))>CV_PI)throw std::runtime_error("invalid_gaze_target");
     [self markStage:@"gaze_controls"];
     [self infer:@"decoder" inputs:{{"embeddings_flat",&embeddings},{"pseudo_labels_flat",&labels},{"gaze_por",&target}} outputs:{{"gaze_redirected_image",&decoded},{"gaze_landmarks",&lids}}];
     [self markStage:@"decoder"];
-    try{restore(frame,patch,decoded,lids,points,g.homography);}catch(const std::exception&e){return bypass(@(e.what()));}
+    try{restore(frame,patch,decoded,lids,points,g.homography,float(s.strength));}catch(const std::exception&e){return bypass(@(e.what()));}
     [self markStage:@"composite"];
     _lastStatus=@"corrected";return frame;
 }
@@ -315,12 +417,48 @@ struct State {bool tracking=false,visible=true;int visibilityCount=0;cv::Size si
         Mat bgra(int(CVPixelBufferGetHeight(input)),int(CVPixelBufferGetWidth(input)),CV_8UC4,CVPixelBufferGetBaseAddress(input),CVPixelBufferGetBytesPerRow(input));
         if(std::min(bgra.rows,bgra.cols)<16||std::max(bgra.rows,bgra.cols)>4096)throw std::runtime_error("unsupported_frame_dimensions");
         Mat bgr;cvtColor(bgra,bgr,COLOR_BGRA2BGR);[self markStage:@"input_conversion"];Mat result=[self process:bgr];
-        Mat out(bgra.size(),CV_8UC4,CVPixelBufferGetBaseAddress(output),CVPixelBufferGetBytesPerRow(output));cvtColor(result,out,COLOR_BGR2BGRA);
+        if(!_eyeInputsOnly){Mat out(bgra.size(),CV_8UC4,CVPixelBufferGetBaseAddress(output),CVPixelBufferGetBytesPerRow(output));cvtColor(result,out,COLOR_BGR2BGRA);}
         [self markStage:@"output_conversion"];
     }catch(const std::exception&e){
         success=NO;_lastStatus=@"error";_lastReason=@(e.what());
         if(error)*error=[NSError errorWithDomain:@"LockedGaze" code:2 userInfo:@{NSLocalizedDescriptionKey:_lastReason}];
     }
     CVPixelBufferUnlockBaseAddress(output,0);CVPixelBufferUnlockBaseAddress(input,kCVPixelBufferLock_ReadOnly);return success;
+}
+- (NSData *)lastPoints {return _lastPoints;}
+- (double)lastEyeAspect {return _eyes.valid?_eyes.aspect:-1;}
+- (BOOL)rememberClosedEyesOf:(CVPixelBufferRef)input points:(NSData *)pointData {
+    if(CVPixelBufferGetPixelFormatType(input)!=kCVPixelFormatType_32BGRA||pointData.length!=136*sizeof(float))return NO;
+    CVPixelBufferLockBaseAddress(input,kCVPixelBufferLock_ReadOnly);BOOL ok=NO;
+    try{
+        Mat bgra(int(CVPixelBufferGetHeight(input)),int(CVPixelBufferGetWidth(input)),CV_8UC4,CVPixelBufferGetBaseAddress(input),CVPixelBufferGetBytesPerRow(input));
+        Mat frame;cvtColor(bgra,frame,COLOR_BGRA2BGR);
+        Points points;const float *xy=(const float*)pointData.bytes;for(int i=0;i<68;i++)points[i]={xy[2*i],xy[2*i+1]};
+        Geometry g=geometry(points,frame.cols,frame.rows);
+        Mat patch=warpPatch(frame,g.homography);auto rgb=nchw(patch,true);vector<float>embeddings(1344),labels(12);
+        [self infer:@"encoder" inputs:{{"input_image",&rgb}} outputs:{{"embeddings_flat",&embeddings},{"pseudo_labels_flat",&labels}}];
+        _closed={frame.clone(),patch.clone(),embeddings,labels,points,g.homography,eyeAspect(points),true};ok=YES;
+    }catch(const std::exception&){}
+    CVPixelBufferUnlockBaseAddress(input,kCVPixelBufferLock_ReadOnly);return ok;
+}
+// The last kept frame with its eyes redrawn by the decoder from inputs mixed t of the way from its
+// own (open) toward the remembered closed frame's (t may exceed 1), blended over the frame by weight.
+// Below the decoded upper lid the frame's own pixels stay, so the iris never changes.
+- (BOOL)drawBlinkAt:(double)t closure:(double)closure lift:(double)lift weight:(double)weight into:(CVPixelBufferRef)output {
+    if(!_eyes.valid||!_closed.valid||CVPixelBufferGetPixelFormatType(output)!=kCVPixelFormatType_32BGRA||int(CVPixelBufferGetWidth(output))!=_eyes.frame.cols||int(CVPixelBufferGetHeight(output))!=_eyes.frame.rows)return NO;
+    auto mix=[&](const vector<float>&a,const vector<float>&b){vector<float> r(a.size());for(size_t k=0;k<a.size();k++)r[k]=float((1-t)*a[k]+t*b[k]);return r;};
+    vector<float> e=mix(_eyes.embeddings,_closed.embeddings),l=mix(_eyes.labels,_closed.labels);
+    vector<float> target={l[10],l[11]},image(3*64*256),lids(24);
+    Mat f=_eyes.frame.clone();
+    try{
+        [self infer:@"decoder" inputs:{{"embeddings_flat",&e},{"pseudo_labels_flat",&l},{"gaze_por",&target}} outputs:{{"gaze_redirected_image",&image},{"gaze_landmarks",&lids}}];
+        restoreBlink(f,_eyes.patch,image,lids,_eyes.points,_eyes.homography,_blinkLash,_blinkFeather,float(closure),float(lift));
+    }catch(const std::exception&){return NO;}
+    if(weight<1)addWeighted(f,weight,_eyes.frame,1-weight,0,f);
+    CVPixelBufferLockBaseAddress(output,0);
+    Mat out(f.rows,f.cols,CV_8UC4,CVPixelBufferGetBaseAddress(output),CVPixelBufferGetBytesPerRow(output));
+    cvtColor(f,out,COLOR_BGR2BGRA);
+    CVPixelBufferUnlockBaseAddress(output,0);
+    return YES;
 }
 @end

@@ -39,7 +39,7 @@ struct WhatsNewView: View {
             Button("Continue", action: close).keyboardShortcut(.defaultAction)
                 .buttonStyle(CandyButtonStyle(primary: true))
         }
-        .padding(32).frame(width: 440)
+        .padding(32).scrollsIfTallerThanScreen().frame(width: 440)
         .foregroundStyle(CandyTheme.text).tint(CandyTheme.accentInk)
         .background(CandyBackground())
     }
@@ -52,7 +52,7 @@ final class WhatsNewWindow {
 
     func show(version: String) {
         let window = NSWindow(contentRect: .zero, styleMask: [.titled, .closable], backing: .buffered, defer: false)
-        window.title = "What's New in Locked Gaze"
+        window.title = String(localized: "What's New in Locked Gaze")
         window.titlebarAppearsTransparent = true
         window.backgroundColor = CandyTheme.window
         window.isReleasedWhenClosed = false

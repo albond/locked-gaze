@@ -17,10 +17,10 @@ final class PermissionPrompt: NSObject, NSWindowDelegate {
             default: return .denied
             }
         }, request: { _ = await AVCaptureDevice.requestAccess(for: .video) }, prompt: { status in
-            await self.checkAgain(title: "Camera Access Required",
+            await self.checkAgain(title: String(localized: "Camera Access Required"),
                 message: status == .restricted
-                    ? "Camera access is restricted on this Mac. Check Screen Time or your device administrator's settings. After access is allowed, click Check Again."
-                    : "Allow Locked Gaze in System Settings > Privacy & Security > Camera. Then click Check Again to verify access and continue.",
+                    ? String(localized: "Camera access is restricted on this Mac. Check Screen Time, or ask your device administrator. After access is allowed, click Check Again.")
+                    : String(localized: "Turn on Locked Gaze in System Settings > Privacy & Security > Camera. Then click Check Again to continue."),
                 settings: "x-apple.systempreferences:com.apple.preference.security?Privacy_Camera")
         })
     }
@@ -35,20 +35,20 @@ final class PermissionPrompt: NSObject, NSWindowDelegate {
                 let buttonTitle: String
                 if #available(macOS 15.0, *) {
                     settings = "x-apple.systempreferences:com.apple.ExtensionsPreferences?extensionPointIdentifier=com.apple.system_extension.cmio.extension-point"
-                    message = "Open Camera Extensions and turn on Locked Gaze. Then return here and click Check Again."
-                    buttonTitle = "Open Camera Extensions…"
+                    message = String(localized: "Open Camera Extensions and turn on Locked Gaze. Then return here and click Check Again.")
+                    buttonTitle = String(localized: "Open Camera Extensions…")
                 } else {
                     settings = "x-apple.systempreferences:com.apple.preference.security"
-                    message = "Open Privacy & Security and allow the Locked Gaze camera extension. Then return here and click Check Again."
-                    buttonTitle = "Open Privacy & Security…"
+                    message = String(localized: "Open Privacy & Security and allow the Locked Gaze camera extension. Then return here and click Check Again.")
+                    buttonTitle = String(localized: "Open Privacy & Security…")
                 }
-                guard await checkAgain(title: "Camera Extension Approval Required", message: message,
+                guard await checkAgain(title: String(localized: "Camera Extension Approval Required"), message: message,
                     settings: settings, buttonTitle: buttonTitle) else { throw CancellationError() }
             }
         }
     }
 
-    private func checkAgain(title: String, message: String, settings: String, buttonTitle: String = "Open System Settings…") async -> Bool {
+    private func checkAgain(title: String, message: String, settings: String, buttonTitle: String = String(localized: "Open System Settings…")) async -> Bool {
         settingsURL = URL(string: settings)
         // Opening Settings does not dismiss the prompt. The user explicitly
         // returns and rechecks; no timer repeatedly steals keyboard focus.

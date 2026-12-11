@@ -1,0 +1,32 @@
+{
+  "extensionDescription": {
+    "message": "Doar pentru Mac-uri care blochează camera Locked Gaze: o adaugă la întâlniri web. Altfel, nu o activați."
+  },
+  "buttonTurnOn": {
+    "message": "Faceți clic pentru a utiliza Locked Gaze Camera pe acest site"
+  },
+  "buttonTurnOff": {
+    "message": "Locked Gaze Camera este activată pe acest site. Faceți clic pentru a o dezactiva."
+  },
+  "buttonAlwaysOn": {
+    "message": "Locked Gaze Camera este activată pe acest site"
+  },
+  "buttonInsecure": {
+    "message": "Locked Gaze Camera funcționează doar pe site-uri securizate (https)"
+  },
+  "starting": {
+    "message": "Se pornește Locked Gaze…"
+  },
+  "notRunning": {
+    "message": "Locked Gaze nu este deschis"
+  },
+  "notAvailable": {
+    "message": "Locked Gaze nu este disponibil"
+  },
+  "chooseBrowser": {
+    "message": "Alegeți „Browser” din meniul Locked Gaze"
+  },
+  "setUpChrome": {
+    "message": "Deschideți Locked Gaze și alegeți „Configurați Google Chrome”"
+  }
+}

@@ -1,0 +1,250 @@
+/* Ελληνικά (el)
+   Left: the English text used in the code, do not change it. Right: the translation, edit it freely.
+   Keep %@, %lld and %d: they are replaced with a name or a number. */
+
+/* Mode names */
+"Off" = "Ανενεργό";
+"Pass-through" = "Απευθείας";
+"Locked Gaze" = "Locked Gaze";
+"Away" = "Απουσία";
+"Browser" = "Περιηγητής";
+
+/* Camera state and Dock badge */
+"Web" = "Ιστός";
+"Starting…" = "Έναρξη…";
+"On" = "Ενεργό";
+"Pass" = "Απευθ.";
+"Stopping…" = "Διακοπή…";
+
+/* Menu, alerts */
+"Source Camera" = "Κάμερα πηγής";
+"Application resources are missing." = "Λείπουν στοιχεία της εφαρμογής.";
+"Preview…" = "Προεπισκόπηση…";
+"Set Up Google Chrome…" = "Ρύθμιση του Google Chrome…";
+"Set Up Virtual Camera Again…" = "Νέα ρύθμιση εικονικής κάμερας…";
+"Settings…" = "Ρυθμίσεις…";
+"🙏 Please Rate Our App" = "🙏 Βαθμολογήστε την εφαρμογή μας";
+"Quit Locked Gaze" = "Τερματισμός «Locked Gaze»";
+"Locked Gaze is closing." = "Το Locked Gaze κλείνει.";
+"This Mac blocks the Locked Gaze camera" = "Αυτό το Mac αποκλείει την κάμερα Locked Gaze";
+"Use Locked Gaze in the Browser" = "Χρήση του Locked Gaze στον περιηγητή";
+"Not Now" = "Όχι τώρα";
+"The virtual camera is ready. Choose Pass-through or Locked Gaze to use it in other apps." = "Η εικονική κάμερα είναι έτοιμη. Επιλέξτε «Απευθείας» ή «Locked Gaze» για να τη χρησιμοποιήσετε σε άλλες εφαρμογές.";
+"The camera did not start. Check the source camera, then choose Away again." = "Η κάμερα δεν ξεκίνησε. Ελέγξτε την κάμερα πηγής και επιλέξτε ξανά «Απουσία».";
+"Your microphone is in use" = "Το μικρόφωνό σας χρησιμοποιείται";
+"Make sure you have muted it in the call, to avoid awkward situations. Away replaces only your video." = "Βεβαιωθείτε ότι το έχετε σε σίγαση στην κλήση. Διαφορετικά, οι άλλοι μπορεί να ακούσουν κάτι που θα σας φέρει σε δύσκολη θέση. Η «Απουσία» αντικαθιστά μόνο την εικόνα, όχι τον ήχο.";
+"Microphone" = "Μικρόφωνο";
+"OK" = "OK";
+"This Mac blocks the Locked Gaze virtual camera, so %@ is unavailable. Choose Browser to use Locked Gaze in meetings in your web browser, or choose Set Up Virtual Camera Again in the menu after your IT administrator allows it." = "Αυτό το Mac αποκλείει την εικονική κάμερα Locked Gaze, επομένως η λειτουργία «%@» δεν είναι διαθέσιμη. Επιλέξτε «Περιηγητής» για να χρησιμοποιήσετε το Locked Gaze σε συσκέψεις στον περιηγητή ιστού ή επιλέξτε «Νέα ρύθμιση εικονικής κάμερας» στο μενού, αφού το επιτρέψει ο διαχειριστής IT.";
+"Away starts from Pass-through or Locked Gaze. Choose one of them first, then Away." = "Η «Απουσία» ξεκινά από «Απευθείας» ή «Locked Gaze». Επιλέξτε πρώτα ένα από αυτά και μετά «Απουσία».";
+"Set Up Google Chrome?" = "Ρύθμιση του Google Chrome;";
+"To use Locked Gaze in web meetings in Chrome (Google Meet, Microsoft Teams, Zoom and others), add the Locked Gaze extension to Chrome. In Safari, turn on Locked Gaze Camera in Safari Settings > Extensions instead. You can do this later from the menu." = "Για να χρησιμοποιήσετε το Locked Gaze σε διαδικτυακές συσκέψεις στο Chrome (Google Meet, Microsoft Teams, Zoom και άλλες), προσθέστε την επέκταση Locked Gaze στο Chrome. Στο Safari, ενεργοποιήστε το Locked Gaze Camera από τις Ρυθμίσεις Safari > Επεκτάσεις. Μπορείτε να το κάνετε και αργότερα από το μενού.";
+"Set Up Chrome…" = "Ρύθμιση του Chrome…";
+
+/* Source Camera menu */
+"Automatic (System Preferred)" = "Αυτόματα (προτίμηση συστήματος)";
+"Selected Camera Unavailable" = "Η επιλεγμένη κάμερα δεν είναι διαθέσιμη";
+"No Cameras Connected" = "Δεν υπάρχουν συνδεδεμένες κάμερες";
+
+/* Mode and Camera panel */
+"Hide Source Cameras" = "Απόκρυψη καμερών πηγής";
+"Show Source Cameras" = "Εμφάνιση καμερών πηγής";
+"Mode" = "Λειτουργία";
+
+/* What's New, permission window, About */
+"Apple M%@ or a newer chip" = "τσιπ Apple M%@ ή νεότερο";
+"Locked Gaze requires %@. This Mac has: %@." = "Το Locked Gaze απαιτεί %@. Αυτό το Mac διαθέτει: %@.";
+"Away wherever you switch modes" = "«Απουσία» όπου κι αν αλλάζετε λειτουργία";
+"Choose Away in the menu, the Mode and Camera panel, the widget or Control Center. If a microphone is in use, Locked Gaze reminds you to mute it in the call." = "Επιλέξτε «Απουσία» στο μενού, στον πίνακα «Λειτουργία και κάμερα», στο widget ή στο Κέντρο ελέγχου. Αν χρησιμοποιείται μικρόφωνο, το Locked Gaze σάς υπενθυμίζει να το θέσετε σε σίγαση στην κλήση.";
+"Natural Eye Movements" = "Φυσικές κινήσεις ματιών";
+"Choose it in Settings: your gaze stays on the camera but now and then moves a little, as people's eyes do, just below the camera or along a line of text. Settings can also show Browser mode." = "Επιλέξτε τις στις Ρυθμίσεις: το βλέμμα σας μένει στην κάμερα, αλλά πού και πού κινείται λίγο, όπως σε όλους τους ανθρώπους, ακριβώς κάτω από την κάμερα ή κατά μήκος μιας γραμμής κειμένου. Στις Ρυθμίσεις μπορείτε επίσης να εμφανίσετε τη λειτουργία «Περιηγητής».";
+"Kept only in memory" = "Μόνο στη μνήμη";
+"The Away avatar is never saved and is gone when you quit Locked Gaze. During Away, your call receives it like your live video." = "Το άβαταρ απουσίας δεν αποθηκεύεται ποτέ και χάνεται όταν τερματίζετε το Locked Gaze. Στην «Απουσία», η κλήση το λαμβάνει όπως το ζωντανό σας βίντεο.";
+"Private by design" = "Σχεδιασμένο για απόρρητο";
+"Cancel" = "Ακύρωση";
+"Check Again" = "Νέος έλεγχος";
+"Your camera frames stay on your Mac." = "Η εικόνα της κάμερας μένει στο Mac σας.";
+"Keep your eyes on the conversation." = "Κρατήστε το βλέμμα σας στη συζήτηση.";
+"Version %@" = "Έκδοση %@";
+"On-device" = "Στο Mac σας";
+"Private" = "Ιδιωτικό";
+"Offline" = "Εκτός σύνδεσης";
+"Stay present. Stay yourself." = "Πιο κοντά στους άλλους. Πάντα εσείς.";
+"A little help with eye contact, so you can focus on the people on your screen." = "Μια μικρή βοήθεια στην οπτική επαφή, για να εστιάζετε στους ανθρώπους στην οθόνη σας.";
+"No video uploads. No saved recordings: your Away avatar stays in memory until you quit." = "Δεν μεταφορτώνεται κανένα βίντεο. Δεν αποθηκεύεται καμία εγγραφή: το άβαταρ απουσίας μένει στη μνήμη μέχρι να τερματίσετε την εφαρμογή.";
+"Follow on GitHub" = "Ακολουθήστε στο GitHub";
+"Open github.com/albond/locked-gaze in your browser" = "Άνοιγμα του github.com/albond/locked-gaze στον περιηγητή";
+"Follow Locked Gaze on GitHub" = "Ακολουθήστε το Locked Gaze στο GitHub";
+"Made for Mac by albond" = "Δημιουργήθηκε για Mac από albond";
+
+/* What's New window */
+"What's New" = "Τι νέο υπάρχει";
+"Locked Gaze %@" = "Locked Gaze %@";
+"Continue" = "Συνέχεια";
+"What's New in Locked Gaze" = "Τι νέο υπάρχει στο Locked Gaze";
+
+/* Settings */
+"Settings" = "Ρυθμίσεις";
+"About" = "Πληροφορίες";
+"Eye Movements" = "Κινήσεις ματιών";
+"Your gaze stays exactly on the camera." = "Το βλέμμα σας μένει ακριβώς στην κάμερα.";
+"Your gaze stays on the camera, but now and then moves a little, as people's eyes do: just below the camera, or along a line of text, then back." = "Το βλέμμα σας μένει στην κάμερα, αλλά πού και πού κινείται λίγο, όπως σε όλους τους ανθρώπους: ακριβώς κάτω από την κάμερα ή κατά μήκος μιας γραμμής κειμένου, και μετά επιστρέφει.";
+"Reading direction" = "Κατεύθυνση ανάγνωσης";
+"Browser Mode" = "Λειτουργία «Περιηγητής»";
+"Show Browser mode" = "Εμφάνιση λειτουργίας «Περιηγητής»";
+"Always on here: your Mac's management blocks the Locked Gaze camera, so meetings in Safari or Chrome are the way to use Locked Gaze." = "Εδώ είναι πάντα ενεργή: η διαχείριση του Mac σας αποκλείει την κάμερα Locked Gaze, επομένως μπορείτε να χρησιμοποιείτε το Locked Gaze σε συσκέψεις στο Safari ή στο Chrome.";
+"Use Locked Gaze in meetings in Safari or Chrome, without the Locked Gaze camera. Adds Browser to the menu and the Mode and Camera panel." = "Χρησιμοποιήστε το Locked Gaze σε συσκέψεις στο Safari ή στο Chrome, χωρίς την κάμερα Locked Gaze. Προσθέτει την επιλογή «Περιηγητής» στο μενού και στον πίνακα «Λειτουργία και κάμερα».";
+"Changes apply right away, also during a call." = "Οι αλλαγές εφαρμόζονται αμέσως, ακόμη και κατά τη διάρκεια κλήσης.";
+"Locked Gaze Settings" = "Ρυθμίσεις Locked Gaze";
+
+/* Settings: choices */
+"Look Straight" = "Σταθερό βλέμμα";
+"Left to Right" = "Αριστερά προς δεξιά";
+"Right to Left" = "Δεξιά προς αριστερά";
+
+/* Preview window */
+"Preview" = "Προεπισκόπηση";
+"Original" = "Αρχική εικόνα";
+"Preview frames stay on your Mac and are never saved." = "Η εικόνα της προεπισκόπησης μένει στο Mac σας και δεν αποθηκεύεται ποτέ.";
+"Away: calls see the avatar on the right while you are away." = "Απουσία: στις κλήσεις φαίνεται το άβαταρ στα δεξιά όσο λείπετε.";
+"Locked Gaze is off. Choose Locked Gaze to send the view on the right to calls." = "Το Locked Gaze είναι ανενεργό. Επιλέξτε «Locked Gaze» για να στέλνετε στις κλήσεις την εικόνα στα δεξιά.";
+"Locked Gaze is off. Choose Browser to send the view on the right to calls." = "Το Locked Gaze είναι ανενεργό. Επιλέξτε «Περιηγητής» για να στέλνετε στις κλήσεις την εικόνα στα δεξιά.";
+"Pass-through: calls receive the original view on the left." = "Απευθείας: οι κλήσεις λαμβάνουν την αρχική εικόνα στα αριστερά.";
+"Calls using the Locked Gaze camera see the view on the right." = "Στις κλήσεις που χρησιμοποιούν την κάμερα Locked Gaze φαίνεται η εικόνα στα δεξιά.";
+"Away: calls see your avatar while your camera rests." = "Απουσία: στις κλήσεις φαίνεται το άβαταρ, ενώ η κάμερα ξεκουράζεται.";
+"Browser: meetings in your web browser that choose Locked Gaze Camera see the view on the right." = "Περιηγητής: στις συσκέψεις στον περιηγητή ιστού όπου έχει επιλεγεί το Locked Gaze Camera φαίνεται η εικόνα στα δεξιά.";
+"View" = "Προβολή";
+"Show the corrected camera or your Away avatar on the right" = "Εμφάνιση της διορθωμένης εικόνας ή του άβαταρ απουσίας στα δεξιά";
+"Source camera for the preview and the Locked Gaze camera" = "Κάμερα πηγής για την προεπισκόπηση και την κάμερα Locked Gaze";
+"Locked Gaze view" = "Εικόνα του Locked Gaze";
+"Original camera view" = "Αρχική εικόνα της κάμερας";
+"Starting camera…" = "Έναρξη κάμερας…";
+"Preview unavailable" = "Η προεπισκόπηση δεν είναι διαθέσιμη";
+"Locked Gaze Preview" = "Προεπισκόπηση Locked Gaze";
+
+/* Away */
+"Done" = "Τέλος";
+
+/* Away problems */
+"The Away avatar could not be created or shown (error %d)." = "Δεν ήταν δυνατή η δημιουργία ή η εμφάνιση του άβαταρ απουσίας (σφάλμα %d).";
+
+/* Permission windows */
+"Camera Access Required" = "Απαιτείται πρόσβαση στην κάμερα";
+"Camera access is restricted on this Mac. Check Screen Time, or ask your device administrator. After access is allowed, click Check Again." = "Η πρόσβαση στην κάμερα είναι περιορισμένη σε αυτό το Mac. Ελέγξτε τη ρύθμιση «Χρόνος επί οθόνης» ή ρωτήστε τον διαχειριστή της συσκευής. Μόλις επιτραπεί η πρόσβαση, κάντε κλικ στο «Νέος έλεγχος».";
+"Turn on Locked Gaze in System Settings > Privacy & Security > Camera. Then click Check Again to continue." = "Ενεργοποιήστε το Locked Gaze στις Ρυθμίσεις συστήματος > Απόρρητο και ασφάλεια > Κάμερα. Μετά, κάντε κλικ στο «Νέος έλεγχος» για να συνεχίσετε.";
+"Open Camera Extensions and turn on Locked Gaze. Then return here and click Check Again." = "Ανοίξτε τις «Επεκτάσεις καμερών» και ενεργοποιήστε το Locked Gaze. Μετά, επιστρέψτε εδώ και κάντε κλικ στο «Νέος έλεγχος».";
+"Open Camera Extensions…" = "Άνοιγμα: Επεκτάσεις καμερών…";
+"Open Privacy & Security and allow the Locked Gaze camera extension. Then return here and click Check Again." = "Ανοίξτε την ενότητα «Απόρρητο και ασφάλεια» και επιτρέψτε την επέκταση κάμερας Locked Gaze. Μετά, επιστρέψτε εδώ και κάντε κλικ στο «Νέος έλεγχος».";
+"Open Privacy & Security…" = "Άνοιγμα: Απόρρητο και ασφάλεια…";
+"Camera Extension Approval Required" = "Απαιτείται έγκριση της επέκτασης κάμερας";
+"Open System Settings…" = "Άνοιγμα: Ρυθμίσεις συστήματος…";
+
+/* Camera extension */
+"Allow the Locked Gaze camera extension in System Settings, then click Check Again. On macOS 15 or later, open General > Login Items & Extensions > Camera Extensions. On macOS 14, open Privacy & Security." = "Επιτρέψτε την επέκταση κάμερας Locked Gaze στις Ρυθμίσεις συστήματος και κάντε κλικ στο «Νέος έλεγχος». Σε macOS 15 ή νεότερη έκδοση, ανοίξτε Γενικά > Στοιχεία εισόδου και επεκτάσεις > Επεκτάσεις καμερών. Σε macOS 14, ανοίξτε την ενότητα «Απόρρητο και ασφάλεια».";
+"Restart your Mac to finish installing the camera extension." = "Επανεκκινήστε το Mac για να ολοκληρωθεί η εγκατάσταση της επέκτασης κάμερας.";
+"Your organization's policy for this Mac blocks the Locked Gaze camera extension, so other apps can't use the Locked Gaze camera. Ask your IT administrator to allow this system extension: %@. Choose Browser to use Locked Gaze in meetings in your web browser; Preview still works." = "Η πολιτική του οργανισμού σας για αυτό το Mac αποκλείει την επέκταση κάμερας Locked Gaze, επομένως άλλες εφαρμογές δεν μπορούν να χρησιμοποιήσουν την κάμερα Locked Gaze. Ζητήστε από τον διαχειριστή IT να επιτρέψει αυτή την επέκταση συστήματος: %@. Επιλέξτε «Περιηγητής» για να χρησιμοποιήσετε το Locked Gaze σε συσκέψεις στον περιηγητή ιστού. Η «Προεπισκόπηση» εξακολουθεί να λειτουργεί.";
+
+/* Chrome setup window */
+"Save the Locked Gaze Extension for Chrome" = "Αποθήκευση της επέκτασης Locked Gaze για το Chrome";
+"Choose where to keep the extension folder. Chrome loads it from here, so keep the folder; Locked Gaze updates it after app updates." = "Επιλέξτε πού θα φυλάσσεται ο φάκελος της επέκτασης. Το Chrome τη φορτώνει από εκεί, γι’ αυτό μη διαγράψετε τον φάκελο. Το Locked Gaze τον ενημερώνει μετά τις ενημερώσεις της εφαρμογής.";
+"Save" = "Αποθήκευση";
+"Connect Google Chrome" = "Σύνδεση του Google Chrome";
+"Click Save so that the Locked Gaze extension in Google Chrome can receive video from Locked Gaze. The file tells Chrome where the Locked Gaze helper is; nothing leaves your Mac." = "Κάντε κλικ στο «Αποθήκευση» για να μπορεί η επέκταση Locked Gaze στο Google Chrome να λαμβάνει βίντεο από το Locked Gaze. Το αρχείο δείχνει στο Chrome πού βρίσκεται το βοηθητικό πρόγραμμα του Locked Gaze. Τίποτα δεν φεύγει από το Mac σας.";
+"Add Locked Gaze to Chrome" = "Προσθήκη του Locked Gaze στο Chrome";
+"Do these steps once, in order." = "Κάντε αυτά τα βήματα μία φορά, με τη σειρά.";
+"Save the extension folder" = "Αποθηκεύστε τον φάκελο της επέκτασης";
+"Saved to %@. Keep this folder: Chrome loads the extension from it." = "Αποθηκεύτηκε στη θέση %@. Μη διαγράψετε αυτόν τον φάκελο: το Chrome φορτώνει την επέκταση από εκεί.";
+"Locked Gaze includes the Chrome extension. Choose where to save its folder, for example Documents." = "Το Locked Gaze περιλαμβάνει την επέκταση για το Chrome. Επιλέξτε πού θα αποθηκευτεί ο φάκελός της, για παράδειγμα στα Έγγραφα.";
+"Save Extension Folder…" = "Αποθήκευση φακέλου επέκτασης…";
+"Show in Finder" = "Εμφάνιση στο Finder";
+"Save Elsewhere…" = "Αποθήκευση αλλού…";
+"Let Chrome start Locked Gaze" = "Επιτρέψτε στο Chrome να ξεκινά το Locked Gaze";
+"Done. Chrome can reach Locked Gaze on this Mac; nothing goes online." = "Έτοιμο. Το Chrome μπορεί να επικοινωνεί με το Locked Gaze σε αυτό το Mac. Τίποτα δεν στέλνεται στο διαδίκτυο.";
+"Save a small file in Chrome's folder; the save window opens there with the name filled in. Just click Save." = "Αποθηκεύστε ένα μικρό αρχείο στον φάκελο του Chrome. Το παράθυρο αποθήκευσης ανοίγει εκεί, με το όνομα ήδη συμπληρωμένο. Απλώς κάντε κλικ στο «Αποθήκευση».";
+"Allow Chrome…" = "Να επιτρέπεται το Chrome…";
+"Open Chrome's Extensions page" = "Ανοίξτε τη σελίδα «Επεκτάσεις» του Chrome";
+"Chrome does not let apps open this page, so go there by its address: click Chrome's address bar, paste with ⌘V and press Return." = "Το Chrome δεν αφήνει τις εφαρμογές να ανοίξουν αυτή τη σελίδα, γι’ αυτό μεταβείτε εκεί με τη διεύθυνσή της: κάντε κλικ στη γραμμή διευθύνσεων του Chrome, επικολλήστε με ⌘V και πατήστε Return.";
+"Copied — Open Chrome Again" = "Αντιγράφηκε. Άνοιγμα του Chrome ξανά";
+"Copy Address and Open Chrome" = "Αντιγραφή διεύθυνσης και άνοιγμα του Chrome";
+"Turn on Developer mode" = "Ενεργοποιήστε τη «Λειτουργία για προγραμματιστές»";
+"The switch is in the top-right corner of that page." = "Ο διακόπτης βρίσκεται στην πάνω δεξιά γωνία αυτής της σελίδας.";
+"Click Load unpacked" = "Κάντε κλικ στο «Φόρτωση ανεπτυγμένης επέκτασης»";
+"Choose the folder you saved in step 1: %@." = "Επιλέξτε τον φάκελο που αποθηκεύσατε στο βήμα 1: %@.";
+"Choose the folder you saved in step 1." = "Επιλέξτε τον φάκελο που αποθηκεύσατε στο βήμα 1.";
+"Pick the camera in your meeting" = "Επιλέξτε την κάμερα στη σύσκεψή σας";
+"In Google Meet, Microsoft Teams, Zoom, Webex, Jitsi, Whereby, Slack or Discord in Chrome, choose Locked Gaze Camera, with Browser selected in Locked Gaze. Chrome asks once per site to allow the camera." = "Στο Google Meet, Microsoft Teams, Zoom, Webex, Jitsi, Whereby, Slack ή Discord στο Chrome, επιλέξτε Locked Gaze Camera, έχοντας επιλέξει «Περιηγητής» στο Locked Gaze. Το Chrome ζητά άδεια χρήσης της κάμερας μία φορά για κάθε ιστότοπο.";
+"Copy" = "Αντιγραφή";
+"Copy the address" = "Αντιγραφή της διεύθυνσης";
+"Address: chrome://extensions" = "Διεύθυνση: chrome://extensions";
+"Step %lld, done" = "Βήμα %lld, ολοκληρώθηκε";
+"Step %lld" = "Βήμα %lld";
+
+/* Camera problems */
+"Turn on Locked Gaze in System Settings > Privacy & Security > Camera." = "Ενεργοποιήστε το Locked Gaze στις Ρυθμίσεις συστήματος > Απόρρητο και ασφάλεια > Κάμερα.";
+"Could not connect to the camera." = "Δεν ήταν δυνατή η σύνδεση με την κάμερα.";
+"The camera could not start." = "Δεν ήταν δυνατή η έναρξη της κάμερας.";
+"The camera stream was interrupted. Reconnect your camera and choose the mode again." = "Η ροή της κάμερας διακόπηκε. Συνδέστε ξανά την κάμερα και επιλέξτε ξανά τη λειτουργία.";
+"The source camera was disconnected." = "Η κάμερα πηγής αποσυνδέθηκε.";
+"Away could not start. Choose it again." = "Δεν ήταν δυνατή η έναρξη της λειτουργίας «Απουσία». Επιλέξτε την ξανά.";
+"The source camera could not start again. Choose the mode again, or choose Off." = "Δεν ήταν δυνατή η επανεκκίνηση της κάμερας πηγής. Επιλέξτε ξανά τη λειτουργία ή επιλέξτε «Ανενεργό».";
+"The source camera did not send a picture, so Away keeps playing. Choose the mode again, or choose Off." = "Η κάμερα πηγής δεν έστειλε εικόνα, επομένως η «Απουσία» συνεχίζεται. Επιλέξτε ξανά τη λειτουργία ή επιλέξτε «Ανενεργό».";
+
+/* Camera problems: state */
+"The camera is changing state. Try again in a moment." = "Η κατάσταση της κάμερας αλλάζει. Δοκιμάστε ξανά σε λίγο.";
+
+/* Camera problems: modes */
+"Away starts from Pass-through, Locked Gaze or Browser. Choose one of them first, then Away." = "Η «Απουσία» ξεκινά από «Απευθείας», «Locked Gaze» ή «Περιηγητής». Επιλέξτε πρώτα ένα από αυτά και μετά «Απουσία».";
+
+/* Camera problems: choice of camera */
+"The selected camera is unavailable. Reconnect it or choose another source camera." = "Η επιλεγμένη κάμερα δεν είναι διαθέσιμη. Συνδέστε την ξανά ή επιλέξτε άλλη κάμερα πηγής.";
+"Connect a webcam or an iPhone using Continuity Camera." = "Συνδέστε μια κάμερα web ή ένα iPhone μέσω της Κάμερας Συνέχισης.";
+
+/* Virtual camera problems */
+"The virtual camera service did not respond. Choose the mode again." = "Η υπηρεσία εικονικής κάμερας δεν ανταποκρίθηκε. Επιλέξτε ξανά τη λειτουργία.";
+"The virtual camera connection was interrupted. Choose the mode again." = "Η σύνδεση με την εικονική κάμερα διακόπηκε. Επιλέξτε ξανά τη λειτουργία.";
+"The virtual camera stopped responding. Choose the mode again." = "Η εικονική κάμερα σταμάτησε να ανταποκρίνεται. Επιλέξτε ξανά τη λειτουργία.";
+
+/* Virtual camera problems: start */
+"macOS has not connected the virtual camera yet. Wait a moment and choose the mode again." = "Το macOS δεν έχει συνδέσει ακόμη την εικονική κάμερα. Περιμένετε λίγο και επιλέξτε ξανά τη λειτουργία.";
+
+/* Technical problem */
+"Locked Gaze ran into a technical problem (%@). Quit Locked Gaze and open it again." = "Το Locked Gaze αντιμετώπισε ένα τεχνικό πρόβλημα (%@). Τερματίστε το Locked Gaze και ανοίξτε το ξανά.";
+
+/* Widget */
+"Switch between Off, Pass-through, Locked Gaze and Away." = "Εναλλαγή μεταξύ «Ανενεργό», «Απευθείας», «Locked Gaze» και «Απουσία».";
+
+/* Control Center */
+"Locked Gaze ›" = "Locked Gaze ›";
+"Mode and Camera" = "Λειτουργία και κάμερα";
+"Open a panel to switch the mode and choose the source camera." = "Ανοίξτε έναν πίνακα για να αλλάξετε λειτουργία και να επιλέξετε την κάμερα πηγής.";
+"Correct eye contact. Add Pass-through, Away, Browser and Off next to it for a full mode switch." = "Διορθώστε την οπτική επαφή. Προσθέστε δίπλα «Απευθείας», «Απουσία», «Περιηγητής» και «Ανενεργό» για να έχετε όλες τις λειτουργίες πρόχειρες.";
+"Send your original camera through the Locked Gaze camera." = "Στείλτε την αρχική εικόνα της κάμεράς σας μέσω της κάμερας Locked Gaze.";
+"Locked Gaze Off" = "Locked Gaze ανενεργό";
+"Stop the Locked Gaze camera." = "Διακόψτε την κάμερα Locked Gaze.";
+"Show your Away avatar while you are away. If you have none yet, Locked Gaze asks you to create one." = "Εμφανίστε το άβαταρ απουσίας σας όσο λείπετε. Αν δεν έχετε ακόμη, το Locked Gaze σάς ζητά να δημιουργήσετε ένα.";
+"Correct eye contact for meetings in your web browser only." = "Διορθώστε την οπτική επαφή μόνο για συσκέψεις στον περιηγητή ιστού.";
+
+/* Shortcuts and Control Center actions */
+"Open Locked Gaze and try again." = "Ανοίξτε το Locked Gaze και δοκιμάστε ξανά.";
+"Choose Locked Gaze Mode" = "Επιλογή λειτουργίας Locked Gaze";
+"Switch Locked Gaze off, to pass-through, to eye contact correction, to your Away avatar, or to eye contact correction for web browsers only." = "Απενεργοποιήστε το Locked Gaze ή μεταβείτε στην αρχική εικόνα, στη διόρθωση οπτικής επαφής, στο άβαταρ απουσίας σας ή στη διόρθωση οπτικής επαφής μόνο για περιηγητές ιστού.";
+"Set Locked Gaze" = "Ενεργοποίηση ή απενεργοποίηση Locked Gaze";
+"Turn eye contact correction on, or switch Locked Gaze off." = "Ενεργοποιήστε τη διόρθωση οπτικής επαφής ή απενεργοποιήστε το Locked Gaze.";
+"Set Pass-through" = "Ενεργοποίηση ή απενεργοποίηση «Απευθείας»";
+"Send the original camera through Locked Gaze, or switch Locked Gaze off." = "Στείλτε την αρχική εικόνα της κάμερας μέσω του Locked Gaze ή απενεργοποιήστε το Locked Gaze.";
+"Switch Locked Gaze Off" = "Απενεργοποίηση Locked Gaze";
+"Set Away" = "Ενεργοποίηση ή απενεργοποίηση «Απουσία»";
+"Show your Away avatar while you are away, or switch Locked Gaze off." = "Εμφανίστε το άβαταρ απουσίας σας όσο λείπετε ή απενεργοποιήστε το Locked Gaze.";
+"Set Browser" = "Ενεργοποίηση ή απενεργοποίηση «Περιηγητής»";
+"Correct eye contact for meetings in your web browser only, or switch Locked Gaze off." = "Διορθώστε την οπτική επαφή μόνο για συσκέψεις στον περιηγητή ιστού ή απενεργοποιήστε το Locked Gaze.";
+"Show Locked Gaze Mode and Camera" = "Εμφάνιση «Λειτουργία και κάμερα» του Locked Gaze";
+"Open a panel to switch the Locked Gaze mode and choose the source camera." = "Ανοίξτε έναν πίνακα για να αλλάξετε τη λειτουργία του Locked Gaze και να επιλέξετε την κάμερα πηγής.";
+"Look at the dot and blink once" = "Κοιτάξτε την κουκκίδα και ανοιγοκλείστε τα μάτια μία φορά";
+"Stay in view, alone, with nothing in front of your face" = "Μείνετε στο πλάνο, χωρίς άλλο άτομο και χωρίς τίποτα μπροστά στο πρόσωπό σας";
+"Ready" = "Έτοιμο";
+"Done. You can step away." = "Έτοιμο. Μπορείτε να απομακρυνθείτε.";
+"Locked Gaze could not see your face. Sit in front of the camera and choose Away again." = "Το Locked Gaze δεν μπόρεσε να δει το πρόσωπό σας. Καθίστε μπροστά στην κάμερα και επιλέξτε ξανά «Απουσία».";
+"Locked Gaze did not see you blink. Choose Away again, look at the dot and blink once." = "Το Locked Gaze δεν σας είδε να ανοιγοκλείνετε τα μάτια. Επιλέξτε ξανά «Απουσία», κοιτάξτε την κουκκίδα και ανοιγοκλείστε τα μάτια μία φορά.";
+"The camera stopped sending frames. Choose Away again." = "Η κάμερα σταμάτησε να στέλνει εικόνα. Επιλέξτε ξανά «Απουσία».";
+"Choose Away once to see it here" = "Επιλέξτε μία φορά «Απουσία» για να τη δείτε εδώ";
+"Choose Away when you step away, look at the dot in the middle of the screen and blink once. The call sees your avatar while your camera rests. Choose Pass-through or Locked Gaze to come back." = "Επιλέξτε «Απουσία» όταν απομακρύνεστε, κοιτάξτε την κουκκίδα στο κέντρο της οθόνης και ανοιγοκλείστε τα μάτια μία φορά. Στην κλήση φαίνεται το άβαταρ, ενώ η κάμερα ξεκουράζεται. Επιλέξτε «Απευθείας» ή «Locked Gaze» για να επιστρέψετε.";

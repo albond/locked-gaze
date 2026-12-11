@@ -1,0 +1,250 @@
+/* Türkçe (tr)
+   Left: the English text used in the code, do not change it. Right: the translation, edit it freely.
+   Keep %@, %lld and %d: they are replaced with a name or a number. */
+
+/* Mode names */
+"Off" = "Kapalı";
+"Pass-through" = "Özgün";
+"Locked Gaze" = "Locked Gaze";
+"Away" = "Mola";
+"Browser" = "Tarayıcı";
+
+/* Camera state and Dock badge */
+"Web" = "Web";
+"Starting…" = "Başlatılıyor…";
+"On" = "Açık";
+"Pass" = "Özgün";
+"Stopping…" = "Durduruluyor…";
+
+/* Menu, alerts */
+"Source Camera" = "Kaynak Kamera";
+"Application resources are missing." = "Uygulamanın kaynakları eksik.";
+"Preview…" = "Önizleme…";
+"Set Up Google Chrome…" = "Google Chrome’u Ayarla…";
+"Set Up Virtual Camera Again…" = "Sanal Kamerayı Yeniden Ayarla…";
+"Settings…" = "Ayarlar…";
+"🙏 Please Rate Our App" = "🙏 Uygulamamızı Puanlayın";
+"Quit Locked Gaze" = "Çık: Locked Gaze";
+"Locked Gaze is closing." = "Locked Gaze kapanıyor.";
+"This Mac blocks the Locked Gaze camera" = "Bu Mac, Locked Gaze kamerasını engelliyor";
+"Use Locked Gaze in the Browser" = "Locked Gaze’i Tarayıcıda Kullanın";
+"Not Now" = "Sonra";
+"The virtual camera is ready. Choose Pass-through or Locked Gaze to use it in other apps." = "Sanal kamera hazır. Diğer uygulamalarda kullanmak için “Özgün” veya “Locked Gaze” modunu seçin.";
+"The camera did not start. Check the source camera, then choose Away again." = "Kamera başlamadı. Kaynak kamerayı denetleyin, sonra yeniden “Mola” modunu seçin.";
+"Your microphone is in use" = "Mikrofonunuz kullanımda";
+"Make sure you have muted it in the call, to avoid awkward situations. Away replaces only your video." = "Görüşmede mikrofonunuzun sesini kapattığınızdan emin olun; yoksa başkaları duymasını istemediğiniz şeyleri duyabilir. “Mola” yalnızca görüntünüzün yerini alır, sesinizin değil.";
+"Microphone" = "Mikrofon";
+"OK" = "Tamam";
+"This Mac blocks the Locked Gaze virtual camera, so %@ is unavailable. Choose Browser to use Locked Gaze in meetings in your web browser, or choose Set Up Virtual Camera Again in the menu after your IT administrator allows it." = "Bu Mac, Locked Gaze sanal kamerasını engellediği için “%@” modu kullanılamıyor. Locked Gaze’i web tarayıcınızdaki toplantılarda kullanmak için “Tarayıcı” modunu seçin veya BT yöneticiniz izin verdikten sonra menüden “Sanal Kamerayı Yeniden Ayarla” komutunu seçin.";
+"Away starts from Pass-through or Locked Gaze. Choose one of them first, then Away." = "“Mola” modu yalnızca “Özgün” veya “Locked Gaze” modundayken başlatılabilir. Önce bunlardan birini, sonra “Mola” modunu seçin.";
+"Set Up Google Chrome?" = "Google Chrome ayarlansın mı?";
+"To use Locked Gaze in web meetings in Chrome (Google Meet, Microsoft Teams, Zoom and others), add the Locked Gaze extension to Chrome. In Safari, turn on Locked Gaze Camera in Safari Settings > Extensions instead. You can do this later from the menu." = "Locked Gaze’i Chrome’daki web toplantılarında (Google Meet, Microsoft Teams, Zoom ve diğerleri) kullanmak için Chrome’a Locked Gaze uzantısını ekleyin. Safari’de ise Safari > Ayarlar > Genişletmeler bölümünde Locked Gaze Camera genişletmesini açın. Bunu daha sonra menüden yapabilirsiniz.";
+"Set Up Chrome…" = "Chrome’u Ayarla…";
+
+/* Source Camera menu */
+"Automatic (System Preferred)" = "Otomatik (Sistemin Tercihi)";
+"Selected Camera Unavailable" = "Seçilen Kamera Kullanılamıyor";
+"No Cameras Connected" = "Bağlı Kamera Yok";
+
+/* Mode and Camera panel */
+"Hide Source Cameras" = "Kaynak Kameraları Gizle";
+"Show Source Cameras" = "Kaynak Kameraları Göster";
+"Mode" = "Mod";
+
+/* What's New, permission window, About */
+"Apple M%@ or a newer chip" = "Apple M%@ veya daha yeni bir çip";
+"Locked Gaze requires %@. This Mac has: %@." = "Locked Gaze için gereken: %@. Bu Mac’teki çip: %@.";
+"Away wherever you switch modes" = "Mod değiştirdiğiniz her yerde “Mola”";
+"Choose Away in the menu, the Mode and Camera panel, the widget or Control Center. If a microphone is in use, Locked Gaze reminds you to mute it in the call." = "Menüde, “Mod ve Kamera” panelinde, araç takımında veya Denetim Merkezi’nde “Mola” modunu seçin. Bir mikrofon kullanımdaysa Locked Gaze, görüşmede sesini kapatmanızı anımsatır.";
+"Natural Eye Movements" = "Doğal Göz Hareketleri";
+"Choose it in Settings: your gaze stays on the camera but now and then moves a little, as people's eyes do, just below the camera or along a line of text. Settings can also show Browser mode." = "Bunu “Ayarlar” bölümünde seçin: Bakışınız kamerada kalır ama arada bir, gözlerin doğal olarak yaptığı gibi, kameranın hemen altına veya bir metin satırı boyunca biraz kayar. “Ayarlar” bölümünden “Tarayıcı” modunu da gösterebilirsiniz.";
+"Kept only in memory" = "Yalnızca bellekte tutulur";
+"The Away avatar is never saved and is gone when you quit Locked Gaze. During Away, your call receives it like your live video." = "Mola avatarı asla kaydedilmez ve Locked Gaze’den çıktığınızda silinir. “Mola” sırasında görüşme, avatarı canlı videonuz gibi alır.";
+"Private by design" = "Gizliliğiniz için tasarlandı";
+"Cancel" = "Vazgeç";
+"Check Again" = "Yeniden Denetle";
+"Your camera frames stay on your Mac." = "Kamera görüntüleriniz Mac’inizde kalır.";
+"Keep your eyes on the conversation." = "Gözünüz sohbette olsun.";
+"Version %@" = "Sürüm %@";
+"On-device" = "Mac’inizde";
+"Private" = "Özel";
+"Offline" = "Çevrimdışı";
+"Stay present. Stay yourself." = "Orada olun. Kendiniz olun.";
+"A little help with eye contact, so you can focus on the people on your screen." = "Ekranınızdaki insanlara odaklanabilmeniz için göz temasında küçük bir yardım.";
+"No video uploads. No saved recordings: your Away avatar stays in memory until you quit." = "Video yüklenmez. Kayıt saklanmaz: Mola avatarınız, siz uygulamadan çıkana kadar bellekte kalır.";
+"Follow on GitHub" = "GitHub’da Takip Et";
+"Open github.com/albond/locked-gaze in your browser" = "github.com/albond/locked-gaze adresini tarayıcınızda açın";
+"Follow Locked Gaze on GitHub" = "Locked Gaze’i GitHub’da takip et";
+"Made for Mac by albond" = "Mac için albond tarafından yapıldı";
+
+/* What's New window */
+"What's New" = "Yenilikler";
+"Locked Gaze %@" = "Locked Gaze %@";
+"Continue" = "Sürdür";
+"What's New in Locked Gaze" = "Locked Gaze’deki Yenilikler";
+
+/* Settings */
+"Settings" = "Ayarlar";
+"About" = "Hakkında";
+"Eye Movements" = "Göz Hareketleri";
+"Your gaze stays exactly on the camera." = "Bakışınız tam olarak kamerada kalır.";
+"Your gaze stays on the camera, but now and then moves a little, as people's eyes do: just below the camera, or along a line of text, then back." = "Bakışınız kamerada kalır ama arada bir, gözlerin doğal olarak yaptığı gibi biraz kayar: kameranın hemen altına veya bir metin satırı boyunca, sonra geri döner.";
+"Reading direction" = "Okuma yönü";
+"Browser Mode" = "Tarayıcı Modu";
+"Show Browser mode" = "“Tarayıcı” modunu göster";
+"Always on here: your Mac's management blocks the Locked Gaze camera, so meetings in Safari or Chrome are the way to use Locked Gaze." = "Burada her zaman açık: Mac’inizin yönetimi Locked Gaze kamerasını engellediği için Locked Gaze yalnızca Safari veya Chrome’daki toplantılarda kullanılabilir.";
+"Use Locked Gaze in meetings in Safari or Chrome, without the Locked Gaze camera. Adds Browser to the menu and the Mode and Camera panel." = "Locked Gaze’i Safari veya Chrome’daki toplantılarda Locked Gaze kamerası olmadan kullanın. Menüye ve “Mod ve Kamera” paneline “Tarayıcı” modunu ekler.";
+"Changes apply right away, also during a call." = "Değişiklikler görüşme sırasında da hemen uygulanır.";
+"Locked Gaze Settings" = "Locked Gaze Ayarları";
+
+/* Settings: choices */
+"Look Straight" = "Düz Bak";
+"Left to Right" = "Soldan Sağa";
+"Right to Left" = "Sağdan Sola";
+
+/* Preview window */
+"Preview" = "Önizleme";
+"Original" = "Özgün";
+"Preview frames stay on your Mac and are never saved." = "Önizleme görüntüleri Mac’inizde kalır ve asla kaydedilmez.";
+"Away: calls see the avatar on the right while you are away." = "“Mola”: Siz yokken görüşmedekiler sağdaki avatarı görür.";
+"Locked Gaze is off. Choose Locked Gaze to send the view on the right to calls." = "Locked Gaze kapalı. Sağdaki görüntüyü görüşmelere göndermek için “Locked Gaze” modunu seçin.";
+"Locked Gaze is off. Choose Browser to send the view on the right to calls." = "Locked Gaze kapalı. Sağdaki görüntüyü görüşmelere göndermek için “Tarayıcı” modunu seçin.";
+"Pass-through: calls receive the original view on the left." = "“Özgün”: Görüşmeler soldaki özgün görüntüyü alır.";
+"Calls using the Locked Gaze camera see the view on the right." = "Locked Gaze kamerasını kullanan görüşmelerde sağdaki görüntü görünür.";
+"Away: calls see your avatar while your camera rests." = "“Mola”: Kameranız dinlenirken görüşmedekiler avatarınızı görür.";
+"Browser: meetings in your web browser that choose Locked Gaze Camera see the view on the right." = "“Tarayıcı”: Web tarayıcınızda Locked Gaze Camera seçili olan toplantılarda sağdaki görüntü görünür.";
+"View" = "Görünüm";
+"Show the corrected camera or your Away avatar on the right" = "Sağda düzeltilmiş kamera görüntüsünü veya Mola avatarınızı gösterin";
+"Source camera for the preview and the Locked Gaze camera" = "Önizleme ve Locked Gaze kamerası için kaynak kamera";
+"Locked Gaze view" = "Locked Gaze görüntüsü";
+"Original camera view" = "Özgün kamera görüntüsü";
+"Starting camera…" = "Kamera başlatılıyor…";
+"Preview unavailable" = "Önizleme kullanılamıyor";
+"Locked Gaze Preview" = "Locked Gaze Önizlemesi";
+
+/* Away */
+"Done" = "Bitti";
+
+/* Away problems */
+"The Away avatar could not be created or shown (error %d)." = "Mola avatarı oluşturulamadı veya gösterilemedi (hata %d).";
+
+/* Permission windows */
+"Camera Access Required" = "Kamera Erişimi Gerekli";
+"Camera access is restricted on this Mac. Check Screen Time, or ask your device administrator. After access is allowed, click Check Again." = "Bu Mac’te kamera erişimi kısıtlı. Ekran Süresi ayarlarını denetleyin veya aygıt yöneticinize sorun. Erişime izin verildikten sonra “Yeniden Denetle” düğmesini tıklayın.";
+"Turn on Locked Gaze in System Settings > Privacy & Security > Camera. Then click Check Again to continue." = "Sistem Ayarları > Gizlilik ve Güvenlik > Kamera bölümünde Locked Gaze’i açın. Sonra sürdürmek için “Yeniden Denetle” düğmesini tıklayın.";
+"Open Camera Extensions and turn on Locked Gaze. Then return here and click Check Again." = "Kamera Genişletmeleri bölümünü açın ve Locked Gaze’i etkinleştirin. Sonra buraya dönüp “Yeniden Denetle” düğmesini tıklayın.";
+"Open Camera Extensions…" = "Kamera Genişletmeleri Bölümünü Aç…";
+"Open Privacy & Security and allow the Locked Gaze camera extension. Then return here and click Check Again." = "Gizlilik ve Güvenlik bölümünü açın ve Locked Gaze kamera genişletmesine izin verin. Sonra buraya dönüp “Yeniden Denetle” düğmesini tıklayın.";
+"Open Privacy & Security…" = "Gizlilik ve Güvenlik Bölümünü Aç…";
+"Camera Extension Approval Required" = "Kamera Genişletmesi İçin Onay Gerekli";
+"Open System Settings…" = "Sistem Ayarları’nı Aç…";
+
+/* Camera extension */
+"Allow the Locked Gaze camera extension in System Settings, then click Check Again. On macOS 15 or later, open General > Login Items & Extensions > Camera Extensions. On macOS 14, open Privacy & Security." = "Sistem Ayarları’nda Locked Gaze kamera genişletmesine izin verin, sonra “Yeniden Denetle” düğmesini tıklayın. macOS 15 veya daha yenisinde Genel > Oturum Açma Öğeleri ve Genişletmeler > Kamera Genişletmeleri bölümünü açın. macOS 14’te Gizlilik ve Güvenlik bölümünü açın.";
+"Restart your Mac to finish installing the camera extension." = "Kamera genişletmesinin yüklenmesini tamamlamak için Mac’inizi yeniden başlatın.";
+"Your organization's policy for this Mac blocks the Locked Gaze camera extension, so other apps can't use the Locked Gaze camera. Ask your IT administrator to allow this system extension: %@. Choose Browser to use Locked Gaze in meetings in your web browser; Preview still works." = "Kuruluşunuzun bu Mac için belirlediği ilke Locked Gaze kamera genişletmesini engelliyor; bu yüzden diğer uygulamalar Locked Gaze kamerasını kullanamıyor. BT yöneticinizden şu sistem genişletmesine izin vermesini isteyin: %@. Locked Gaze’i web tarayıcınızdaki toplantılarda kullanmak için “Tarayıcı” modunu seçin. “Önizleme” çalışmaya devam eder.";
+
+/* Chrome setup window */
+"Save the Locked Gaze Extension for Chrome" = "Chrome İçin Locked Gaze Uzantısını Kaydet";
+"Choose where to keep the extension folder. Chrome loads it from here, so keep the folder; Locked Gaze updates it after app updates." = "Uzantı klasörünün nerede duracağını seçin. Chrome uzantıyı buradan yükler, bu yüzden klasörü silmeyin. Locked Gaze, uygulama güncellendikten sonra klasörü de günceller.";
+"Save" = "Kaydet";
+"Connect Google Chrome" = "Google Chrome’u Bağla";
+"Click Save so that the Locked Gaze extension in Google Chrome can receive video from Locked Gaze. The file tells Chrome where the Locked Gaze helper is; nothing leaves your Mac." = "Google Chrome’daki Locked Gaze uzantısının Locked Gaze’den video alabilmesi için “Kaydet” düğmesini tıklayın. Dosya, Chrome’a Locked Gaze yardımcısının nerede olduğunu bildirir. Mac’inizden hiçbir şey çıkmaz.";
+"Add Locked Gaze to Chrome" = "Locked Gaze’i Chrome’a Ekleyin";
+"Do these steps once, in order." = "Bu adımları bir kez, sırayla yapın.";
+"Save the extension folder" = "Uzantı klasörünü kaydedin";
+"Saved to %@. Keep this folder: Chrome loads the extension from it." = "Kaydedildiği yer: %@. Bu klasörü silmeyin: Chrome uzantıyı buradan yükler.";
+"Locked Gaze includes the Chrome extension. Choose where to save its folder, for example Documents." = "Chrome uzantısı Locked Gaze’in içindedir. Klasörünün nereye kaydedileceğini seçin, örneğin Belgeler.";
+"Save Extension Folder…" = "Uzantı Klasörünü Kaydet…";
+"Show in Finder" = "Finder’da Göster";
+"Save Elsewhere…" = "Başka Yere Kaydet…";
+"Let Chrome start Locked Gaze" = "Chrome’un Locked Gaze’i başlatmasına izin verin";
+"Done. Chrome can reach Locked Gaze on this Mac; nothing goes online." = "Tamamlandı. Chrome bu Mac’te Locked Gaze’e ulaşabiliyor. İnternete hiçbir şey gönderilmez.";
+"Save a small file in Chrome's folder; the save window opens there with the name filled in. Just click Save." = "Chrome’un klasörüne küçük bir dosya kaydedin. Kaydetme penceresi doğru yerde ve adı yazılmış olarak açılır. Yalnızca “Kaydet” düğmesini tıklayın.";
+"Allow Chrome…" = "Chrome’a İzin Ver…";
+"Open Chrome's Extensions page" = "Chrome’un “Uzantılar” sayfasını açın";
+"Chrome does not let apps open this page, so go there by its address: click Chrome's address bar, paste with ⌘V and press Return." = "Chrome, uygulamaların bu sayfayı açmasına izin vermez; bu yüzden sayfaya adresiyle gidin: Chrome’un adres çubuğunu tıklayın, ⌘V ile yapıştırın ve Return tuşuna basın.";
+"Copied — Open Chrome Again" = "Kopyalandı – Chrome’u Yeniden Aç";
+"Copy Address and Open Chrome" = "Adresi Kopyala ve Chrome’u Aç";
+"Turn on Developer mode" = "“Geliştirici modu” anahtarını açın";
+"The switch is in the top-right corner of that page." = "Anahtar, o sayfanın sağ üst köşesindedir.";
+"Click Load unpacked" = "“Paketlenmemiş öğe yükle” düğmesini tıklayın";
+"Choose the folder you saved in step 1: %@." = "1. adımda kaydettiğiniz klasörü seçin: %@.";
+"Choose the folder you saved in step 1." = "1. adımda kaydettiğiniz klasörü seçin.";
+"Pick the camera in your meeting" = "Toplantınızda kamerayı seçin";
+"In Google Meet, Microsoft Teams, Zoom, Webex, Jitsi, Whereby, Slack or Discord in Chrome, choose Locked Gaze Camera, with Browser selected in Locked Gaze. Chrome asks once per site to allow the camera." = "Locked Gaze’de “Tarayıcı” modu seçiliyken Chrome’daki Google Meet, Microsoft Teams, Zoom, Webex, Jitsi, Whereby, Slack veya Discord’da Locked Gaze Camera kamerasını seçin. Chrome her site için bir kez kamera izni ister.";
+"Copy" = "Kopyala";
+"Copy the address" = "Adresi kopyala";
+"Address: chrome://extensions" = "Adres: chrome://extensions";
+"Step %lld, done" = "Adım %lld, tamamlandı";
+"Step %lld" = "Adım %lld";
+
+/* Camera problems */
+"Turn on Locked Gaze in System Settings > Privacy & Security > Camera." = "Sistem Ayarları > Gizlilik ve Güvenlik > Kamera bölümünde Locked Gaze’i açın.";
+"Could not connect to the camera." = "Kameraya bağlanılamadı.";
+"The camera could not start." = "Kamera başlatılamadı.";
+"The camera stream was interrupted. Reconnect your camera and choose the mode again." = "Kamera görüntüsü kesildi. Kameranızı yeniden bağlayın ve modu yeniden seçin.";
+"The source camera was disconnected." = "Kaynak kameranın bağlantısı kesildi.";
+"Away could not start. Choose it again." = "“Mola” başlatılamadı. Yeniden seçin.";
+"The source camera could not start again. Choose the mode again, or choose Off." = "Kaynak kamera yeniden başlatılamadı. Modu yeniden seçin veya “Kapalı” seçeneğini seçin.";
+"The source camera did not send a picture, so Away keeps playing. Choose the mode again, or choose Off." = "Kaynak kamera görüntü göndermedi, bu yüzden “Mola” devam ediyor. Modu yeniden seçin veya “Kapalı” seçeneğini seçin.";
+
+/* Camera problems: state */
+"The camera is changing state. Try again in a moment." = "Kameranın durumu değişiyor. Birazdan yeniden deneyin.";
+
+/* Camera problems: modes */
+"Away starts from Pass-through, Locked Gaze or Browser. Choose one of them first, then Away." = "“Mola” modu yalnızca “Özgün”, “Locked Gaze” veya “Tarayıcı” modundayken başlatılabilir. Önce bunlardan birini, sonra “Mola” modunu seçin.";
+
+/* Camera problems: choice of camera */
+"The selected camera is unavailable. Reconnect it or choose another source camera." = "Seçilen kamera kullanılamıyor. Yeniden bağlayın veya başka bir kaynak kamera seçin.";
+"Connect a webcam or an iPhone using Continuity Camera." = "Bir web kamerası veya Süreklilik Kamerası ile bir iPhone bağlayın.";
+
+/* Virtual camera problems */
+"The virtual camera service did not respond. Choose the mode again." = "Sanal kamera hizmeti yanıt vermedi. Modu yeniden seçin.";
+"The virtual camera connection was interrupted. Choose the mode again." = "Sanal kamera bağlantısı kesildi. Modu yeniden seçin.";
+"The virtual camera stopped responding. Choose the mode again." = "Sanal kamera yanıt vermeyi durdurdu. Modu yeniden seçin.";
+
+/* Virtual camera problems: start */
+"macOS has not connected the virtual camera yet. Wait a moment and choose the mode again." = "macOS sanal kamerayı henüz bağlamadı. Biraz bekleyin ve modu yeniden seçin.";
+
+/* Technical problem */
+"Locked Gaze ran into a technical problem (%@). Quit Locked Gaze and open it again." = "Locked Gaze teknik bir sorunla karşılaştı (%@). Locked Gaze’den çıkın ve yeniden açın.";
+
+/* Widget */
+"Switch between Off, Pass-through, Locked Gaze and Away." = "“Kapalı”, “Özgün”, “Locked Gaze” ve “Mola” modları arasında geçiş yapın.";
+
+/* Control Center */
+"Locked Gaze ›" = "Locked Gaze ›";
+"Mode and Camera" = "Mod ve Kamera";
+"Open a panel to switch the mode and choose the source camera." = "Modu değiştirebileceğiniz ve kaynak kamerayı seçebileceğiniz bir panel açar.";
+"Correct eye contact. Add Pass-through, Away, Browser and Off next to it for a full mode switch." = "Göz temasını düzeltir. Tüm modlar arasında geçiş yapmak için yanına “Özgün”, “Mola”, “Tarayıcı” ve “Kapalı” denetimlerini ekleyin.";
+"Send your original camera through the Locked Gaze camera." = "Özgün kamera görüntünüzü Locked Gaze kamerasıyla gönderir.";
+"Locked Gaze Off" = "Locked Gaze Kapalı";
+"Stop the Locked Gaze camera." = "Locked Gaze kamerasını durdurur.";
+"Show your Away avatar while you are away. If you have none yet, Locked Gaze asks you to create one." = "Siz yokken Mola avatarınızı gösterir. Henüz avatarınız yoksa Locked Gaze bir tane oluşturmanızı ister.";
+"Correct eye contact for meetings in your web browser only." = "Göz temasını yalnızca web tarayıcınızdaki toplantılar için düzeltir.";
+
+/* Shortcuts and Control Center actions */
+"Open Locked Gaze and try again." = "Locked Gaze’i açın ve yeniden deneyin.";
+"Choose Locked Gaze Mode" = "Locked Gaze Modunu Seç";
+"Switch Locked Gaze off, to pass-through, to eye contact correction, to your Away avatar, or to eye contact correction for web browsers only." = "Locked Gaze’i kapatın ya da özgün kamera görüntüsüne, göz teması düzeltmeye, Mola avatarınıza veya yalnızca web tarayıcıları için göz teması düzeltmeye geçin.";
+"Set Locked Gaze" = "Locked Gaze Moduna Geç";
+"Turn eye contact correction on, or switch Locked Gaze off." = "Göz teması düzeltmeyi açın veya Locked Gaze’i kapatın.";
+"Set Pass-through" = "Özgün Moduna Geç";
+"Send the original camera through Locked Gaze, or switch Locked Gaze off." = "Özgün kamera görüntüsünü Locked Gaze ile gönderin veya Locked Gaze’i kapatın.";
+"Switch Locked Gaze Off" = "Locked Gaze’i Kapat";
+"Set Away" = "Mola Moduna Geç";
+"Show your Away avatar while you are away, or switch Locked Gaze off." = "Siz yokken Mola avatarınızı gösterin veya Locked Gaze’i kapatın.";
+"Set Browser" = "Tarayıcı Moduna Geç";
+"Correct eye contact for meetings in your web browser only, or switch Locked Gaze off." = "Göz temasını yalnızca web tarayıcınızdaki toplantılar için düzeltin veya Locked Gaze’i kapatın.";
+"Show Locked Gaze Mode and Camera" = "Locked Gaze “Mod ve Kamera” Panelini Göster";
+"Open a panel to switch the Locked Gaze mode and choose the source camera." = "Locked Gaze modunu değiştirebileceğiniz ve kaynak kamerayı seçebileceğiniz bir panel açın.";
+"Look at the dot and blink once" = "Noktaya bakın ve bir kez göz kırpın";
+"Stay in view, alone, with nothing in front of your face" = "Görüntüde tek başınıza kalın ve yüzünüzün önünde hiçbir şey olmasın";
+"Ready" = "Hazır";
+"Done. You can step away." = "Tamam. Artık ayrılabilirsiniz.";
+"Locked Gaze could not see your face. Sit in front of the camera and choose Away again." = "Locked Gaze yüzünüzü göremedi. Kameranın önüne oturun ve “Mola” modunu yeniden seçin.";
+"Locked Gaze did not see you blink. Choose Away again, look at the dot and blink once." = "Locked Gaze göz kırptığınızı görmedi. “Mola” modunu yeniden seçin, noktaya bakın ve bir kez göz kırpın.";
+"The camera stopped sending frames. Choose Away again." = "Kamera görüntü göndermeyi durdurdu. “Mola” modunu yeniden seçin.";
+"Choose Away once to see it here" = "Burada görmek için bir kez “Mola” modunu seçin";
+"Choose Away when you step away, look at the dot in the middle of the screen and blink once. The call sees your avatar while your camera rests. Choose Pass-through or Locked Gaze to come back." = "Ayrılırken “Mola” modunu seçin, ekranın ortasındaki noktaya bakın ve bir kez göz kırpın. Kameranız dinlenirken görüşmedekiler avatarınızı görür. Geri dönmek için “Özgün” veya “Locked Gaze” modunu seçin.";

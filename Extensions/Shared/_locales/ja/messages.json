@@ -1,0 +1,32 @@
+{
+  "extensionDescription": {
+    "message": "Locked GazeカメラがブロックされているMac専用です。ウェブ会議にこのカメラを追加します。それ以外の場合はオフのままにしてください。"
+  },
+  "buttonTurnOn": {
+    "message": "クリックすると、このサイトでLocked Gaze Cameraを使用します"
+  },
+  "buttonTurnOff": {
+    "message": "このサイトでLocked Gaze Cameraはオンです。クリックするとオフになります。"
+  },
+  "buttonAlwaysOn": {
+    "message": "このサイトでLocked Gaze Cameraはオンです"
+  },
+  "buttonInsecure": {
+    "message": "Locked Gaze Cameraは安全な(https)サイトでのみ動作します"
+  },
+  "starting": {
+    "message": "Locked Gazeを開始中…"
+  },
+  "notRunning": {
+    "message": "Locked Gazeが起動していません"
+  },
+  "notAvailable": {
+    "message": "Locked Gazeは使用できません"
+  },
+  "chooseBrowser": {
+    "message": "Locked Gazeのメニューで“ブラウザ”を選んでください"
+  },
+  "setUpChrome": {
+    "message": "Locked Gazeを開いて、“Google Chromeを設定”を選んでください"
+  }
+}

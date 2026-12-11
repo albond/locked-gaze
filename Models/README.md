@@ -2,8 +2,8 @@
 
 This source edition contains no model weights, compiled models, model packages,
 trained head coefficients, or model-derived fixtures. Supply your own compatible
-models to enable gaze correction. Tensor shapes alone do not guarantee compatible
-semantics or visual quality. The encoder and decoder must be a matched pair.
+models to enable gaze correction and the Away avatar. Tensor shapes alone do not
+guarantee compatible semantics or visual quality. The encoder and decoder must be a matched pair.
 
 The contracts below describe the current native consumer, not a training recipe.
 All inputs are batch-one, row-major Float32 `MLMultiArray` values. Image tensors
@@ -32,7 +32,7 @@ bottom = 16*y + 0.5 + 35*bbox[3,y,x]
 
 Coverage below 0.1 is ignored. The consumer clusters overlapping detections and
 selects a face, then converts coordinates back into the original frame.
-The existing loader requires `compute_precision` to be `fp32` for this model.
+The loader requires `compute_precision` to be `fp32` for this model.
 
 ## 2. Facial landmarks (`landmarks`)
 
@@ -120,9 +120,59 @@ normalized patch coordinates: `pixel_x = (x + 0.5)*256` and
 original and redirected eyelid masks, feathers them, and warps the corrected
 residual into the original frame. Invalid geometry bypasses correction.
 
+## 5. Hair and person segmenter (`segmenter`)
+
+Only the Away avatar uses this model, once per photo; gaze correction works without it.
+
+| | |
+| --- | --- |
+| Network | MediaPipe Selfie Multiclass 256 × 256 by Google ([model card](https://huggingface.co/litert-community/MediaPipe-ImageSegmenter-Selfie-Multiclass)) |
+| License | Apache License 2.0 |
+| Conversion | Core ML with unchanged weights; channels come first and the final softmax is part of the model |
+
+| Direction | Logical feature | Shape | Meaning |
+| --- | --- | --- | --- |
+| Input | `image` | `[1, 3, 256, 256]` | RGB crop of the photo, values 0–1 |
+| Output | `probabilities` | `[1, 6, 256, 256]` | Share of each class per pixel; the six classes add up to 1 |
+
+| Class | Meaning | Use in the avatar |
+| --- | --- | --- |
+| 0 | Background | The wall behind the person |
+| 1 | Hair | Outline of the hair, single strands, and what moves with the head |
+| 2 | Body skin | Not used |
+| 3 | Face skin | Face, beard and ears |
+| 4 | Clothes | Not used |
+| 5 | Other | Counts as hair above the eyebrows, such as a hat |
+
+The photo is 1280 × 720. The model runs on five square crops around the head and shoulders,
+each 3.6 eye distances wide, with black outside the frame. The host blends the five answers,
+fading each crop toward its border. When the model sees a person on less than 80% of the face,
+the host drops the answer and uses the mask of the Vision framework alone.
+
+## 6. Depth (`depth`)
+
+Only the Away avatar uses this model, once per photo; gaze correction works without it.
+
+| | |
+| --- | --- |
+| Network | Depth Anything V2 Small by Lihe Yang et al. ([source](https://github.com/DepthAnything/Depth-Anything-V2)) |
+| License | Apache License 2.0 |
+| Conversion | Core ML with unchanged weights, a fixed 770 × 770 input and the input normalization inside the model |
+
+| Direction | Logical feature | Shape | Meaning |
+| --- | --- | --- | --- |
+| Input | `image` | `[1, 3, 770, 770]` | RGB crop of the photo, values 0–1 |
+| Output | `depth` | `[1, 1, 770, 770]` | Relative inverse depth, larger is nearer |
+
+The model runs on one square crop around the head, 4.2 eye distances wide, with the edge
+pixels repeated outside the frame. The host uses only the fine forms of the answer, such as the
+nose and the cheeks; the overall shape of the head comes from a face model in the code.
+
+The crops of both models are in `Native/LGOneFrameMatte.mm`.
+
 ## Packaging and model identity
 
-For each key (`face`, `landmarks`, `encoder`, `decoder`), provide
+For each key (`face`, `landmarks`, `encoder`, `decoder`, and for Away `segmenter`, `depth`), provide
 `<key>.mlmodelc` and `<key>.json` in a local directory. The staging script also
 accepts `<key>.mlpackage` and compiles it with `coremlcompiler`.
 
@@ -139,7 +189,7 @@ loader. Core ML creator-defined metadata must contain the same `source_sha256`,
 `adapted_sha256`, and `compute_precision` values. These provenance fields are
 consistency checks, not a cryptographic signature of all compiled bundle files.
 
-`ModelStore.sourceHashes` currently pins expected model identities. For your own
+`ModelStore.sourceHashes` pins the expected model identities. For your own
 models, deliberately replace those pins with your own source digests, and set
 matching metadata and sidecars. Do not label a replacement as another model or
 remove shape/type validation. This repository does not supply a downloadable
@@ -147,7 +197,7 @@ model matching the existing pins.
 
 ## Compiling the source edition
 
-Use Apple Silicon, Xcode with the macOS 26 SDK or later (for the Controls target),
+Use Apple Silicon, Xcode with the macOS 26 SDK or later,
 Python 3 for project generation, and CMake for building the pinned OpenCV
 dependency. These build tools are not runtime inference dependencies.
 
@@ -158,11 +208,12 @@ python3 scripts/generate-project.py
 LOCKED_GAZE_SOURCE_ONLY=1 xcodebuild -project LockedGaze.xcodeproj \
   -scheme LockedGaze -configuration Release -derivedDataPath build/SourceOnly \
   CODE_SIGNING_ALLOWED=NO build
-bash scripts/test-source.sh
+bash scripts/test-unit.sh
 ```
 
-The tests use synthetic buffers and fake providers, without camera capture or
-model weights. They do not validate correction quality or hardware compatibility.
+The unit tests cover the application logic: modes, permissions, camera selection and
+frame handling. They need no camera and no models, and do not validate correction
+quality or hardware compatibility.
 
 For a functional build, omit `LOCKED_GAZE_SOURCE_ONLY`, set
 `LOCKED_GAZE_MODELS_PATH` to your local compatible model directory, and configure

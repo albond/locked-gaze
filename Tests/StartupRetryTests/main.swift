@@ -57,7 +57,7 @@ import Foundation
         print("PASS: immediate/delayed discovery, bounded attempts and deadline, fatal errors, cancellation during/before wait, publisher-side discovery before the launchd throttle")
     }
 
-    /// First activation after a camera extension appears, as in the 2026-10-19 log: the
+    /// First activation after a camera extension appears, when the
     /// publisher starts 0.8 s before the device, and launchd defers a relaunch until 10 s
     /// after the previous launch. The host and each publisher process retry as in production.
     @MainActor static func firstActivation(window: TimeInterval, device: TimeInterval?,

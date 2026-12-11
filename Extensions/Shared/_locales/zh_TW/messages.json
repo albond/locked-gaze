@@ -1,0 +1,32 @@
+{
+  "extensionDescription": {
+    "message": "僅適用於封鎖了Locked Gaze相機的Mac：將該相機加入網頁會議。其他情況請保持關閉。"
+  },
+  "buttonTurnOn": {
+    "message": "按一下即可在此網站上使用Locked Gaze Camera"
+  },
+  "buttonTurnOff": {
+    "message": "Locked Gaze Camera已在此網站上開啟。按一下即可關閉。"
+  },
+  "buttonAlwaysOn": {
+    "message": "Locked Gaze Camera已在此網站上開啟"
+  },
+  "buttonInsecure": {
+    "message": "Locked Gaze Camera僅適用於安全的（https）網站"
+  },
+  "starting": {
+    "message": "正在啟動Locked Gaze⋯"
+  },
+  "notRunning": {
+    "message": "Locked Gaze未執行"
+  },
+  "notAvailable": {
+    "message": "無法使用Locked Gaze"
+  },
+  "chooseBrowser": {
+    "message": "請在Locked Gaze選單中選擇「瀏覽器」"
+  },
+  "setUpChrome": {
+    "message": "請打開Locked Gaze並選擇「設定Google Chrome」"
+  }
+}

@@ -1,0 +1,250 @@
+/* Slovenščina (sl)
+   Left: the English text used in the code, do not change it. Right: the translation, edit it freely.
+   Keep %@, %lld and %d: they are replaced with a name or a number. */
+
+/* Mode names */
+"Off" = "Izklopljeno";
+"Pass-through" = "Izvirnik";
+"Locked Gaze" = "Locked Gaze";
+"Away" = "Odmor";
+"Browser" = "Brskalnik";
+
+/* Camera state and Dock badge */
+"Web" = "Splet";
+"Starting…" = "Zaganjanje …";
+"On" = "Vklopljeno";
+"Pass" = "Izv.";
+"Stopping…" = "Ustavljanje …";
+
+/* Menu, alerts */
+"Source Camera" = "Izvorna kamera";
+"Application resources are missing." = "Manjkajo viri aplikacije.";
+"Preview…" = "Predogled …";
+"Set Up Google Chrome…" = "Nastavi Google Chrome …";
+"Set Up Virtual Camera Again…" = "Znova nastavi navidezno kamero …";
+"Settings…" = "Nastavitve …";
+"🙏 Please Rate Our App" = "🙏 Prosimo, ocenite našo aplikacijo";
+"Quit Locked Gaze" = "Zapri aplikacijo Locked Gaze";
+"Locked Gaze is closing." = "Locked Gaze se zapira.";
+"This Mac blocks the Locked Gaze camera" = "Ta Mac blokira kamero Locked Gaze";
+"Use Locked Gaze in the Browser" = "Uporabljajte Locked Gaze v brskalniku";
+"Not Now" = "Ne zdaj";
+"The virtual camera is ready. Choose Pass-through or Locked Gaze to use it in other apps." = "Navidezna kamera je pripravljena. Če jo želite uporabljati v drugih aplikacijah, izberite »Izvirnik« ali »Locked Gaze«.";
+"The camera did not start. Check the source camera, then choose Away again." = "Kamera se ni zagnala. Preverite izvorno kamero in znova izberite »Odmor«.";
+"Your microphone is in use" = "Vaš mikrofon je v uporabi";
+"Make sure you have muted it in the call, to avoid awkward situations. Away replaces only your video." = "Preverite, ali je v klicu utišan. Sicer vas bodo drugi slišali in lahko pride do neprijetnosti. »Odmor« nadomesti samo video, ne zvoka.";
+"Microphone" = "Mikrofon";
+"OK" = "V redu";
+"This Mac blocks the Locked Gaze virtual camera, so %@ is unavailable. Choose Browser to use Locked Gaze in meetings in your web browser, or choose Set Up Virtual Camera Again in the menu after your IT administrator allows it." = "Ta Mac blokira navidezno kamero Locked Gaze, zato način »%@« ni na voljo. Izberite »Brskalnik«, če želite Locked Gaze uporabljati na sestankih v spletnem brskalniku, ali pa v meniju izberite »Znova nastavi navidezno kamero«, ko jo skrbnik za IT dovoli.";
+"Away starts from Pass-through or Locked Gaze. Choose one of them first, then Away." = "»Odmor« se zažene iz načina »Izvirnik« ali »Locked Gaze«. Najprej izberite enega od njiju, nato pa »Odmor«.";
+"Set Up Google Chrome?" = "Želite nastaviti Google Chrome?";
+"To use Locked Gaze in web meetings in Chrome (Google Meet, Microsoft Teams, Zoom and others), add the Locked Gaze extension to Chrome. In Safari, turn on Locked Gaze Camera in Safari Settings > Extensions instead. You can do this later from the menu." = "Če želite Locked Gaze uporabljati na spletnih sestankih v Chromu (Google Meet, Microsoft Teams, Zoom in drugi), v Chrome dodajte razširitev Locked Gaze. V Safariju namesto tega vklopite Locked Gaze Camera v »Nastavitve Safari > Razširitve«. To lahko storite tudi pozneje v meniju.";
+"Set Up Chrome…" = "Nastavi Chrome …";
+
+/* Source Camera menu */
+"Automatic (System Preferred)" = "Samodejno (izbira sistema)";
+"Selected Camera Unavailable" = "Izbrana kamera ni na voljo";
+"No Cameras Connected" = "Ni povezanih kamer";
+
+/* Mode and Camera panel */
+"Hide Source Cameras" = "Skrij izvorne kamere";
+"Show Source Cameras" = "Pokaži izvorne kamere";
+"Mode" = "Način";
+
+/* What's New, permission window, About */
+"Apple M%@ or a newer chip" = "Apple M%@ ali novejši čip";
+"Locked Gaze requires %@. This Mac has: %@." = "Locked Gaze zahteva %@. Ta Mac ima: %@.";
+"Away wherever you switch modes" = "»Odmor« povsod, kjer preklapljate načine";
+"Choose Away in the menu, the Mode and Camera panel, the widget or Control Center. If a microphone is in use, Locked Gaze reminds you to mute it in the call." = "Izberite »Odmor« v meniju, v podoknu »Način in kamera«, v gradniku ali v razdelku »Nadzorno središče«. Če je mikrofon v uporabi, vas Locked Gaze opomni, da ga v klicu utišate.";
+"Natural Eye Movements" = "Naravni gibi oči";
+"Choose it in Settings: your gaze stays on the camera but now and then moves a little, as people's eyes do, just below the camera or along a line of text. Settings can also show Browser mode." = "Izberite to možnost v nastavitvah: vaš pogled ostane na kameri, a se občasno malo premakne, kot je pri ljudeh običajno – tik pod kamero ali vzdolž vrstice besedila. V nastavitvah lahko prikažete tudi način »Brskalnik«.";
+"Kept only in memory" = "Shranjeno samo v pomnilniku";
+"The Away avatar is never saved and is gone when you quit Locked Gaze. During Away, your call receives it like your live video." = "Avatar za odmor se nikoli ne shrani na disk in izgine, ko zaprete Locked Gaze. V načinu »Odmor« ga drugi v klicu prejemajo enako kot vaš video v živo.";
+"Private by design" = "Zasebnost že v zasnovi";
+"Cancel" = "Prekliči";
+"Check Again" = "Preveri znova";
+"Your camera frames stay on your Mac." = "Slike iz kamere ostanejo v vašem Macu.";
+"Keep your eyes on the conversation." = "Naj bo vaš pogled pri pogovoru.";
+"Version %@" = "Različica %@";
+"On-device" = "V napravi";
+"Private" = "Zasebno";
+"Offline" = "Brez povezave";
+"Stay present. Stay yourself." = "Bodite prisotni. Ostanite to, kar ste.";
+"A little help with eye contact, so you can focus on the people on your screen." = "Majhna pomoč pri očesnem stiku, da se lahko posvetite ljudem na zaslonu.";
+"No video uploads. No saved recordings: your Away avatar stays in memory until you quit." = "Brez nalaganja videa v splet. Brez shranjenih posnetkov: avatar za odmor ostane v pomnilniku, dokler ne zaprete aplikacije.";
+"Follow on GitHub" = "Spremljaj na GitHubu";
+"Open github.com/albond/locked-gaze in your browser" = "Odpri github.com/albond/locked-gaze v brskalniku";
+"Follow Locked Gaze on GitHub" = "Spremljaj Locked Gaze na GitHubu";
+"Made for Mac by albond" = "Za Mac ustvaril albond";
+
+/* What's New window */
+"What's New" = "Novosti";
+"Locked Gaze %@" = "Locked Gaze %@";
+"Continue" = "Nadaljuj";
+"What's New in Locked Gaze" = "Novosti v Locked Gaze";
+
+/* Settings */
+"Settings" = "Nastavitve";
+"About" = "O aplikaciji";
+"Eye Movements" = "Gibi oči";
+"Your gaze stays exactly on the camera." = "Vaš pogled ostane natanko na kameri.";
+"Your gaze stays on the camera, but now and then moves a little, as people's eyes do: just below the camera, or along a line of text, then back." = "Vaš pogled ostane na kameri, a se občasno malo premakne, kot je pri ljudeh običajno: tik pod kamero ali vzdolž vrstice besedila, nato pa nazaj.";
+"Reading direction" = "Smer branja";
+"Browser Mode" = "Način »Brskalnik«";
+"Show Browser mode" = "Prikaži način »Brskalnik«";
+"Always on here: your Mac's management blocks the Locked Gaze camera, so meetings in Safari or Chrome are the way to use Locked Gaze." = "Tukaj je vedno vklopljeno: upravljanje vašega Maca blokira kamero Locked Gaze, zato lahko Locked Gaze uporabljate na sestankih v Safariju ali Chromu.";
+"Use Locked Gaze in meetings in Safari or Chrome, without the Locked Gaze camera. Adds Browser to the menu and the Mode and Camera panel." = "Uporabljajte Locked Gaze na sestankih v Safariju ali Chromu brez kamere Locked Gaze. Doda »Brskalnik« v meni in podokno »Način in kamera«.";
+"Changes apply right away, also during a call." = "Spremembe začnejo veljati takoj, tudi med klicem.";
+"Locked Gaze Settings" = "Nastavitve za Locked Gaze";
+
+/* Settings: choices */
+"Look Straight" = "Gledaj naravnost";
+"Left to Right" = "Od leve proti desni";
+"Right to Left" = "Od desne proti levi";
+
+/* Preview window */
+"Preview" = "Predogled";
+"Original" = "Izvirnik";
+"Preview frames stay on your Mac and are never saved." = "Slike predogleda ostanejo v vašem Macu in se nikoli ne shranijo.";
+"Away: calls see the avatar on the right while you are away." = "»Odmor«: med vašo odsotnostjo drugi v klicih vidijo avatar na desni.";
+"Locked Gaze is off. Choose Locked Gaze to send the view on the right to calls." = "Način Locked Gaze je izklopljen. Če želite v klice pošiljati sliko na desni, izberite »Locked Gaze«.";
+"Locked Gaze is off. Choose Browser to send the view on the right to calls." = "Način Locked Gaze je izklopljen. Če želite v klice pošiljati sliko na desni, izberite »Brskalnik«.";
+"Pass-through: calls receive the original view on the left." = "»Izvirnik«: klici prejemajo izvirno sliko na levi.";
+"Calls using the Locked Gaze camera see the view on the right." = "V klicih, ki uporabljajo kamero Locked Gaze, je vidna slika na desni.";
+"Away: calls see your avatar while your camera rests." = "»Odmor«: drugi v klicih vidijo vaš avatar, vaša kamera pa počiva.";
+"Browser: meetings in your web browser that choose Locked Gaze Camera see the view on the right." = "»Brskalnik«: na sestankih v spletnem brskalniku, kjer je izbrana Locked Gaze Camera, je vidna slika na desni.";
+"View" = "Prikaz";
+"Show the corrected camera or your Away avatar on the right" = "Na desni prikaži popravljeno sliko kamere ali avatar za odmor";
+"Source camera for the preview and the Locked Gaze camera" = "Izvorna kamera za predogled in kamero Locked Gaze";
+"Locked Gaze view" = "Slika Locked Gaze";
+"Original camera view" = "Izvirna slika kamere";
+"Starting camera…" = "Zaganjanje kamere …";
+"Preview unavailable" = "Predogled ni na voljo";
+"Locked Gaze Preview" = "Predogled Locked Gaze";
+
+/* Away */
+"Done" = "Dokončano";
+
+/* Away problems */
+"The Away avatar could not be created or shown (error %d)." = "Avatarja za odmor ni bilo mogoče ustvariti ali prikazati (napaka %d).";
+
+/* Permission windows */
+"Camera Access Required" = "Potreben je dostop do kamere";
+"Camera access is restricted on this Mac. Check Screen Time, or ask your device administrator. After access is allowed, click Check Again." = "Dostop do kamere je v tem Macu omejen. Preverite »Čas pred zaslonom« ali se obrnite na skrbnika naprave. Ko je dostop dovoljen, kliknite »Preveri znova«.";
+"Turn on Locked Gaze in System Settings > Privacy & Security > Camera. Then click Check Again to continue." = "Vklopite Locked Gaze v »Nastavitve sistema > Zasebnost in varnost > Kamera«. Nato za nadaljevanje kliknite »Preveri znova«.";
+"Open Camera Extensions and turn on Locked Gaze. Then return here and click Check Again." = "Odprite »Razširitve za kamero« in vklopite Locked Gaze. Nato se vrnite sem in kliknite »Preveri znova«.";
+"Open Camera Extensions…" = "Odpri »Razširitve za kamero« …";
+"Open Privacy & Security and allow the Locked Gaze camera extension. Then return here and click Check Again." = "Odprite »Zasebnost in varnost« in dovolite razširitev za kamero Locked Gaze. Nato se vrnite sem in kliknite »Preveri znova«.";
+"Open Privacy & Security…" = "Odpri »Zasebnost in varnost« …";
+"Camera Extension Approval Required" = "Potrebna je odobritev razširitve za kamero";
+"Open System Settings…" = "Odpri Nastavitve sistema …";
+
+/* Camera extension */
+"Allow the Locked Gaze camera extension in System Settings, then click Check Again. On macOS 15 or later, open General > Login Items & Extensions > Camera Extensions. On macOS 14, open Privacy & Security." = "Odprite Nastavitve sistema, dovolite razširitev za kamero Locked Gaze in nato kliknite »Preveri znova«. V sistemu macOS 15 ali novejšem odprite »Splošno > Elementi prijave in razširitve > Razširitve za kamero«. V sistemu macOS 14 odprite »Zasebnost in varnost«.";
+"Restart your Mac to finish installing the camera extension." = "Znova zaženite Mac, da dokončate namestitev razširitve za kamero.";
+"Your organization's policy for this Mac blocks the Locked Gaze camera extension, so other apps can't use the Locked Gaze camera. Ask your IT administrator to allow this system extension: %@. Choose Browser to use Locked Gaze in meetings in your web browser; Preview still works." = "Pravilnik vaše organizacije za ta Mac blokira razširitev za kamero Locked Gaze, zato druge aplikacije ne morejo uporabljati kamere Locked Gaze. Skrbnika za IT prosite, naj dovoli to sistemsko razširitev: %@. Če želite Locked Gaze uporabljati na sestankih v spletnem brskalniku, izberite »Brskalnik«; »Predogled« še vedno deluje.";
+
+/* Chrome setup window */
+"Save the Locked Gaze Extension for Chrome" = "Shranjevanje razširitve Locked Gaze za Chrome";
+"Choose where to keep the extension folder. Chrome loads it from here, so keep the folder; Locked Gaze updates it after app updates." = "Izberite, kje naj bo mapa razširitve. Chrome jo nalaga od tam, zato mape ne brišite; Locked Gaze jo posodobi po posodobitvah aplikacije.";
+"Save" = "Shrani";
+"Connect Google Chrome" = "Povezovanje z Google Chrome";
+"Click Save so that the Locked Gaze extension in Google Chrome can receive video from Locked Gaze. The file tells Chrome where the Locked Gaze helper is; nothing leaves your Mac." = "Kliknite »Shrani«, da bo razširitev Locked Gaze v Google Chrome lahko prejemala video iz Locked Gaze. Datoteka Chromu pove, kje je pomožni program Locked Gaze; nič ne zapusti vašega Maca.";
+"Add Locked Gaze to Chrome" = "Dodajte Locked Gaze v Chrome";
+"Do these steps once, in order." = "Te korake opravite enkrat, po vrsti.";
+"Save the extension folder" = "Shranite mapo razširitve";
+"Saved to %@. Keep this folder: Chrome loads the extension from it." = "Shranjeno v %@. Te mape ne brišite: Chrome iz nje nalaga razširitev.";
+"Locked Gaze includes the Chrome extension. Choose where to save its folder, for example Documents." = "Locked Gaze vključuje razširitev za Chrome. Izberite, kam želite shraniti njeno mapo, na primer v mapo »Dokumenti«.";
+"Save Extension Folder…" = "Shrani mapo razširitve …";
+"Show in Finder" = "Prikaži v aplikaciji Finder";
+"Save Elsewhere…" = "Shrani drugam …";
+"Let Chrome start Locked Gaze" = "Dovolite Chromu, da zažene Locked Gaze";
+"Done. Chrome can reach Locked Gaze on this Mac; nothing goes online." = "Opravljeno. Chrome se v tem Macu lahko poveže z Locked Gaze; nič se ne pošilja v splet.";
+"Save a small file in Chrome's folder; the save window opens there with the name filled in. Just click Save." = "Shranite majhno datoteko v Chromovo mapo; okno za shranjevanje se odpre prav tam, ime pa je že vpisano. Samo kliknite »Shrani«.";
+"Allow Chrome…" = "Dovoli Chrome …";
+"Open Chrome's Extensions page" = "V Chromu odprite stran »Razširitve«";
+"Chrome does not let apps open this page, so go there by its address: click Chrome's address bar, paste with ⌘V and press Return." = "Chrome aplikacijam ne dovoli odpreti te strani, zato jo odprite z naslovom: kliknite naslovno vrstico v Chromu, prilepite naslov s ⌘V in pritisnite Return.";
+"Copied — Open Chrome Again" = "Kopirano – znova odpri Chrome";
+"Copy Address and Open Chrome" = "Kopiraj naslov in odpri Chrome";
+"Turn on Developer mode" = "Vklopite »Način za razvijalce«";
+"The switch is in the top-right corner of that page." = "Stikalo je v zgornjem desnem kotu te strani.";
+"Click Load unpacked" = "Kliknite »Naloži razpakirano«";
+"Choose the folder you saved in step 1: %@." = "Izberite mapo, ki ste jo shranili v 1. koraku: %@.";
+"Choose the folder you saved in step 1." = "Izberite mapo, ki ste jo shranili v 1. koraku.";
+"Pick the camera in your meeting" = "Izberite kamero na sestanku";
+"In Google Meet, Microsoft Teams, Zoom, Webex, Jitsi, Whereby, Slack or Discord in Chrome, choose Locked Gaze Camera, with Browser selected in Locked Gaze. Chrome asks once per site to allow the camera." = "V Google Meet, Microsoft Teams, Zoom, Webex, Jitsi, Whereby, Slack ali Discord v Chromu izberite Locked Gaze Camera, medtem ko je v Locked Gaze izbran »Brskalnik«. Chrome za vsako spletno mesto enkrat vpraša, ali dovolite kamero.";
+"Copy" = "Kopiraj";
+"Copy the address" = "Kopiraj naslov";
+"Address: chrome://extensions" = "Naslov: chrome://extensions";
+"Step %lld, done" = "Korak %lld, opravljeno";
+"Step %lld" = "Korak %lld";
+
+/* Camera problems */
+"Turn on Locked Gaze in System Settings > Privacy & Security > Camera." = "Vklopite Locked Gaze v »Nastavitve sistema > Zasebnost in varnost > Kamera«.";
+"Could not connect to the camera." = "S kamero se ni bilo mogoče povezati.";
+"The camera could not start." = "Kamere ni bilo mogoče zagnati.";
+"The camera stream was interrupted. Reconnect your camera and choose the mode again." = "Prenos iz kamere je bil prekinjen. Znova povežite kamero in še enkrat izberite način.";
+"The source camera was disconnected." = "Povezava z izvorno kamero je bila prekinjena.";
+"Away could not start. Choose it again." = "Načina »Odmor« ni bilo mogoče zagnati. Izberite ga znova.";
+"The source camera could not start again. Choose the mode again, or choose Off." = "Izvorne kamere ni bilo mogoče znova zagnati. Znova izberite način ali izberite »Izklopljeno«.";
+"The source camera did not send a picture, so Away keeps playing. Choose the mode again, or choose Off." = "Izvorna kamera ni poslala slike, zato se način »Odmor« nadaljuje. Znova izberite način ali izberite »Izklopljeno«.";
+
+/* Camera problems: state */
+"The camera is changing state. Try again in a moment." = "Kamera spreminja stanje. Čez trenutek poskusite znova.";
+
+/* Camera problems: modes */
+"Away starts from Pass-through, Locked Gaze or Browser. Choose one of them first, then Away." = "»Odmor« se zažene iz načina »Izvirnik«, »Locked Gaze« ali »Brskalnik«. Najprej izberite enega od njih, nato pa »Odmor«.";
+
+/* Camera problems: choice of camera */
+"The selected camera is unavailable. Reconnect it or choose another source camera." = "Izbrana kamera ni na voljo. Znova jo povežite ali izberite drugo izvorno kamero.";
+"Connect a webcam or an iPhone using Continuity Camera." = "Povežite spletno kamero ali iPhone s funkcijo Enovita kamera.";
+
+/* Virtual camera problems */
+"The virtual camera service did not respond. Choose the mode again." = "Storitev navidezne kamere se ni odzvala. Znova izberite način.";
+"The virtual camera connection was interrupted. Choose the mode again." = "Povezava z navidezno kamero je bila prekinjena. Znova izberite način.";
+"The virtual camera stopped responding. Choose the mode again." = "Navidezna kamera se je nehala odzivati. Znova izberite način.";
+
+/* Virtual camera problems: start */
+"macOS has not connected the virtual camera yet. Wait a moment and choose the mode again." = "Sistem macOS še ni povezal navidezne kamere. Počakajte trenutek in znova izberite način.";
+
+/* Technical problem */
+"Locked Gaze ran into a technical problem (%@). Quit Locked Gaze and open it again." = "V Locked Gaze je prišlo do tehnične težave (%@). Zaprite Locked Gaze in znova odprite aplikacijo.";
+
+/* Widget */
+"Switch between Off, Pass-through, Locked Gaze and Away." = "Preklapljajte med načini »Izklopljeno«, »Izvirnik«, »Locked Gaze« in »Odmor«.";
+
+/* Control Center */
+"Locked Gaze ›" = "Locked Gaze ›";
+"Mode and Camera" = "Način in kamera";
+"Open a panel to switch the mode and choose the source camera." = "Odprite podokno za preklop načina in izbiro izvorne kamere.";
+"Correct eye contact. Add Pass-through, Away, Browser and Off next to it for a full mode switch." = "Popravljajte očesni stik. Zraven dodajte »Izvirnik«, »Odmor«, »Brskalnik« in »Izklopljeno« za popolno preklapljanje načinov.";
+"Send your original camera through the Locked Gaze camera." = "Pošiljajte izvirno sliko svoje kamere prek kamere Locked Gaze.";
+"Locked Gaze Off" = "Locked Gaze: izklopljeno";
+"Stop the Locked Gaze camera." = "Ustavite kamero Locked Gaze.";
+"Show your Away avatar while you are away. If you have none yet, Locked Gaze asks you to create one." = "Med odsotnostjo prikazujte svoj avatar za odmor. Če ga še nimate, vas Locked Gaze prosi, da ga ustvarite.";
+"Correct eye contact for meetings in your web browser only." = "Popravljajte očesni stik samo na sestankih v spletnem brskalniku.";
+
+/* Shortcuts and Control Center actions */
+"Open Locked Gaze and try again." = "Odprite Locked Gaze in poskusite znova.";
+"Choose Locked Gaze Mode" = "Izberi način za Locked Gaze";
+"Switch Locked Gaze off, to pass-through, to eye contact correction, to your Away avatar, or to eye contact correction for web browsers only." = "Izklopite Locked Gaze ali preklopite na izvirno sliko, popravljanje očesnega stika, avatar za odmor ali popravljanje očesnega stika samo za spletne brskalnike.";
+"Set Locked Gaze" = "Nastavi Locked Gaze";
+"Turn eye contact correction on, or switch Locked Gaze off." = "Vklopite popravljanje očesnega stika ali izklopite Locked Gaze.";
+"Set Pass-through" = "Nastavi način »Izvirnik«";
+"Send the original camera through Locked Gaze, or switch Locked Gaze off." = "Pošiljajte izvirno sliko kamere prek Locked Gaze ali izklopite Locked Gaze.";
+"Switch Locked Gaze Off" = "Izklopi Locked Gaze";
+"Set Away" = "Nastavi način »Odmor«";
+"Show your Away avatar while you are away, or switch Locked Gaze off." = "Med odsotnostjo prikazujte svoj avatar za odmor ali izklopite Locked Gaze.";
+"Set Browser" = "Nastavi način »Brskalnik«";
+"Correct eye contact for meetings in your web browser only, or switch Locked Gaze off." = "Popravljajte očesni stik samo na sestankih v spletnem brskalniku ali izklopite Locked Gaze.";
+"Show Locked Gaze Mode and Camera" = "Pokaži »Način in kamera« za Locked Gaze";
+"Open a panel to switch the Locked Gaze mode and choose the source camera." = "Odprite podokno za preklop načina Locked Gaze in izbiro izvorne kamere.";
+"Look at the dot and blink once" = "Poglejte piko in enkrat pomežiknite";
+"Stay in view, alone, with nothing in front of your face" = "Ostanite v kadru, brez drugih oseb in brez česar koli pred obrazom";
+"Ready" = "Pripravljeno";
+"Done. You can step away." = "Končano. Lahko odidete.";
+"Locked Gaze could not see your face. Sit in front of the camera and choose Away again." = "Locked Gaze ni videl vašega obraza. Sedite pred kamero in znova izberite »Odmor«.";
+"Locked Gaze did not see you blink. Choose Away again, look at the dot and blink once." = "Locked Gaze ni zaznal pomežika. Znova izberite »Odmor«, poglejte piko in enkrat pomežiknite.";
+"The camera stopped sending frames. Choose Away again." = "Kamera je nehala pošiljati slike. Znova izberite »Odmor«.";
+"Choose Away once to see it here" = "Enkrat izberite »Odmor«, da ga vidite tukaj";
+"Choose Away when you step away, look at the dot in the middle of the screen and blink once. The call sees your avatar while your camera rests. Choose Pass-through or Locked Gaze to come back." = "Ko odidete, izberite »Odmor«, poglejte piko na sredini zaslona in enkrat pomežiknite. Drugi v klicu vidijo vaš avatar, vaša kamera pa počiva. Za vrnitev izberite »Izvirnik« ali »Locked Gaze«.";

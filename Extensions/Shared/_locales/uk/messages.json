@@ -1,0 +1,32 @@
+{
+  "extensionDescription": {
+    "message": "Лише для Mac, які блокують камеру Locked Gaze: додає її до вебзустрічей. В інших випадках не вмикайте."
+  },
+  "buttonTurnOn": {
+    "message": "Клацніть, щоб використовувати Locked Gaze Camera на цьому сайті"
+  },
+  "buttonTurnOff": {
+    "message": "Locked Gaze Camera увімкнено для цього сайту. Клацніть, щоб вимкнути."
+  },
+  "buttonAlwaysOn": {
+    "message": "Locked Gaze Camera увімкнено для цього сайту"
+  },
+  "buttonInsecure": {
+    "message": "Locked Gaze Camera працює лише на захищених сайтах (https)"
+  },
+  "starting": {
+    "message": "Запуск Locked Gaze…"
+  },
+  "notRunning": {
+    "message": "Locked Gaze не запущено"
+  },
+  "notAvailable": {
+    "message": "Locked Gaze недоступна"
+  },
+  "chooseBrowser": {
+    "message": "Виберіть «Браузер» у меню Locked Gaze"
+  },
+  "setUpChrome": {
+    "message": "Відкрийте Locked Gaze і виберіть «Налаштувати Google Chrome»"
+  }
+}

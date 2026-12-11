@@ -1,0 +1,249 @@
+/* English (en), the source language. Each text equals the one in the code; change both together,
+   then update the other languages. */
+
+/* Mode names */
+"Off" = "Off";
+"Pass-through" = "Pass-through";
+"Locked Gaze" = "Locked Gaze";
+"Away" = "Away";
+"Browser" = "Browser";
+
+/* Camera state and Dock badge */
+"Web" = "Web";
+"Starting…" = "Starting…";
+"On" = "On";
+"Pass" = "Pass";
+"Stopping…" = "Stopping…";
+
+/* Menu, alerts */
+"Source Camera" = "Source Camera";
+"Application resources are missing." = "Application resources are missing.";
+"Preview…" = "Preview…";
+"Set Up Google Chrome…" = "Set Up Google Chrome…";
+"Set Up Virtual Camera Again…" = "Set Up Virtual Camera Again…";
+"Settings…" = "Settings…";
+"🙏 Please Rate Our App" = "🙏 Please Rate Our App";
+"Quit Locked Gaze" = "Quit Locked Gaze";
+"Locked Gaze is closing." = "Locked Gaze is closing.";
+"This Mac blocks the Locked Gaze camera" = "This Mac blocks the Locked Gaze camera";
+"Use Locked Gaze in the Browser" = "Use Locked Gaze in the Browser";
+"Not Now" = "Not Now";
+"The virtual camera is ready. Choose Pass-through or Locked Gaze to use it in other apps." = "The virtual camera is ready. Choose Pass-through or Locked Gaze to use it in other apps.";
+"The camera did not start. Check the source camera, then choose Away again." = "The camera did not start. Check the source camera, then choose Away again.";
+"Your microphone is in use" = "Your microphone is in use";
+"Make sure you have muted it in the call, to avoid awkward situations. Away replaces only your video." = "Make sure you have muted it in the call, to avoid awkward situations. Away replaces only your video.";
+"Microphone" = "Microphone";
+"OK" = "OK";
+"This Mac blocks the Locked Gaze virtual camera, so %@ is unavailable. Choose Browser to use Locked Gaze in meetings in your web browser, or choose Set Up Virtual Camera Again in the menu after your IT administrator allows it." = "This Mac blocks the Locked Gaze virtual camera, so %@ is unavailable. Choose Browser to use Locked Gaze in meetings in your web browser, or choose Set Up Virtual Camera Again in the menu after your IT administrator allows it.";
+"Away starts from Pass-through or Locked Gaze. Choose one of them first, then Away." = "Away starts from Pass-through or Locked Gaze. Choose one of them first, then Away.";
+"Set Up Google Chrome?" = "Set Up Google Chrome?";
+"To use Locked Gaze in web meetings in Chrome (Google Meet, Microsoft Teams, Zoom and others), add the Locked Gaze extension to Chrome. In Safari, turn on Locked Gaze Camera in Safari Settings > Extensions instead. You can do this later from the menu." = "To use Locked Gaze in web meetings in Chrome (Google Meet, Microsoft Teams, Zoom and others), add the Locked Gaze extension to Chrome. In Safari, turn on Locked Gaze Camera in Safari Settings > Extensions instead. You can do this later from the menu.";
+"Set Up Chrome…" = "Set Up Chrome…";
+
+/* Source Camera menu */
+"Automatic (System Preferred)" = "Automatic (System Preferred)";
+"Selected Camera Unavailable" = "Selected Camera Unavailable";
+"No Cameras Connected" = "No Cameras Connected";
+
+/* Mode and Camera panel */
+"Hide Source Cameras" = "Hide Source Cameras";
+"Show Source Cameras" = "Show Source Cameras";
+"Mode" = "Mode";
+
+/* What's New, permission window, About */
+"Apple M%@ or a newer chip" = "Apple M%@ or a newer chip";
+"Locked Gaze requires %@. This Mac has: %@." = "Locked Gaze requires %@. This Mac has: %@.";
+"Away wherever you switch modes" = "Away wherever you switch modes";
+"Choose Away in the menu, the Mode and Camera panel, the widget or Control Center. If a microphone is in use, Locked Gaze reminds you to mute it in the call." = "Choose Away in the menu, the Mode and Camera panel, the widget or Control Center. If a microphone is in use, Locked Gaze reminds you to mute it in the call.";
+"Natural Eye Movements" = "Natural Eye Movements";
+"Choose it in Settings: your gaze stays on the camera but now and then moves a little, as people's eyes do, just below the camera or along a line of text. Settings can also show Browser mode." = "Choose it in Settings: your gaze stays on the camera but now and then moves a little, as people's eyes do, just below the camera or along a line of text. Settings can also show Browser mode.";
+"Kept only in memory" = "Kept only in memory";
+"The Away avatar is never saved and is gone when you quit Locked Gaze. During Away, your call receives it like your live video." = "The Away avatar is never saved and is gone when you quit Locked Gaze. During Away, your call receives it like your live video.";
+"Private by design" = "Private by design";
+"Cancel" = "Cancel";
+"Check Again" = "Check Again";
+"Your camera frames stay on your Mac." = "Your camera frames stay on your Mac.";
+"Keep your eyes on the conversation." = "Keep your eyes on the conversation.";
+"Version %@" = "Version %@";
+"On-device" = "On-device";
+"Private" = "Private";
+"Offline" = "Offline";
+"Stay present. Stay yourself." = "Stay present. Stay yourself.";
+"A little help with eye contact, so you can focus on the people on your screen." = "A little help with eye contact, so you can focus on the people on your screen.";
+"No video uploads. No saved recordings: your Away avatar stays in memory until you quit." = "No video uploads. No saved recordings: your Away avatar stays in memory until you quit.";
+"Follow on GitHub" = "Follow on GitHub";
+"Open github.com/albond/locked-gaze in your browser" = "Open github.com/albond/locked-gaze in your browser";
+"Follow Locked Gaze on GitHub" = "Follow Locked Gaze on GitHub";
+"Made for Mac by albond" = "Made for Mac by albond";
+
+/* What's New window */
+"What's New" = "What's New";
+"Locked Gaze %@" = "Locked Gaze %@";
+"Continue" = "Continue";
+"What's New in Locked Gaze" = "What's New in Locked Gaze";
+
+/* Settings */
+"Settings" = "Settings";
+"About" = "About";
+"Eye Movements" = "Eye Movements";
+"Your gaze stays exactly on the camera." = "Your gaze stays exactly on the camera.";
+"Your gaze stays on the camera, but now and then moves a little, as people's eyes do: just below the camera, or along a line of text, then back." = "Your gaze stays on the camera, but now and then moves a little, as people's eyes do: just below the camera, or along a line of text, then back.";
+"Reading direction" = "Reading direction";
+"Browser Mode" = "Browser Mode";
+"Show Browser mode" = "Show Browser mode";
+"Always on here: your Mac's management blocks the Locked Gaze camera, so meetings in Safari or Chrome are the way to use Locked Gaze." = "Always on here: your Mac's management blocks the Locked Gaze camera, so meetings in Safari or Chrome are the way to use Locked Gaze.";
+"Use Locked Gaze in meetings in Safari or Chrome, without the Locked Gaze camera. Adds Browser to the menu and the Mode and Camera panel." = "Use Locked Gaze in meetings in Safari or Chrome, without the Locked Gaze camera. Adds Browser to the menu and the Mode and Camera panel.";
+"Changes apply right away, also during a call." = "Changes apply right away, also during a call.";
+"Locked Gaze Settings" = "Locked Gaze Settings";
+
+/* Settings: choices */
+"Look Straight" = "Look Straight";
+"Left to Right" = "Left to Right";
+"Right to Left" = "Right to Left";
+
+/* Preview window */
+"Preview" = "Preview";
+"Original" = "Original";
+"Preview frames stay on your Mac and are never saved." = "Preview frames stay on your Mac and are never saved.";
+"Away: calls see the avatar on the right while you are away." = "Away: calls see the avatar on the right while you are away.";
+"Locked Gaze is off. Choose Locked Gaze to send the view on the right to calls." = "Locked Gaze is off. Choose Locked Gaze to send the view on the right to calls.";
+"Locked Gaze is off. Choose Browser to send the view on the right to calls." = "Locked Gaze is off. Choose Browser to send the view on the right to calls.";
+"Pass-through: calls receive the original view on the left." = "Pass-through: calls receive the original view on the left.";
+"Calls using the Locked Gaze camera see the view on the right." = "Calls using the Locked Gaze camera see the view on the right.";
+"Away: calls see your avatar while your camera rests." = "Away: calls see your avatar while your camera rests.";
+"Browser: meetings in your web browser that choose Locked Gaze Camera see the view on the right." = "Browser: meetings in your web browser that choose Locked Gaze Camera see the view on the right.";
+"View" = "View";
+"Show the corrected camera or your Away avatar on the right" = "Show the corrected camera or your Away avatar on the right";
+"Source camera for the preview and the Locked Gaze camera" = "Source camera for the preview and the Locked Gaze camera";
+"Locked Gaze view" = "Locked Gaze view";
+"Original camera view" = "Original camera view";
+"Starting camera…" = "Starting camera…";
+"Preview unavailable" = "Preview unavailable";
+"Locked Gaze Preview" = "Locked Gaze Preview";
+
+/* Away */
+"Done" = "Done";
+
+/* Away problems */
+"The Away avatar could not be created or shown (error %d)." = "The Away avatar could not be created or shown (error %d).";
+
+/* Permission windows */
+"Camera Access Required" = "Camera Access Required";
+"Camera access is restricted on this Mac. Check Screen Time, or ask your device administrator. After access is allowed, click Check Again." = "Camera access is restricted on this Mac. Check Screen Time, or ask your device administrator. After access is allowed, click Check Again.";
+"Turn on Locked Gaze in System Settings > Privacy & Security > Camera. Then click Check Again to continue." = "Turn on Locked Gaze in System Settings > Privacy & Security > Camera. Then click Check Again to continue.";
+"Open Camera Extensions and turn on Locked Gaze. Then return here and click Check Again." = "Open Camera Extensions and turn on Locked Gaze. Then return here and click Check Again.";
+"Open Camera Extensions…" = "Open Camera Extensions…";
+"Open Privacy & Security and allow the Locked Gaze camera extension. Then return here and click Check Again." = "Open Privacy & Security and allow the Locked Gaze camera extension. Then return here and click Check Again.";
+"Open Privacy & Security…" = "Open Privacy & Security…";
+"Camera Extension Approval Required" = "Camera Extension Approval Required";
+"Open System Settings…" = "Open System Settings…";
+
+/* Camera extension */
+"Allow the Locked Gaze camera extension in System Settings, then click Check Again. On macOS 15 or later, open General > Login Items & Extensions > Camera Extensions. On macOS 14, open Privacy & Security." = "Allow the Locked Gaze camera extension in System Settings, then click Check Again. On macOS 15 or later, open General > Login Items & Extensions > Camera Extensions. On macOS 14, open Privacy & Security.";
+"Restart your Mac to finish installing the camera extension." = "Restart your Mac to finish installing the camera extension.";
+"Your organization's policy for this Mac blocks the Locked Gaze camera extension, so other apps can't use the Locked Gaze camera. Ask your IT administrator to allow this system extension: %@. Choose Browser to use Locked Gaze in meetings in your web browser; Preview still works." = "Your organization's policy for this Mac blocks the Locked Gaze camera extension, so other apps can't use the Locked Gaze camera. Ask your IT administrator to allow this system extension: %@. Choose Browser to use Locked Gaze in meetings in your web browser; Preview still works.";
+
+/* Chrome setup window */
+"Save the Locked Gaze Extension for Chrome" = "Save the Locked Gaze Extension for Chrome";
+"Choose where to keep the extension folder. Chrome loads it from here, so keep the folder; Locked Gaze updates it after app updates." = "Choose where to keep the extension folder. Chrome loads it from here, so keep the folder; Locked Gaze updates it after app updates.";
+"Save" = "Save";
+"Connect Google Chrome" = "Connect Google Chrome";
+"Click Save so that the Locked Gaze extension in Google Chrome can receive video from Locked Gaze. The file tells Chrome where the Locked Gaze helper is; nothing leaves your Mac." = "Click Save so that the Locked Gaze extension in Google Chrome can receive video from Locked Gaze. The file tells Chrome where the Locked Gaze helper is; nothing leaves your Mac.";
+"Add Locked Gaze to Chrome" = "Add Locked Gaze to Chrome";
+"Do these steps once, in order." = "Do these steps once, in order.";
+"Save the extension folder" = "Save the extension folder";
+"Saved to %@. Keep this folder: Chrome loads the extension from it." = "Saved to %@. Keep this folder: Chrome loads the extension from it.";
+"Locked Gaze includes the Chrome extension. Choose where to save its folder, for example Documents." = "Locked Gaze includes the Chrome extension. Choose where to save its folder, for example Documents.";
+"Save Extension Folder…" = "Save Extension Folder…";
+"Show in Finder" = "Show in Finder";
+"Save Elsewhere…" = "Save Elsewhere…";
+"Let Chrome start Locked Gaze" = "Let Chrome start Locked Gaze";
+"Done. Chrome can reach Locked Gaze on this Mac; nothing goes online." = "Done. Chrome can reach Locked Gaze on this Mac; nothing goes online.";
+"Save a small file in Chrome's folder; the save window opens there with the name filled in. Just click Save." = "Save a small file in Chrome's folder; the save window opens there with the name filled in. Just click Save.";
+"Allow Chrome…" = "Allow Chrome…";
+"Open Chrome's Extensions page" = "Open Chrome's Extensions page";
+"Chrome does not let apps open this page, so go there by its address: click Chrome's address bar, paste with ⌘V and press Return." = "Chrome does not let apps open this page, so go there by its address: click Chrome's address bar, paste with ⌘V and press Return.";
+"Copied — Open Chrome Again" = "Copied — Open Chrome Again";
+"Copy Address and Open Chrome" = "Copy Address and Open Chrome";
+"Turn on Developer mode" = "Turn on Developer mode";
+"The switch is in the top-right corner of that page." = "The switch is in the top-right corner of that page.";
+"Click Load unpacked" = "Click Load unpacked";
+"Choose the folder you saved in step 1: %@." = "Choose the folder you saved in step 1: %@.";
+"Choose the folder you saved in step 1." = "Choose the folder you saved in step 1.";
+"Pick the camera in your meeting" = "Pick the camera in your meeting";
+"In Google Meet, Microsoft Teams, Zoom, Webex, Jitsi, Whereby, Slack or Discord in Chrome, choose Locked Gaze Camera, with Browser selected in Locked Gaze. Chrome asks once per site to allow the camera." = "In Google Meet, Microsoft Teams, Zoom, Webex, Jitsi, Whereby, Slack or Discord in Chrome, choose Locked Gaze Camera, with Browser selected in Locked Gaze. Chrome asks once per site to allow the camera.";
+"Copy" = "Copy";
+"Copy the address" = "Copy the address";
+"Address: chrome://extensions" = "Address: chrome://extensions";
+"Step %lld, done" = "Step %lld, done";
+"Step %lld" = "Step %lld";
+
+/* Camera problems */
+"Turn on Locked Gaze in System Settings > Privacy & Security > Camera." = "Turn on Locked Gaze in System Settings > Privacy & Security > Camera.";
+"Could not connect to the camera." = "Could not connect to the camera.";
+"The camera could not start." = "The camera could not start.";
+"The camera stream was interrupted. Reconnect your camera and choose the mode again." = "The camera stream was interrupted. Reconnect your camera and choose the mode again.";
+"The source camera was disconnected." = "The source camera was disconnected.";
+"Away could not start. Choose it again." = "Away could not start. Choose it again.";
+"The source camera could not start again. Choose the mode again, or choose Off." = "The source camera could not start again. Choose the mode again, or choose Off.";
+"The source camera did not send a picture, so Away keeps playing. Choose the mode again, or choose Off." = "The source camera did not send a picture, so Away keeps playing. Choose the mode again, or choose Off.";
+
+/* Camera problems: state */
+"The camera is changing state. Try again in a moment." = "The camera is changing state. Try again in a moment.";
+
+/* Camera problems: modes */
+"Away starts from Pass-through, Locked Gaze or Browser. Choose one of them first, then Away." = "Away starts from Pass-through, Locked Gaze or Browser. Choose one of them first, then Away.";
+
+/* Camera problems: choice of camera */
+"The selected camera is unavailable. Reconnect it or choose another source camera." = "The selected camera is unavailable. Reconnect it or choose another source camera.";
+"Connect a webcam or an iPhone using Continuity Camera." = "Connect a webcam or an iPhone using Continuity Camera.";
+
+/* Virtual camera problems */
+"The virtual camera service did not respond. Choose the mode again." = "The virtual camera service did not respond. Choose the mode again.";
+"The virtual camera connection was interrupted. Choose the mode again." = "The virtual camera connection was interrupted. Choose the mode again.";
+"The virtual camera stopped responding. Choose the mode again." = "The virtual camera stopped responding. Choose the mode again.";
+
+/* Virtual camera problems: start */
+"macOS has not connected the virtual camera yet. Wait a moment and choose the mode again." = "macOS has not connected the virtual camera yet. Wait a moment and choose the mode again.";
+
+/* Technical problem */
+"Locked Gaze ran into a technical problem (%@). Quit Locked Gaze and open it again." = "Locked Gaze ran into a technical problem (%@). Quit Locked Gaze and open it again.";
+
+/* Widget */
+"Switch between Off, Pass-through, Locked Gaze and Away." = "Switch between Off, Pass-through, Locked Gaze and Away.";
+
+/* Control Center */
+"Locked Gaze ›" = "Locked Gaze ›";
+"Mode and Camera" = "Mode and Camera";
+"Open a panel to switch the mode and choose the source camera." = "Open a panel to switch the mode and choose the source camera.";
+"Correct eye contact. Add Pass-through, Away, Browser and Off next to it for a full mode switch." = "Correct eye contact. Add Pass-through, Away, Browser and Off next to it for a full mode switch.";
+"Send your original camera through the Locked Gaze camera." = "Send your original camera through the Locked Gaze camera.";
+"Locked Gaze Off" = "Locked Gaze Off";
+"Stop the Locked Gaze camera." = "Stop the Locked Gaze camera.";
+"Show your Away avatar while you are away. If you have none yet, Locked Gaze asks you to create one." = "Show your Away avatar while you are away. If you have none yet, Locked Gaze asks you to create one.";
+"Correct eye contact for meetings in your web browser only." = "Correct eye contact for meetings in your web browser only.";
+
+/* Shortcuts and Control Center actions */
+"Open Locked Gaze and try again." = "Open Locked Gaze and try again.";
+"Choose Locked Gaze Mode" = "Choose Locked Gaze Mode";
+"Switch Locked Gaze off, to pass-through, to eye contact correction, to your Away avatar, or to eye contact correction for web browsers only." = "Switch Locked Gaze off, to pass-through, to eye contact correction, to your Away avatar, or to eye contact correction for web browsers only.";
+"Set Locked Gaze" = "Set Locked Gaze";
+"Turn eye contact correction on, or switch Locked Gaze off." = "Turn eye contact correction on, or switch Locked Gaze off.";
+"Set Pass-through" = "Set Pass-through";
+"Send the original camera through Locked Gaze, or switch Locked Gaze off." = "Send the original camera through Locked Gaze, or switch Locked Gaze off.";
+"Switch Locked Gaze Off" = "Switch Locked Gaze Off";
+"Set Away" = "Set Away";
+"Show your Away avatar while you are away, or switch Locked Gaze off." = "Show your Away avatar while you are away, or switch Locked Gaze off.";
+"Set Browser" = "Set Browser";
+"Correct eye contact for meetings in your web browser only, or switch Locked Gaze off." = "Correct eye contact for meetings in your web browser only, or switch Locked Gaze off.";
+"Show Locked Gaze Mode and Camera" = "Show Locked Gaze Mode and Camera";
+"Open a panel to switch the Locked Gaze mode and choose the source camera." = "Open a panel to switch the Locked Gaze mode and choose the source camera.";
+"Look at the dot and blink once" = "Look at the dot and blink once";
+"Stay in view, alone, with nothing in front of your face" = "Stay in view, alone, with nothing in front of your face";
+"Ready" = "Ready";
+"Done. You can step away." = "Done. You can step away.";
+"Locked Gaze could not see your face. Sit in front of the camera and choose Away again." = "Locked Gaze could not see your face. Sit in front of the camera and choose Away again.";
+"Locked Gaze did not see you blink. Choose Away again, look at the dot and blink once." = "Locked Gaze did not see you blink. Choose Away again, look at the dot and blink once.";
+"The camera stopped sending frames. Choose Away again." = "The camera stopped sending frames. Choose Away again.";
+"Choose Away once to see it here" = "Choose Away once to see it here";
+"Choose Away when you step away, look at the dot in the middle of the screen and blink once. The call sees your avatar while your camera rests. Choose Pass-through or Locked Gaze to come back." = "Choose Away when you step away, look at the dot in the middle of the screen and blink once. The call sees your avatar while your camera rests. Choose Pass-through or Locked Gaze to come back.";

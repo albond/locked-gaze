@@ -3,14 +3,17 @@ import AVFoundation
 import OSLog
 import SwiftUI
 
-/// Where the panel sits: below the menu bar at the right edge, where Control Center opens.
+/// Where the panel sits: below the menu bar at the edge where Control Center opens, which is the
+/// left one when the interface runs right to left.
 enum ModePanelLayout {
-    static let width: CGFloat = 300
-    static let rightMargin: CGFloat = 10
+    /// Wide enough for the five mode names side by side in every language.
+    static let width: CGFloat = 340
+    static let sideMargin: CGFloat = 10
     static let topGap: CGFloat = 8
 
-    static func origin(for size: NSSize, in visibleFrame: NSRect) -> NSPoint {
-        NSPoint(x: visibleFrame.maxX - rightMargin - size.width, y: visibleFrame.maxY - topGap - size.height)
+    static func origin(for size: NSSize, in visibleFrame: NSRect, rightToLeft: Bool = false) -> NSPoint {
+        NSPoint(x: rightToLeft ? visibleFrame.minX + sideMargin : visibleFrame.maxX - sideMargin - size.width,
+                y: visibleFrame.maxY - topGap - size.height)
     }
 }
 
@@ -27,18 +30,18 @@ struct PanelCamera: Identifiable, Equatable {
 /// The same choices as the Source Camera menu, as rows with device symbols.
 enum PanelCameraList {
     static func rows(cameras: [CameraChoice], symbols: [String: String], selectedID: String?) -> [PanelCamera] {
-        var rows = [PanelCamera(id: "automatic", cameraID: nil, name: "Automatic (System Preferred)", symbol: "sparkles",
+        var rows = [PanelCamera(id: "automatic", cameraID: nil, name: String(localized: "Automatic (System Preferred)"), symbol: "sparkles",
                                 selectable: true, selected: selectedID == nil)]
         rows += cameras.map {
             PanelCamera(id: $0.id, cameraID: $0.id, name: $0.name, symbol: symbols[$0.id] ?? "web.camera",
                         selectable: true, selected: selectedID == $0.id)
         }
         if let selectedID, !cameras.contains(where: { $0.id == selectedID }) {
-            rows.append(PanelCamera(id: "unavailable", cameraID: selectedID, name: "Selected Camera Unavailable",
+            rows.append(PanelCamera(id: "unavailable", cameraID: selectedID, name: String(localized: "Selected Camera Unavailable"),
                                     symbol: "video.slash", selectable: false, selected: true))
         }
         if cameras.isEmpty {
-            rows.append(PanelCamera(id: "none", cameraID: nil, name: "No Cameras Connected",
+            rows.append(PanelCamera(id: "none", cameraID: nil, name: String(localized: "No Cameras Connected"),
                                     symbol: "video.slash", selectable: false, selected: false))
         }
         return rows
@@ -58,9 +61,8 @@ final class ModePanelModel: ObservableObject {
     /// The checked mode: where the camera is or is going.
     @Published var mode = GazeMode.off
     @Published var canSwitch = true
-    /// Modes this Mac cannot run, such as the virtual camera modes under device management.
-    @Published var unavailable: Set<GazeMode> = []
-    /// Modes left out of the switch, such as Browser on a Mac whose virtual camera works.
+    /// Modes left out of the switch: those this Mac cannot run, such as the virtual camera modes
+    /// under device management, and Browser on a Mac whose virtual camera works.
     @Published var hidden: Set<GazeMode> = []
     /// Shown next to the title while the camera changes state.
     @Published var transition: String?
@@ -73,7 +75,7 @@ final class ModePanelModel: ObservableObject {
 
 private struct PanelPalette {
     let dark: Bool
-    /// The peach of the orange AirPods Max; symbols on it are dark, as white would not read.
+    /// The peach accent; symbols on it are dark, as white would not read.
     let accent = Color(red: 0xF7 / 255, green: 0xA9 / 255, blue: 0x82 / 255)
     let onAccent = Color(red: 0x1F / 255, green: 0x1D / 255, blue: 0x1C / 255)
     /// Light glass deepens its tint, so a paler peach shows as the same accent on screen.
@@ -88,6 +90,7 @@ struct ModePanelView: View {
     @ObservedObject var model: ModePanelModel
     @AppStorage("modePanelShowsCameras") private var showsCameras = true
     @Environment(\.colorScheme) private var scheme
+    @Environment(\.layoutDirection) private var direction
     private var palette: PanelPalette { PanelPalette(dark: scheme == .dark) }
 
     var body: some View {
@@ -113,9 +116,9 @@ struct ModePanelView: View {
             Button {
                 withAnimation(.snappy(duration: 0.3)) { showsCameras.toggle() }
             } label: {
-                Image(systemName: "chevron.right")
+                Image(systemName: "chevron.forward")
                     .font(.system(size: 12, weight: .semibold))
-                    .rotationEffect(.degrees(showsCameras ? 90 : 0))
+                    .rotationEffect(.degrees(showsCameras ? (direction == .rightToLeft ? -90 : 90) : 0))
                     .frame(width: 26, height: 26)
                     .contentShape(Circle())
             }
@@ -146,6 +149,7 @@ struct ModePanelView: View {
         case .off: "eye.slash"
         case .passThrough: "video"
         case .lockedGaze: "eye"
+        case .away: "figure.walk"
         case .browser: "globe"
         }
     }
@@ -170,7 +174,7 @@ private struct ModeSwitch: View {
     }
 
     @ViewBuilder private var segments: some View {
-        let row = HStack(spacing: 2) { ForEach(GazeMode.allCases.filter { !model.hidden.contains($0) }, id: \.self) { segment($0) } }
+        let row = ModeRow(spacing: 2) { ForEach(GazeMode.allCases.filter { !model.hidden.contains($0) }, id: \.self) { segment($0) } }
         if #available(macOS 26.0, *) {
             GlassEffectContainer(spacing: 0) { row }
         } else {
@@ -180,23 +184,59 @@ private struct ModeSwitch: View {
 
     private func segment(_ option: GazeMode) -> some View {
         let selected = option == model.mode
-        let available = !model.unavailable.contains(option)
         return Button { model.choose(option) } label: {
             VStack(spacing: 3) {
                 Image(systemName: ModePanelView.symbol(option)).font(.system(size: 15, weight: .semibold))
-                Text(option.title).font(.system(size: 10.5, weight: .medium)).lineLimit(1)
+                    .frame(height: 18) // Symbols differ in height; this keeps the names in line.
+                Text(option.title).font(.system(size: 10.5, weight: .medium)).lineLimit(1).minimumScaleFactor(0.7)
+                    .frame(height: 13) // Scaled-down names keep the symbols in line.
             }
+            .padding(.horizontal, 5)
             .foregroundStyle(selected ? palette.onAccent : palette.icon)
             .frame(maxWidth: .infinity, minHeight: 48)
             .modifier(Knob(selected: selected, radius: radius - 4, color: palette.knobTint, space: knob))
             .contentShape(Rectangle())
         }
         .buttonStyle(.plain)
-        .disabled(!model.canSwitch || !available)
-        .opacity(available ? 1 : 0.4)
-        .help(available ? option.title : "\(option.title) needs the virtual camera, which this Mac blocks")
+        .disabled(!model.canSwitch)
+        .help(option.title)
         .accessibilityLabel(option.title)
         .accessibilityAddTraits(selected ? .isSelected : [])
+    }
+}
+
+/// Segments of equal width, except that a name too long for its share takes the room it needs
+/// from the others. Only when all of them together are too long do the names shrink.
+struct ModeRow: Layout {
+    var spacing: CGFloat
+
+    static func widths(ideal: [CGFloat], total: CGFloat) -> [CGFloat] {
+        let sum = ideal.reduce(0, +)
+        guard sum > 0, sum < total else { return ideal.map { $0 * total / max(sum, 1) } }
+        var wide = Set<Int>()
+        while true {
+            let left = total - wide.reduce(0) { $0 + ideal[$1] }
+            let share = left / CGFloat(max(1, ideal.count - wide.count))
+            let more = ideal.indices.filter { !wide.contains($0) && ideal[$0] > share }
+            if more.isEmpty { return ideal.indices.map { wide.contains($0) ? ideal[$0] : share } }
+            wide.formUnion(more)
+        }
+    }
+    private func widths(_ subviews: Subviews, _ total: CGFloat) -> [CGFloat] {
+        Self.widths(ideal: subviews.map { $0.sizeThatFits(.unspecified).width },
+                    total: total - spacing * CGFloat(max(0, subviews.count - 1)))
+    }
+    func sizeThatFits(proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) -> CGSize {
+        let ideal = subviews.map { $0.sizeThatFits(.unspecified) }
+        let natural = ideal.reduce(0) { $0 + $1.width } + spacing * CGFloat(max(0, subviews.count - 1))
+        return CGSize(width: proposal.width ?? natural, height: ideal.map(\.height).max() ?? 0)
+    }
+    func placeSubviews(in bounds: CGRect, proposal: ProposedViewSize, subviews: Subviews, cache: inout ()) {
+        var x = bounds.minX
+        for (subview, width) in zip(subviews, widths(subviews, bounds.width)) {
+            subview.place(at: CGPoint(x: x, y: bounds.minY), proposal: ProposedViewSize(width: width, height: bounds.height))
+            x += width + spacing
+        }
     }
 }
 
@@ -238,7 +278,7 @@ private struct CameraRow: View {
                             .font(.system(size: 13, weight: .medium))
                             .foregroundStyle(row.selected ? palette.onAccent : Color.primary)
                     }
-                Text(row.name).font(.system(size: 13)).lineLimit(1).truncationMode(.tail)
+                Text(row.name).font(.system(size: 13)).lineLimit(1).minimumScaleFactor(0.8).truncationMode(.tail)
                 Spacer(minLength: 0)
             }
             .padding(.horizontal, 4).padding(.vertical, 4)
@@ -255,7 +295,7 @@ private struct CameraRow: View {
 }
 
 /// A borderless panel that takes key focus for Esc and closes when it loses it.
-private final class KeyPanel: NSPanel {
+final class KeyPanel: NSPanel {
     override var canBecomeKey: Bool { true }
     var onCancel: () -> Void = {}
     override func cancelOperation(_ sender: Any?) { onCancel() }
@@ -272,6 +312,7 @@ final class ModePanel: NSObject, NSWindowDelegate {
     private let log = Logger(subsystem: CameraContract.appID, category: "Panel")
     var onOpen: () -> Void = {}
     var isOpen: Bool { panel?.isVisible == true && panel?.alphaValue == 1 }
+    private var rightToLeft: Bool { NSApp.userInterfaceLayoutDirection == .rightToLeft }
     private var reduceMotion: Bool { NSWorkspace.shared.accessibilityDisplayShouldReduceMotion }
 
     override init() {
@@ -374,7 +415,7 @@ final class ModePanel: NSObject, NSWindowDelegate {
     private func frame(height: CGFloat) -> NSRect {
         let size = NSSize(width: ModePanelLayout.width, height: height)
         guard let visible = (screen ?? panel?.screen ?? NSScreen.main)?.visibleFrame else { return NSRect(origin: .zero, size: size) }
-        return NSRect(origin: ModePanelLayout.origin(for: size, in: visible), size: size)
+        return NSRect(origin: ModePanelLayout.origin(for: size, in: visible, rightToLeft: rightToLeft), size: size)
     }
 
     /// Follows the content, keeping the top edge under the menu bar.
@@ -394,7 +435,7 @@ final class ModePanel: NSObject, NSWindowDelegate {
         }
     }
 
-    /// Grows out of the top right corner, below the menu bar, with a slight spring.
+    /// Grows out of the top corner at the screen edge, below the menu bar, with a slight spring.
     private func grow(_ view: NSView?) {
         guard !reduceMotion, let view else { return }
         view.wantsLayer = true
@@ -402,7 +443,7 @@ final class ModePanel: NSObject, NSWindowDelegate {
         let scale: CGFloat = 0.9
         let anchor = layer.anchorPoint, size = view.bounds.size
         let start = CATransform3DConcat(CATransform3DMakeScale(scale, scale, 1),
-                                        CATransform3DMakeTranslation((1 - scale) * (1 - anchor.x) * size.width,
+                                        CATransform3DMakeTranslation((1 - scale) * ((rightToLeft ? 0 : 1) - anchor.x) * size.width,
                                                                      (1 - scale) * (1 - anchor.y) * size.height, 0))
         let spring = CASpringAnimation(keyPath: "transform")
         spring.fromValue = NSValue(caTransform3D: start)

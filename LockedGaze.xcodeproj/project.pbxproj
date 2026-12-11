@@ -116,12 +116,111 @@
 			<key>lastKnownFileType</key>
 			<string>sourcecode.cpp.objcpp</string>
 		</dict>
+		<key>2C5FECAAD875BD20DC0D1A5B</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>path</key>
+			<string>Native/LGOneFrameAvatar.mm</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.cpp.objcpp</string>
+		</dict>
+		<key>AA77A27F24D260035ED0A383</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>path</key>
+			<string>Native/LGOneFrameFields.mm</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.cpp.objcpp</string>
+		</dict>
+		<key>CBE8ABB3DB1B7285AD6B039E</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>path</key>
+			<string>Native/LGOneFrameHead.mm</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.cpp.objcpp</string>
+		</dict>
+		<key>8B080D742C89B10216B3E654</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>path</key>
+			<string>Native/LGOneFrameMath.mm</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.cpp.objcpp</string>
+		</dict>
+		<key>318F1EC54EB55EB7912C2660</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>path</key>
+			<string>Native/LGOneFrameMatte.mm</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.cpp.objcpp</string>
+		</dict>
+		<key>F7BDEDCB8F486386EE68BC93</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>path</key>
+			<string>Native/LGOneFrameRenderer.mm</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.cpp.objcpp</string>
+		</dict>
+		<key>D41CBFD4A4B93AFC32199364</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>path</key>
+			<string>Native/LGOneFrameStrands.mm</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.cpp.objcpp</string>
+		</dict>
+		<key>79846CD2A051CA273BE44183</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>path</key>
+			<string>Sources/App/AwayAvatar.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+		</dict>
 		<key>B94EBFBD947ED99386F5BEF8</key>
 		<dict>
 			<key>isa</key>
 			<string>PBXFileReference</string>
 			<key>path</key>
 			<string>Sources/App/BrowserFeed.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+		</dict>
+		<key>5A91E6F5DCF163D9E767C49A</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>path</key>
+			<string>Sources/App/CallSound.swift</string>
 			<key>sourceTree</key>
 			<string>&lt;group&gt;</string>
 			<key>lastKnownFileType</key>
@@ -149,6 +248,17 @@
 			<key>lastKnownFileType</key>
 			<string>sourcecode.swift</string>
 		</dict>
+		<key>5AF9B74006DD0EDC66AF2904</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>path</key>
+			<string>Sources/App/CentrePointOverlay.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+		</dict>
 		<key>42C57ED6CD7E2124236262EB</key>
 		<dict>
 			<key>isa</key>
@@ -166,6 +276,17 @@
 			<string>PBXFileReference</string>
 			<key>path</key>
 			<string>Sources/App/ExtensionInstaller.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+		</dict>
+		<key>92105C4BA01C0A14BE0AB96C</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>path</key>
+			<string>Sources/App/MicrophoneActivity.swift</string>
 			<key>sourceTree</key>
 			<string>&lt;group&gt;</string>
 			<key>lastKnownFileType</key>
@@ -210,6 +331,17 @@
 			<string>PBXFileReference</string>
 			<key>path</key>
 			<string>Sources/App/PreviewWindow.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+		</dict>
+		<key>78ABCD10088A115A98C848C2</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>path</key>
+			<string>Sources/App/SettingsWindow.swift</string>
 			<key>sourceTree</key>
 			<string>&lt;group&gt;</string>
 			<key>lastKnownFileType</key>
@@ -358,6 +490,28 @@
 			<key>lastKnownFileType</key>
 			<string>sourcecode.swift</string>
 		</dict>
+		<key>5BDBE57B06254B295E1780CD</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>path</key>
+			<string>Sources/Core/AvatarMotion.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+		</dict>
+		<key>F7AC0278E11CFEA2B46C9BC0</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>path</key>
+			<string>Sources/Core/AwayMomentPicker.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+		</dict>
 		<key>4B324CCB000D3A0BEEA02CE8</key>
 		<dict>
 			<key>isa</key>
@@ -397,6 +551,17 @@
 			<string>PBXFileReference</string>
 			<key>path</key>
 			<string>Sources/Core/GazeError.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+		</dict>
+		<key>863BA2AAD440A3718DDF8CDA</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>path</key>
+			<string>Sources/Core/GazeMicroMotion.swift</string>
 			<key>sourceTree</key>
 			<string>&lt;group&gt;</string>
 			<key>lastKnownFileType</key>
@@ -496,6 +661,17 @@
 			<string>PBXFileReference</string>
 			<key>path</key>
 			<string>Sources/Core/ReplyOnce.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+		</dict>
+		<key>C09AA30CF3B444051069EFF3</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>path</key>
+			<string>Sources/Core/SpeechRhythm.swift</string>
 			<key>sourceTree</key>
 			<string>&lt;group&gt;</string>
 			<key>lastKnownFileType</key>
@@ -611,6 +787,17 @@
 			<key>lastKnownFileType</key>
 			<string>sourcecode.c.h</string>
 		</dict>
+		<key>AEACD17FBB6942EED639378A</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>path</key>
+			<string>Native/include/LGOneFrameAvatar.h</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.c.h</string>
+		</dict>
 		<key>6B7C5F8432B968C375C9E6E7</key>
 		<dict>
 			<key>isa</key>
@@ -721,6 +908,1066 @@
 			<key>lastKnownFileType</key>
 			<string>text.plist.xml</string>
 		</dict>
+		<key>374E8039143D1A4D0125BB62</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>ar</string>
+			<key>path</key>
+			<string>Resources/Localizations/ar.lproj/Localizable.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>6653EB1EB7BD408B8A53D55B</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>ca</string>
+			<key>path</key>
+			<string>Resources/Localizations/ca.lproj/Localizable.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>F06E2BEE0F371399C6E2D4FA</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>cs</string>
+			<key>path</key>
+			<string>Resources/Localizations/cs.lproj/Localizable.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>A10E5921C954FA0B0061A196</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>da</string>
+			<key>path</key>
+			<string>Resources/Localizations/da.lproj/Localizable.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>E83BE8B868CACBB22EC79992</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>de</string>
+			<key>path</key>
+			<string>Resources/Localizations/de.lproj/Localizable.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>C434A920B4EBC9A206EC37A0</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>el</string>
+			<key>path</key>
+			<string>Resources/Localizations/el.lproj/Localizable.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>2D564968239FABDD66D8CD59</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>en</string>
+			<key>path</key>
+			<string>Resources/Localizations/en.lproj/Localizable.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>60B0C2C74AFCE0BA25D22030</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>es</string>
+			<key>path</key>
+			<string>Resources/Localizations/es.lproj/Localizable.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>A65CEE1B472ABAA3D5F58CDC</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>es-419</string>
+			<key>path</key>
+			<string>Resources/Localizations/es-419.lproj/Localizable.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>96C757C0E756E4CE59703C9D</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>fi</string>
+			<key>path</key>
+			<string>Resources/Localizations/fi.lproj/Localizable.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>5EEEA7841E5E9DC72AE532AF</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>fr</string>
+			<key>path</key>
+			<string>Resources/Localizations/fr.lproj/Localizable.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>F172F9BF2D56D47489456C5A</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>fr-CA</string>
+			<key>path</key>
+			<string>Resources/Localizations/fr-CA.lproj/Localizable.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>B21644713C4695AC0DAC091A</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>he</string>
+			<key>path</key>
+			<string>Resources/Localizations/he.lproj/Localizable.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>D6478CBDAFCB6303BACCC7F4</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>hi</string>
+			<key>path</key>
+			<string>Resources/Localizations/hi.lproj/Localizable.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>C1151C7E6DF334C4A2E3A705</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>hr</string>
+			<key>path</key>
+			<string>Resources/Localizations/hr.lproj/Localizable.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>665AAB325B9FBEDB3E082025</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>hu</string>
+			<key>path</key>
+			<string>Resources/Localizations/hu.lproj/Localizable.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>F8ABE4D2C0A6A76C715874B1</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>id</string>
+			<key>path</key>
+			<string>Resources/Localizations/id.lproj/Localizable.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>439A555D8524ABA3B7BBCD24</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>it</string>
+			<key>path</key>
+			<string>Resources/Localizations/it.lproj/Localizable.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>5E1A5A8AAE3646F6E4C534A4</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>ja</string>
+			<key>path</key>
+			<string>Resources/Localizations/ja.lproj/Localizable.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>045182346E64433C95B984BE</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>ko</string>
+			<key>path</key>
+			<string>Resources/Localizations/ko.lproj/Localizable.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>F86A89B5B3DF936535D6A46A</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>ms</string>
+			<key>path</key>
+			<string>Resources/Localizations/ms.lproj/Localizable.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>347E885B639CCFD5E6FFC4C6</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>nb</string>
+			<key>path</key>
+			<string>Resources/Localizations/nb.lproj/Localizable.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>9906D8355808D8488F57D3CD</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>nl</string>
+			<key>path</key>
+			<string>Resources/Localizations/nl.lproj/Localizable.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>0E5B1B5C6F2F047A33782685</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>pl</string>
+			<key>path</key>
+			<string>Resources/Localizations/pl.lproj/Localizable.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>87A8C6165CE3FC2139DAB044</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>pt-BR</string>
+			<key>path</key>
+			<string>Resources/Localizations/pt-BR.lproj/Localizable.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>BF91C70F5A69DBD61C89F63E</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>pt-PT</string>
+			<key>path</key>
+			<string>Resources/Localizations/pt-PT.lproj/Localizable.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>395400ED7A11426DE7683529</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>ro</string>
+			<key>path</key>
+			<string>Resources/Localizations/ro.lproj/Localizable.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>B5730744695C754BA9AAFA57</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>sk</string>
+			<key>path</key>
+			<string>Resources/Localizations/sk.lproj/Localizable.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>5CBFD413E741FA448525ED29</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>sl</string>
+			<key>path</key>
+			<string>Resources/Localizations/sl.lproj/Localizable.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>41087DCB80DE6F33CC069234</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>sv</string>
+			<key>path</key>
+			<string>Resources/Localizations/sv.lproj/Localizable.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>EBAEE24A87D3AF2D9630613C</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>th</string>
+			<key>path</key>
+			<string>Resources/Localizations/th.lproj/Localizable.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>1DBC9F0FC206B36A853FFCEA</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>tr</string>
+			<key>path</key>
+			<string>Resources/Localizations/tr.lproj/Localizable.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>40C6B8BC93F7803FEEDACEE7</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>uk</string>
+			<key>path</key>
+			<string>Resources/Localizations/uk.lproj/Localizable.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>6EBBD0F5CA7E6B7A3D1E7D42</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>vi</string>
+			<key>path</key>
+			<string>Resources/Localizations/vi.lproj/Localizable.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>8693FB0BB401F5CE0171D6F4</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>zh-HK</string>
+			<key>path</key>
+			<string>Resources/Localizations/zh-HK.lproj/Localizable.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>4950544AED0698FCE9ACEC85</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>zh-Hans</string>
+			<key>path</key>
+			<string>Resources/Localizations/zh-Hans.lproj/Localizable.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>098235A3C5D40645B34E05CB</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>zh-Hant</string>
+			<key>path</key>
+			<string>Resources/Localizations/zh-Hant.lproj/Localizable.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>DAB1541B294C485E64C8CEC9</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXVariantGroup</string>
+			<key>name</key>
+			<string>Localizable.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>children</key>
+			<array>
+				<string>374E8039143D1A4D0125BB62</string>
+				<string>6653EB1EB7BD408B8A53D55B</string>
+				<string>F06E2BEE0F371399C6E2D4FA</string>
+				<string>A10E5921C954FA0B0061A196</string>
+				<string>E83BE8B868CACBB22EC79992</string>
+				<string>C434A920B4EBC9A206EC37A0</string>
+				<string>2D564968239FABDD66D8CD59</string>
+				<string>60B0C2C74AFCE0BA25D22030</string>
+				<string>A65CEE1B472ABAA3D5F58CDC</string>
+				<string>96C757C0E756E4CE59703C9D</string>
+				<string>5EEEA7841E5E9DC72AE532AF</string>
+				<string>F172F9BF2D56D47489456C5A</string>
+				<string>B21644713C4695AC0DAC091A</string>
+				<string>D6478CBDAFCB6303BACCC7F4</string>
+				<string>C1151C7E6DF334C4A2E3A705</string>
+				<string>665AAB325B9FBEDB3E082025</string>
+				<string>F8ABE4D2C0A6A76C715874B1</string>
+				<string>439A555D8524ABA3B7BBCD24</string>
+				<string>5E1A5A8AAE3646F6E4C534A4</string>
+				<string>045182346E64433C95B984BE</string>
+				<string>F86A89B5B3DF936535D6A46A</string>
+				<string>347E885B639CCFD5E6FFC4C6</string>
+				<string>9906D8355808D8488F57D3CD</string>
+				<string>0E5B1B5C6F2F047A33782685</string>
+				<string>87A8C6165CE3FC2139DAB044</string>
+				<string>BF91C70F5A69DBD61C89F63E</string>
+				<string>395400ED7A11426DE7683529</string>
+				<string>B5730744695C754BA9AAFA57</string>
+				<string>5CBFD413E741FA448525ED29</string>
+				<string>41087DCB80DE6F33CC069234</string>
+				<string>EBAEE24A87D3AF2D9630613C</string>
+				<string>1DBC9F0FC206B36A853FFCEA</string>
+				<string>40C6B8BC93F7803FEEDACEE7</string>
+				<string>6EBBD0F5CA7E6B7A3D1E7D42</string>
+				<string>8693FB0BB401F5CE0171D6F4</string>
+				<string>4950544AED0698FCE9ACEC85</string>
+				<string>098235A3C5D40645B34E05CB</string>
+			</array>
+		</dict>
+		<key>31EF1B475DDF93ACDE9C09AB</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>ar</string>
+			<key>path</key>
+			<string>Resources/Localizations/ar.lproj/InfoPlist.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>D3ABB8775DC7A4B1282965F7</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>ca</string>
+			<key>path</key>
+			<string>Resources/Localizations/ca.lproj/InfoPlist.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>7D91274343DE83466ACE67C7</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>cs</string>
+			<key>path</key>
+			<string>Resources/Localizations/cs.lproj/InfoPlist.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>8B28EDF0306AA03799704032</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>da</string>
+			<key>path</key>
+			<string>Resources/Localizations/da.lproj/InfoPlist.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>A848CD63A8610D0250E84546</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>de</string>
+			<key>path</key>
+			<string>Resources/Localizations/de.lproj/InfoPlist.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>7088D4AA3417414BFCC580AB</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>el</string>
+			<key>path</key>
+			<string>Resources/Localizations/el.lproj/InfoPlist.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>E69261993370CFA1310ABF7E</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>en</string>
+			<key>path</key>
+			<string>Resources/Localizations/en.lproj/InfoPlist.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>2C02F3DE820B233F347A62AE</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>es</string>
+			<key>path</key>
+			<string>Resources/Localizations/es.lproj/InfoPlist.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>737B1457F213FF38EBA6DF98</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>es-419</string>
+			<key>path</key>
+			<string>Resources/Localizations/es-419.lproj/InfoPlist.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>7A440A12EF79A479B1673A47</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>fi</string>
+			<key>path</key>
+			<string>Resources/Localizations/fi.lproj/InfoPlist.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>7FC2E243770AACA8935EC3B8</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>fr</string>
+			<key>path</key>
+			<string>Resources/Localizations/fr.lproj/InfoPlist.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>03401FD149C84373B528DA4F</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>fr-CA</string>
+			<key>path</key>
+			<string>Resources/Localizations/fr-CA.lproj/InfoPlist.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>2404B5C48587229AB8F13722</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>he</string>
+			<key>path</key>
+			<string>Resources/Localizations/he.lproj/InfoPlist.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>9B2C45679C82443EBD672514</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>hi</string>
+			<key>path</key>
+			<string>Resources/Localizations/hi.lproj/InfoPlist.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>1136CC07125D9F1FC45F1D42</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>hr</string>
+			<key>path</key>
+			<string>Resources/Localizations/hr.lproj/InfoPlist.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>7BC8C360770C99897B3B7791</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>hu</string>
+			<key>path</key>
+			<string>Resources/Localizations/hu.lproj/InfoPlist.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>2BEE194DDEB0BA5870A6168D</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>id</string>
+			<key>path</key>
+			<string>Resources/Localizations/id.lproj/InfoPlist.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>813DA7BE720811AD1E9EB379</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>it</string>
+			<key>path</key>
+			<string>Resources/Localizations/it.lproj/InfoPlist.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>C4461C4C4F76520A36141B05</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>ja</string>
+			<key>path</key>
+			<string>Resources/Localizations/ja.lproj/InfoPlist.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>BC9CD7930DA2D1E5AD4A55BC</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>ko</string>
+			<key>path</key>
+			<string>Resources/Localizations/ko.lproj/InfoPlist.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>4B1C4FEF6C14C96A9302CCF7</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>ms</string>
+			<key>path</key>
+			<string>Resources/Localizations/ms.lproj/InfoPlist.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>8FD21C0F56D17B19277ABCC4</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>nb</string>
+			<key>path</key>
+			<string>Resources/Localizations/nb.lproj/InfoPlist.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>9E0A5A0A5C2184284027D2DA</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>nl</string>
+			<key>path</key>
+			<string>Resources/Localizations/nl.lproj/InfoPlist.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>A20A4CD56E7342919691FF27</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>pl</string>
+			<key>path</key>
+			<string>Resources/Localizations/pl.lproj/InfoPlist.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>D62F16CF1514D791E6A3779B</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>pt-BR</string>
+			<key>path</key>
+			<string>Resources/Localizations/pt-BR.lproj/InfoPlist.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>FFBF3E193B2425C927803EBF</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>pt-PT</string>
+			<key>path</key>
+			<string>Resources/Localizations/pt-PT.lproj/InfoPlist.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>6B001A5F04F31AF27C607B7D</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>ro</string>
+			<key>path</key>
+			<string>Resources/Localizations/ro.lproj/InfoPlist.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>F16CBDE49B62B9F9F4B39029</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>sk</string>
+			<key>path</key>
+			<string>Resources/Localizations/sk.lproj/InfoPlist.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>5483C655BB38D620DD4BB493</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>sl</string>
+			<key>path</key>
+			<string>Resources/Localizations/sl.lproj/InfoPlist.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>32E82515CE4C28539927AFD5</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>sv</string>
+			<key>path</key>
+			<string>Resources/Localizations/sv.lproj/InfoPlist.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>7F847FFA496DA3BE8FD88613</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>th</string>
+			<key>path</key>
+			<string>Resources/Localizations/th.lproj/InfoPlist.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>2D2613E617EF089BF26D1AFC</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>tr</string>
+			<key>path</key>
+			<string>Resources/Localizations/tr.lproj/InfoPlist.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>1F6F98A8C2065CFD95229E72</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>uk</string>
+			<key>path</key>
+			<string>Resources/Localizations/uk.lproj/InfoPlist.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>39B81F08596311551FC4CF93</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>vi</string>
+			<key>path</key>
+			<string>Resources/Localizations/vi.lproj/InfoPlist.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>C761B420DACB3341A19B0AEE</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>zh-HK</string>
+			<key>path</key>
+			<string>Resources/Localizations/zh-HK.lproj/InfoPlist.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>CE7984202E644CC95F9C6794</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>zh-Hans</string>
+			<key>path</key>
+			<string>Resources/Localizations/zh-Hans.lproj/InfoPlist.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>AFD1C2B9957582595AAA1FF1</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>name</key>
+			<string>zh-Hant</string>
+			<key>path</key>
+			<string>Resources/Localizations/zh-Hant.lproj/InfoPlist.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>text.plist.strings</string>
+		</dict>
+		<key>F4B442132EF435ED9E426283</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXVariantGroup</string>
+			<key>name</key>
+			<string>InfoPlist.strings</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>children</key>
+			<array>
+				<string>31EF1B475DDF93ACDE9C09AB</string>
+				<string>D3ABB8775DC7A4B1282965F7</string>
+				<string>7D91274343DE83466ACE67C7</string>
+				<string>8B28EDF0306AA03799704032</string>
+				<string>A848CD63A8610D0250E84546</string>
+				<string>7088D4AA3417414BFCC580AB</string>
+				<string>E69261993370CFA1310ABF7E</string>
+				<string>2C02F3DE820B233F347A62AE</string>
+				<string>737B1457F213FF38EBA6DF98</string>
+				<string>7A440A12EF79A479B1673A47</string>
+				<string>7FC2E243770AACA8935EC3B8</string>
+				<string>03401FD149C84373B528DA4F</string>
+				<string>2404B5C48587229AB8F13722</string>
+				<string>9B2C45679C82443EBD672514</string>
+				<string>1136CC07125D9F1FC45F1D42</string>
+				<string>7BC8C360770C99897B3B7791</string>
+				<string>2BEE194DDEB0BA5870A6168D</string>
+				<string>813DA7BE720811AD1E9EB379</string>
+				<string>C4461C4C4F76520A36141B05</string>
+				<string>BC9CD7930DA2D1E5AD4A55BC</string>
+				<string>4B1C4FEF6C14C96A9302CCF7</string>
+				<string>8FD21C0F56D17B19277ABCC4</string>
+				<string>9E0A5A0A5C2184284027D2DA</string>
+				<string>A20A4CD56E7342919691FF27</string>
+				<string>D62F16CF1514D791E6A3779B</string>
+				<string>FFBF3E193B2425C927803EBF</string>
+				<string>6B001A5F04F31AF27C607B7D</string>
+				<string>F16CBDE49B62B9F9F4B39029</string>
+				<string>5483C655BB38D620DD4BB493</string>
+				<string>32E82515CE4C28539927AFD5</string>
+				<string>7F847FFA496DA3BE8FD88613</string>
+				<string>2D2613E617EF089BF26D1AFC</string>
+				<string>1F6F98A8C2065CFD95229E72</string>
+				<string>39B81F08596311551FC4CF93</string>
+				<string>C761B420DACB3341A19B0AEE</string>
+				<string>CE7984202E644CC95F9C6794</string>
+				<string>AFD1C2B9957582595AAA1FF1</string>
+			</array>
+		</dict>
 		<key>C69913C7EE4DFDD011BE172F</key>
 		<dict>
 			<key>isa</key>
@@ -731,15 +1978,27 @@
 			<array>
 				<string>EE1E752050BF380B88186C3D</string>
 				<string>63EE053353E45F6A22419022</string>
+				<string>2C5FECAAD875BD20DC0D1A5B</string>
+				<string>AA77A27F24D260035ED0A383</string>
+				<string>CBE8ABB3DB1B7285AD6B039E</string>
+				<string>8B080D742C89B10216B3E654</string>
+				<string>318F1EC54EB55EB7912C2660</string>
+				<string>F7BDEDCB8F486386EE68BC93</string>
+				<string>D41CBFD4A4B93AFC32199364</string>
+				<string>79846CD2A051CA273BE44183</string>
 				<string>B94EBFBD947ED99386F5BEF8</string>
+				<string>5A91E6F5DCF163D9E767C49A</string>
 				<string>116EC12D2EA3220EC03C8998</string>
 				<string>3075A9D7F6CC5000BD750822</string>
+				<string>5AF9B74006DD0EDC66AF2904</string>
 				<string>42C57ED6CD7E2124236262EB</string>
 				<string>CCB001D5E9CF861EC8CE202C</string>
+				<string>92105C4BA01C0A14BE0AB96C</string>
 				<string>01AA07C18EAF8735CC10890B</string>
 				<string>DED429E8F9208C8118435C41</string>
 				<string>A2DC7F627C51D09FD53F9A13</string>
 				<string>A0F20A5905DB785DE1FFC52C</string>
+				<string>78ABCD10088A115A98C848C2</string>
 				<string>E26D999A86947B67F4844FA6</string>
 				<string>3FD2EF1C423471ECC041F1FF</string>
 				<string>AF086B9EDF5D21B7535C7202</string>
@@ -753,10 +2012,13 @@
 				<string>448BBD263BB57919E843D915</string>
 				<string>B60FAC0CDFDC6B7FD6ADAC90</string>
 				<string>88D86294FCD5D7D23E145670</string>
+				<string>5BDBE57B06254B295E1780CD</string>
+				<string>F7AC0278E11CFEA2B46C9BC0</string>
 				<string>4B324CCB000D3A0BEEA02CE8</string>
 				<string>49D65FB831A4BEEC3B82DC07</string>
 				<string>45793160F525BC71776FB449</string>
 				<string>295F831CF5309F9359F2D1A8</string>
+				<string>863BA2AAD440A3718DDF8CDA</string>
 				<string>ECA09BEED71AD8FC5EAF5BDF</string>
 				<string>7A01592181A3F4FBF3049627</string>
 				<string>AE696CA84B06F317EAB1311D</string>
@@ -766,6 +2028,7 @@
 				<string>84930ED7328608B7919E215A</string>
 				<string>19BAFDCDB4C92FAE0F60F318</string>
 				<string>077E5BC3D4F9DC7A5BD13DC1</string>
+				<string>C09AA30CF3B444051069EFF3</string>
 				<string>B8367F4A6FE61C8936B4F8CF</string>
 				<string>BB73BA3382CDDC546EA63603</string>
 				<string>FCEA454A805C73EF24C104F5</string>
@@ -776,6 +2039,7 @@
 				<string>1E97B59266506C232C9DC5B9</string>
 				<string>EF7201C16721CEAF3B2ABAB8</string>
 				<string>11B70C8AE80489B974636C11</string>
+				<string>AEACD17FBB6942EED639378A</string>
 				<string>6B7C5F8432B968C375C9E6E7</string>
 				<string>EA2A48B74AC827CA6A3DF1B8</string>
 				<string>7C0858417E8594228ED3CE0A</string>
@@ -786,12 +2050,15 @@
 				<string>D732C755D94F9398C347EC22</string>
 				<string>95F625EC1F14D4872F070E42</string>
 				<string>D2A9ACF25F9315781B55C84D</string>
+				<string>DAB1541B294C485E64C8CEC9</string>
+				<string>F4B442132EF435ED9E426283</string>
 				<string>401B58730902B0AC55642498</string>
 				<string>1F5C5614F78C5FEA9AB14142</string>
 				<string>C0E865929247514FA036CDBA</string>
 				<string>255D672C18203D05D48D48E3</string>
 				<string>CB581CA31E104D6DDB27EBAC</string>
 				<string>D10814690DD895AA855E4E44</string>
+				<string>F6FF095724A7AC4504509B76</string>
 				<string>78B9FA7EB79BA485A8B9D65E</string>
 				<string>52839826591294B3C56423BF</string>
 				<string>0A3E27B8CA818264D75C8D81</string>
@@ -874,12 +2141,75 @@
 			<key>fileRef</key>
 			<string>63EE053353E45F6A22419022</string>
 		</dict>
+		<key>C59421EE2A212C23B2DC53D7</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+			<key>fileRef</key>
+			<string>2C5FECAAD875BD20DC0D1A5B</string>
+		</dict>
+		<key>2B973FB9102DF2CFD8CF1043</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+			<key>fileRef</key>
+			<string>AA77A27F24D260035ED0A383</string>
+		</dict>
+		<key>C3BFAC6CC8910B74B4E96A75</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+			<key>fileRef</key>
+			<string>CBE8ABB3DB1B7285AD6B039E</string>
+		</dict>
+		<key>521B3BAE94FE435B1217B92C</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+			<key>fileRef</key>
+			<string>8B080D742C89B10216B3E654</string>
+		</dict>
+		<key>0C2D0BAE44C493776F622062</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+			<key>fileRef</key>
+			<string>318F1EC54EB55EB7912C2660</string>
+		</dict>
+		<key>CCACDB3E6DCAD445E155D614</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+			<key>fileRef</key>
+			<string>F7BDEDCB8F486386EE68BC93</string>
+		</dict>
+		<key>82302CCB7215BFD87E4BA8F6</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+			<key>fileRef</key>
+			<string>D41CBFD4A4B93AFC32199364</string>
+		</dict>
+		<key>256A5D2559C87EC46F252AC7</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+			<key>fileRef</key>
+			<string>79846CD2A051CA273BE44183</string>
+		</dict>
 		<key>B0088B2CAD8108C1198B4423</key>
 		<dict>
 			<key>isa</key>
 			<string>PBXBuildFile</string>
 			<key>fileRef</key>
 			<string>B94EBFBD947ED99386F5BEF8</string>
+		</dict>
+		<key>64E3C0504FB0AC71A70EEAF3</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+			<key>fileRef</key>
+			<string>5A91E6F5DCF163D9E767C49A</string>
 		</dict>
 		<key>EDF514F3CC24261432A5569F</key>
 		<dict>
@@ -895,6 +2225,13 @@
 			<key>fileRef</key>
 			<string>3075A9D7F6CC5000BD750822</string>
 		</dict>
+		<key>EBA8E88B2699E328927BAB37</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+			<key>fileRef</key>
+			<string>5AF9B74006DD0EDC66AF2904</string>
+		</dict>
 		<key>7188139A8F239964021B8A05</key>
 		<dict>
 			<key>isa</key>
@@ -908,6 +2245,13 @@
 			<string>PBXBuildFile</string>
 			<key>fileRef</key>
 			<string>CCB001D5E9CF861EC8CE202C</string>
+		</dict>
+		<key>7C1A45062D3DDEBF101915C2</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+			<key>fileRef</key>
+			<string>92105C4BA01C0A14BE0AB96C</string>
 		</dict>
 		<key>4C17D5CDFC900AB3BCDE412B</key>
 		<dict>
@@ -936,6 +2280,13 @@
 			<string>PBXBuildFile</string>
 			<key>fileRef</key>
 			<string>A0F20A5905DB785DE1FFC52C</string>
+		</dict>
+		<key>7C4B237A7482EC317CFA7F18</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+			<key>fileRef</key>
+			<string>78ABCD10088A115A98C848C2</string>
 		</dict>
 		<key>1D374634814F22C287F61CCF</key>
 		<dict>
@@ -986,6 +2337,20 @@
 			<key>fileRef</key>
 			<string>448BBD263BB57919E843D915</string>
 		</dict>
+		<key>1848EBF8766A482A321C3A6D</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+			<key>fileRef</key>
+			<string>5BDBE57B06254B295E1780CD</string>
+		</dict>
+		<key>BFE0E78A30AC69AB7083EED3</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+			<key>fileRef</key>
+			<string>F7AC0278E11CFEA2B46C9BC0</string>
+		</dict>
 		<key>7039C79789E51AEDFCF7C296</key>
 		<dict>
 			<key>isa</key>
@@ -1013,6 +2378,13 @@
 			<string>PBXBuildFile</string>
 			<key>fileRef</key>
 			<string>295F831CF5309F9359F2D1A8</string>
+		</dict>
+		<key>78058CE2BCAC0EA461A25B7D</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+			<key>fileRef</key>
+			<string>863BA2AAD440A3718DDF8CDA</string>
 		</dict>
 		<key>82070004DAB4C3A1AF843F74</key>
 		<dict>
@@ -1077,6 +2449,13 @@
 			<key>fileRef</key>
 			<string>077E5BC3D4F9DC7A5BD13DC1</string>
 		</dict>
+		<key>EA7D545C2B25DE7ED0913ECF</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+			<key>fileRef</key>
+			<string>C09AA30CF3B444051069EFF3</string>
+		</dict>
 		<key>8E501A205C6629851210EC8C</key>
 		<dict>
 			<key>isa</key>
@@ -1114,15 +2493,27 @@
 			<key>files</key>
 			<array>
 				<string>EACB7CE7F30E4F8F828C34AF</string>
+				<string>C59421EE2A212C23B2DC53D7</string>
+				<string>2B973FB9102DF2CFD8CF1043</string>
+				<string>C3BFAC6CC8910B74B4E96A75</string>
+				<string>521B3BAE94FE435B1217B92C</string>
+				<string>0C2D0BAE44C493776F622062</string>
+				<string>CCACDB3E6DCAD445E155D614</string>
+				<string>82302CCB7215BFD87E4BA8F6</string>
+				<string>256A5D2559C87EC46F252AC7</string>
 				<string>B0088B2CAD8108C1198B4423</string>
+				<string>64E3C0504FB0AC71A70EEAF3</string>
 				<string>EDF514F3CC24261432A5569F</string>
 				<string>80DC48A120689EB001F48B28</string>
+				<string>EBA8E88B2699E328927BAB37</string>
 				<string>7188139A8F239964021B8A05</string>
 				<string>FB7199A283E7A151CFFFEFAC</string>
+				<string>7C1A45062D3DDEBF101915C2</string>
 				<string>4C17D5CDFC900AB3BCDE412B</string>
 				<string>9D4D007F1CCD8097A6423E97</string>
 				<string>B7DFBECB64C8002B6CE344BE</string>
 				<string>D017671ACA2CD874E6F167A7</string>
+				<string>7C4B237A7482EC317CFA7F18</string>
 				<string>1D374634814F22C287F61CCF</string>
 				<string>09F4F72A66159EE0D5F10284</string>
 				<string>884EA16F46192369BE17EE08</string>
@@ -1130,10 +2521,13 @@
 				<string>522386694E8F67E9CB44E135</string>
 				<string>5880A609F33164C203A62033</string>
 				<string>EC530D9BE21F8E51DDB5955F</string>
+				<string>1848EBF8766A482A321C3A6D</string>
+				<string>BFE0E78A30AC69AB7083EED3</string>
 				<string>7039C79789E51AEDFCF7C296</string>
 				<string>2DC6CED889C2C000245C6096</string>
 				<string>0FD377C41B7FE943180DFF78</string>
 				<string>44B3B82CD64EEA31B6E6A52F</string>
+				<string>78058CE2BCAC0EA461A25B7D</string>
 				<string>82070004DAB4C3A1AF843F74</string>
 				<string>320F1C6D17211381E42AC9A9</string>
 				<string>1D640AE2FEFE08BFC49220BA</string>
@@ -1143,6 +2537,7 @@
 				<string>B4BAE577F7C5FD371371AB1D</string>
 				<string>5A1A8A77D1E1F7314E3C9A45</string>
 				<string>7F4741F5D07B074D0B414173</string>
+				<string>EA7D545C2B25DE7ED0913ECF</string>
 				<string>8E501A205C6629851210EC8C</string>
 				<string>C43D5E71F362650C5692EA0D</string>
 				<string>0A1A4332AE0D1E2DBC5C1262</string>
@@ -1217,6 +2612,20 @@
 			<key>fileRef</key>
 			<string>EF7201C16721CEAF3B2ABAB8</string>
 		</dict>
+		<key>88DA3381A35604F31B144D26</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+			<key>fileRef</key>
+			<string>DAB1541B294C485E64C8CEC9</string>
+		</dict>
+		<key>89F5B329BC5EA8745A404685</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+			<key>fileRef</key>
+			<string>F4B442132EF435ED9E426283</string>
+		</dict>
 		<key>41D311A605520FC7B8B9A980</key>
 		<dict>
 			<key>isa</key>
@@ -1227,6 +2636,8 @@
 			<array>
 				<string>BDA5D08DE031C4898E7BDE06</string>
 				<string>77DF7956B6AE8D2A2BE25F98</string>
+				<string>88DA3381A35604F31B144D26</string>
+				<string>89F5B329BC5EA8745A404685</string>
 			</array>
 			<key>runOnlyForDeploymentPostprocessing</key>
 			<string>0</string>
@@ -1346,6 +2757,13 @@
 			<key>fileRef</key>
 			<string>EF7201C16721CEAF3B2ABAB8</string>
 		</dict>
+		<key>1B3EAFD4203CD81AFF3E6280</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+			<key>fileRef</key>
+			<string>DAB1541B294C485E64C8CEC9</string>
+		</dict>
 		<key>3D4C94A1F7EE40CC0F15C675</key>
 		<dict>
 			<key>isa</key>
@@ -1355,6 +2773,7 @@
 			<key>files</key>
 			<array>
 				<string>CB9CDE7BC923104771281E8F</string>
+				<string>1B3EAFD4203CD81AFF3E6280</string>
 			</array>
 			<key>runOnlyForDeploymentPostprocessing</key>
 			<string>0</string>
@@ -2016,6 +3435,17 @@
 			<key>lastKnownFileType</key>
 			<string>folder</string>
 		</dict>
+		<key>F6FF095724A7AC4504509B76</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>path</key>
+			<string>Extensions/Shared/_locales</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>folder</string>
+		</dict>
 		<key>25EA8FBBA1E969597A8B8FC4</key>
 		<dict>
 			<key>isa</key>
@@ -2094,6 +3524,20 @@
 			<key>fileRef</key>
 			<string>D10814690DD895AA855E4E44</string>
 		</dict>
+		<key>8AF9BC2FFE4D37FD806E7267</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+			<key>fileRef</key>
+			<string>F6FF095724A7AC4504509B76</string>
+		</dict>
+		<key>377996F41FFF8955E912599C</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+			<key>fileRef</key>
+			<string>F4B442132EF435ED9E426283</string>
+		</dict>
 		<key>AFD0A46A25CF9C7A11F92868</key>
 		<dict>
 			<key>isa</key>
@@ -2108,6 +3552,8 @@
 				<string>A11ECFEE3CF34C99670CD62B</string>
 				<string>AAD5B6E078124B109366BD6D</string>
 				<string>42C7E0FAA5033FC897214E75</string>
+				<string>8AF9BC2FFE4D37FD806E7267</string>
+				<string>377996F41FFF8955E912599C</string>
 			</array>
 			<key>runOnlyForDeploymentPostprocessing</key>
 			<string>0</string>
@@ -2322,6 +3768,13 @@
 			<key>fileRef</key>
 			<string>D10814690DD895AA855E4E44</string>
 		</dict>
+		<key>D3FF4AB9A9550117937FAB49</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+			<key>fileRef</key>
+			<string>F6FF095724A7AC4504509B76</string>
+		</dict>
 		<key>757D2A0A2D19EFFD27B259D9</key>
 		<dict>
 			<key>isa</key>
@@ -2340,6 +3793,7 @@
 				<string>FCC3C2EB31B0C2BA0BE89D2E</string>
 				<string>01287546C47C7D2EC64197CB</string>
 				<string>FCF8AF396653626D950D424E</string>
+				<string>D3FF4AB9A9550117937FAB49</string>
 			</array>
 			<key>name</key>
 			<string>Copy Chrome Extension</string>
@@ -2371,7 +3825,7 @@
 				<key>CODE_SIGN_ENTITLEMENTS</key>
 				<string>Config/App.entitlements</string>
 				<key>SWIFT_OBJC_BRIDGING_HEADER</key>
-				<string>Native/include/LGFramePipeline.h</string>
+				<string>Native/include/LGOneFrameAvatar.h</string>
 				<key>HEADER_SEARCH_PATHS</key>
 				<array>
 					<string>$(inherited)</string>
@@ -2387,6 +3841,7 @@
 				<key>OTHER_LDFLAGS</key>
 				<array>
 					<string>$(inherited)</string>
+					<string>-lopencv_video</string>
 					<string>-lopencv_calib3d</string>
 					<string>-lopencv_features2d</string>
 					<string>-lopencv_flann</string>
@@ -2397,6 +3852,10 @@
 					<string>-lz</string>
 					<string>-framework</string>
 					<string>Accelerate</string>
+					<string>-framework</string>
+					<string>Metal</string>
+					<string>-framework</string>
+					<string>IOSurface</string>
 				</array>
 				<key>LD_RUNPATH_SEARCH_PATHS</key>
 				<array>
@@ -2436,7 +3895,7 @@
 				<key>CODE_SIGN_ENTITLEMENTS</key>
 				<string>Config/App.entitlements</string>
 				<key>SWIFT_OBJC_BRIDGING_HEADER</key>
-				<string>Native/include/LGFramePipeline.h</string>
+				<string>Native/include/LGOneFrameAvatar.h</string>
 				<key>HEADER_SEARCH_PATHS</key>
 				<array>
 					<string>$(inherited)</string>
@@ -2452,6 +3911,7 @@
 				<key>OTHER_LDFLAGS</key>
 				<array>
 					<string>$(inherited)</string>
+					<string>-lopencv_video</string>
 					<string>-lopencv_calib3d</string>
 					<string>-lopencv_features2d</string>
 					<string>-lopencv_flann</string>
@@ -2462,6 +3922,10 @@
 					<string>-lz</string>
 					<string>-framework</string>
 					<string>Accelerate</string>
+					<string>-framework</string>
+					<string>Metal</string>
+					<string>-framework</string>
+					<string>IOSurface</string>
 				</array>
 				<key>LD_RUNPATH_SEARCH_PATHS</key>
 				<array>
@@ -2525,6 +3989,26 @@
 				<string>91EA1DCCC9876143BD27B5AE</string>
 				<string>507810FFCECB29D48E477835</string>
 			</array>
+		</dict>
+		<key>A914C4155E09318C8F5F78CA</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+			<key>fileRef</key>
+			<string>F4B442132EF435ED9E426283</string>
+		</dict>
+		<key>503F45234EB4666AB550389A</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXResourcesBuildPhase</string>
+			<key>buildActionMask</key>
+			<string>2147483647</string>
+			<key>files</key>
+			<array>
+				<string>A914C4155E09318C8F5F78CA</string>
+			</array>
+			<key>runOnlyForDeploymentPostprocessing</key>
+			<string>0</string>
 		</dict>
 		<key>2487E269319F54D3C5BC970F</key>
 		<dict>
@@ -2629,6 +4113,7 @@
 			<key>buildPhases</key>
 			<array>
 				<string>E0150B6BB50B701D6F7D6619</string>
+				<string>503F45234EB4666AB550389A</string>
 			</array>
 			<key>buildRules</key>
 			<array/>
@@ -2656,8 +4141,44 @@
 			<string>0</string>
 			<key>knownRegions</key>
 			<array>
-				<string>en</string>
 				<string>Base</string>
+				<string>ar</string>
+				<string>ca</string>
+				<string>cs</string>
+				<string>da</string>
+				<string>de</string>
+				<string>el</string>
+				<string>en</string>
+				<string>es</string>
+				<string>es-419</string>
+				<string>fi</string>
+				<string>fr</string>
+				<string>fr-CA</string>
+				<string>he</string>
+				<string>hi</string>
+				<string>hr</string>
+				<string>hu</string>
+				<string>id</string>
+				<string>it</string>
+				<string>ja</string>
+				<string>ko</string>
+				<string>ms</string>
+				<string>nb</string>
+				<string>nl</string>
+				<string>pl</string>
+				<string>pt-BR</string>
+				<string>pt-PT</string>
+				<string>ro</string>
+				<string>sk</string>
+				<string>sl</string>
+				<string>sv</string>
+				<string>th</string>
+				<string>tr</string>
+				<string>uk</string>
+				<string>vi</string>
+				<string>zh-HK</string>
+				<string>zh-Hans</string>
+				<string>zh-Hant</string>
 			</array>
 			<key>mainGroup</key>
 			<string>C69913C7EE4DFDD011BE172F</string>

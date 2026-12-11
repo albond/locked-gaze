@@ -4,6 +4,7 @@
 // always on. Shared by the Chrome and Safari background scripts.
 const api = globalThis.browser ?? globalThis.chrome;
 const SCRIPT_PREFIX = "locked-gaze-site:";
+const text = (key) => api.i18n.getMessage(key);
 
 function originPattern(url) {
   try {
@@ -48,12 +49,12 @@ async function updateButton(tab) {
   if (!tab?.id) return;
   const pattern = originPattern(tab.url);
   const on = pattern && (builtIn(pattern) || (await registered()).has(pattern));
-  const title = !pattern ? "Locked Gaze Camera works on secure (https) sites"
-    : on && builtIn(pattern) ? "Locked Gaze Camera is on for this site"
-    : on ? "Locked Gaze Camera is on for this site. Click to turn it off."
-    : "Click to use Locked Gaze Camera on this site";
+  const title = !pattern ? text("buttonInsecure")
+    : on && builtIn(pattern) ? text("buttonAlwaysOn")
+    : on ? text("buttonTurnOff")
+    : text("buttonTurnOn");
   api.action.setTitle({ tabId: tab.id, title });
-  api.action.setBadgeText({ tabId: tab.id, text: on ? "ON" : "" });
+  api.action.setBadgeText({ tabId: tab.id, text: on ? "✓" : "" });
   api.action.setBadgeBackgroundColor?.({ tabId: tab.id, color: "#E57B4F" });
 }
 

@@ -14,12 +14,12 @@ enum CameraSelection {
     static func select(_ cameras: [CameraChoice], requested: String?, preferred: [String]) throws -> String {
         if let requested {
             guard cameras.contains(where: { $0.id == requested }) else {
-                throw GazeError.message("The selected camera is unavailable. Reconnect it or choose another source camera.")
+                throw GazeError.message(String(localized: "The selected camera is unavailable. Reconnect it or choose another source camera."))
             }
             return requested
         }
         for id in preferred where cameras.contains(where: { $0.id == id }) { return id }
-        guard let first = cameras.first else { throw GazeError.message("Connect a webcam or an iPhone using Continuity Camera.") }
+        guard let first = cameras.first else { throw GazeError.message(String(localized: "Connect a webcam or an iPhone using Continuity Camera.")) }
         return first.id
     }
 }

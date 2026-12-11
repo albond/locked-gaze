@@ -35,12 +35,14 @@
 
   // While no frames arrive, the placeholder keeps changing: a still canvas produces no new
   // video frames, and meeting sites then report that the camera might be blocked.
-  let message = "Starting Locked Gaze…", detail = "", lastFrameAt = 0;
-  function drawMessage(text, why) {
-    if (text) { message = text; detail = why || ""; }
+  // English until the bridge sends the texts in the browser's language, right after loading.
+  let texts = { starting: "Starting Locked Gaze…", notRunning: "Locked Gaze is not running", direction: "ltr" };
+  let message = "", detail = "", lastFrameAt = 0;
+  function drawMessage() {
     context.fillStyle = "#101418"; context.fillRect(0, 0, WIDTH, HEIGHT);
     context.fillStyle = "#e8e8e8"; context.font = "36px -apple-system, system-ui, sans-serif";
-    context.textAlign = "center"; context.fillText(message, WIDTH / 2, HEIGHT / 2);
+    context.direction = texts.direction; context.textAlign = "center";
+    context.fillText(message || texts.starting, WIDTH / 2, HEIGHT / 2, WIDTH - 80);
     if (detail) {
       context.fillStyle = "#8a929c"; context.font = "20px -apple-system, system-ui, sans-serif";
       context.fillText(detail.slice(0, 110), WIDTH / 2, HEIGHT / 2 + 100);
@@ -61,7 +63,7 @@
     canvas = document.createElement("canvas");
     canvas.width = WIDTH; canvas.height = HEIGHT;
     context = canvas.getContext("2d", { alpha: false });
-    drawMessage("Starting Locked Gaze…");
+    drawMessage();
     source = canvas.captureStream(FPS).getVideoTracks()[0];
     return source;
   }
@@ -84,11 +86,13 @@
     if (data.type === "frame") {
       stats.state = "streaming";
       if (busy) pending = data; else drawFrame(data);
+    } else if (data.type === "texts") {
+      for (const key of Object.keys(texts)) if (data[key]) texts[key] = data[key];
     } else if (data.type === "error") {
       stats.state = "unavailable";
       stats.lastError = data.detail || data.message;
       if (context) {
-        message = data.message || "Locked Gaze is not running"; detail = data.detail || "";
+        message = data.message || texts.notRunning; detail = data.detail || "";
         if (Date.now() - lastFrameAt > 1000) drawMessage();
       }
     }
@@ -98,7 +102,7 @@
 
   function makeTrack() {
     const track = ensureSource().clone();
-    if (liveTracks++ === 0) { stats.state = "starting"; drawMessage("Starting Locked Gaze…"); tell("start"); }
+    if (liveTracks++ === 0) { stats.state = "starting"; message = detail = ""; drawMessage(); tell("start"); }
     let ended = false;
     const release = () => {
       if (ended) return; ended = true;

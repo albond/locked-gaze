@@ -33,7 +33,7 @@ browser.runtime.onConnect.addListener((page) => {
         // Safari can fail a single request, for example while it relaunches the handler.
         failures++;
         response = failures < 4 * IN_FLIGHT ? null
-          : { error: "Locked Gaze is not available", detail: `${error?.message || error} (after ${requests} requests)` };
+          : { error: "Locked Gaze is not available", code: "notAvailable", detail: `${error?.message || error} (after ${requests} requests)` };
       }
       if (!open) break;
       if (response?.jpeg) {
@@ -47,7 +47,7 @@ browser.runtime.onConnect.addListener((page) => {
         nextAfter = Math.max(nextAfter, delivered);
       } else if (response?.error) {
         // While Locked Gaze is unavailable, one worker reports and all slow down.
-        if (!erroring) { erroring = true; post({ error: response.error, detail: response.detail }); }
+        if (!erroring) { erroring = true; post({ error: response.error, code: response.code, detail: response.detail }); }
         nextAfter = delivered;
         await sleep(500);
       } else if (!response) {

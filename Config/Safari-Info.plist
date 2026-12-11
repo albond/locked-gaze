@@ -2,6 +2,8 @@
 <!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
 <plist version="1.0">
 <dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>en</string>
 	<key>CFBundleDisplayName</key>
 	<string>Locked Gaze Camera</string>
 	<key>CFBundleExecutable</key>
@@ -15,9 +17,9 @@
 	<key>CFBundlePackageType</key>
 	<string>XPC!</string>
 	<key>CFBundleShortVersionString</key>
-	<string>1.2.0</string>
+	<string>1.3.0</string>
 	<key>CFBundleVersion</key>
-	<string>35</string>
+	<string>47</string>
 	<key>LGAppGroup</key>
 	<string>$(TeamIdentifierPrefix)local.lockedgaze.app</string>
 	<key>LSMinimumSystemVersion</key>
@@ -30,6 +32,6 @@
 		<string>$(PRODUCT_MODULE_NAME).SafariWebExtensionHandler</string>
 	</dict>
 	<key>NSHumanReadableDescription</key>
-	<string>Adds Locked Gaze Camera to Google Meet in Safari.</string>
+	<string>Adds Locked Gaze Camera to web meetings in Safari.</string>
 </dict>
 </plist>

@@ -1,0 +1,10 @@
+/* Magyar (hu): texts macOS shows for the app and its extensions */
+
+/* Locked Gaze uses your camera to correct your gaze in video calls. All processing happens on this Mac. */
+"NSCameraUsageDescription" = "A Locked Gaze a kamera segítségével korrigálja a tekintetét a videóhívásokban. Minden feldolgozás ezen a Macen történik.";
+/* Locked Gaze listens for speech in your call so that your Away avatar can nod along. The sound is never recorded and never leaves this Mac. */
+"NSAudioCaptureUsageDescription" = "A Locked Gaze figyeli, hogy beszél-e valaki a hívásban, hogy az avatárod bólogathasson. A hangot soha nem rögzíti, és az soha nem hagyja el ezt a Macet.";
+/* Locked Gaze supplies processed video to other camera apps. */
+"NSSystemExtensionUsageDescription" = "A Locked Gaze feldolgozott videót biztosít más kamerás appoknak.";
+/* Adds Locked Gaze Camera to web meetings in Safari. */
+"NSHumanReadableDescription" = "Hozzáadja a Locked Gaze Camera kamerát a Safariban tartott webes értekezletekhez.";

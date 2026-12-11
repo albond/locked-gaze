@@ -13,7 +13,7 @@ chrome.runtime.onConnect.addListener((page) => {
   native.onMessage.addListener((message) => { if (pageOpen) page.postMessage(message); });
   native.onDisconnect.addListener(() => {
     if (!pageOpen) return;
-    page.postMessage({ error: "Open Locked Gaze and choose Set Up Google Chrome", detail: chrome.runtime.lastError?.message });
+    page.postMessage({ error: "Open Locked Gaze and choose Set Up Google Chrome", code: "setUpChrome", detail: chrome.runtime.lastError?.message });
     page.disconnect();
   });
   page.onMessage.addListener((message) => native.postMessage(message));

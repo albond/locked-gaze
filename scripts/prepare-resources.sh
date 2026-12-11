@@ -1,7 +1,7 @@
 #!/bin/bash
 set -euo pipefail
 cd "$(dirname "$0")/.."
-[[ -f build/deps/opencv/lib/libopencv_calib3d.a ]] || bash scripts/build-opencv.sh
+[[ -f build/deps/opencv/lib/libopencv_video.a ]] || bash scripts/build-opencv.sh
 bash scripts/build-icon.sh
 if [[ "${LOCKED_GAZE_SOURCE_ONLY:-0}" == "1" ]]; then
     # Explicit compile-only mode: never stage model files into this build.

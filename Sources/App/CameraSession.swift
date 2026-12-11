@@ -23,6 +23,8 @@ final class CameraSession: NSObject, AVCaptureVideoDataOutputSampleBufferDelegat
     private var correcting = true
     private var pipelineWarm = false
     private var modelFailure: Error?
+    /// Gaze micro-movements for the corrected picture; nil holds the gaze straight on the camera.
+    private var gazeMotion: GazeMicroMotion?
     @MainActor private var wantsCorrection = true
     private var inputPool: CVPixelBufferPool?
     private var outputPool: CVPixelBufferPool?
@@ -30,6 +32,31 @@ final class CameraSession: NSObject, AVCaptureVideoDataOutputSampleBufferDelegat
     private var processingGeneration = 0
     private struct Frame { let buffer: CVPixelBuffer; let receivedAt: TimeInterval }
     private var worker: LatestFrameWorker<Frame>!
+    // Away, all on processingQueue. While Away plays the source camera is stopped and
+    // a timer draws and publishes its frames; crossfades join Away and live video.
+    private enum AwayStage: Equatable {
+        case none
+        /// Live frames fade into Away; the camera stops when the fade completes.
+        case entering(step: Int)
+        case playing
+        /// The camera restarted; negative steps skip its first frames while exposure settles.
+        case leaving(step: Int)
+        var isEntering: Bool {
+            switch self { case .entering: return true; default: return false }
+        }
+    }
+    private enum AwayOutput { case live, shown(CVPixelBuffer), hidden }
+    private static let awayWarmUpFrames = 10
+    private static let awayLeaveTimeout: TimeInterval = 2
+    private var away = AwayStage.none
+    private var player: AwayPlayer?
+    private var awayTimer: DispatchSourceTimer?
+    private var entered: CheckedContinuation<Void, Never>?
+    /// Called with true once leaving Away reaches the live picture, false when it gives up.
+    private var left: ((Bool) -> Void)?
+    /// Looks for the two frames Away is made from, while the person looks at the dot.
+    private var momentCapture: AwayMomentCapture?
+    private var fadeFrames = AwaySettings().fadeFrames
     @MainActor private var observers: [NSObjectProtocol] = []
     @MainActor private var generation = 0
     @MainActor var onFailure: ((Error) -> Void)?
@@ -58,7 +85,7 @@ final class CameraSession: NSObject, AVCaptureVideoDataOutputSampleBufferDelegat
         default: allowed = false
         }
         guard generation == token else { throw CancellationError() }
-        guard allowed else { throw GazeError.message("Allow Locked Gaze to access the camera in System Settings > Privacy & Security > Camera.") }
+        guard allowed else { throw GazeError.message(String(localized: "Turn on Locked Gaze in System Settings > Privacy & Security > Camera.")) }
         do {
             // Locked Gaze waits for the models, so a call never sees an uncorrected frame.
             // Pass-through starts at once and loads them in the background for an instant switch.
@@ -101,7 +128,7 @@ final class CameraSession: NSObject, AVCaptureVideoDataOutputSampleBufferDelegat
                         self.capture.beginConfiguration()
                         defer { self.capture.commitConfiguration() }
                         self.capture.sessionPreset = .hd1280x720
-                        guard self.capture.canAddInput(input), self.capture.canAddOutput(self.videoOutput) else { throw GazeError.message("Could not connect to the camera.") }
+                        guard self.capture.canAddInput(input), self.capture.canAddOutput(self.videoOutput) else { throw GazeError.message(String(localized: "Could not connect to the camera.")) }
                         self.capture.addInput(input)
                         self.videoOutput.videoSettings = [kCVPixelBufferPixelFormatTypeKey as String: kCVPixelFormatType_32BGRA]
                         self.videoOutput.alwaysDiscardsLateVideoFrames = true
@@ -119,10 +146,10 @@ final class CameraSession: NSObject, AVCaptureVideoDataOutputSampleBufferDelegat
                 sessionQueue.async { self.capture.startRunning(); continuation.resume(returning: self.capture.isRunning) }
             }
             guard generation == token else { throw CancellationError() }
-            guard running else { throw GazeError.message("The camera could not start.") }
+            guard running else { throw GazeError.message(String(localized: "The camera could not start.")) }
             for name in [AVCaptureSession.runtimeErrorNotification, AVCaptureSession.wasInterruptedNotification] {
                 observers.append(NotificationCenter.default.addObserver(forName: name, object: capture, queue: nil) { [weak self] _ in
-                    self?.reportFailure(GazeError.message("The camera stream was interrupted. Reconnect your camera and choose the mode again."), token: token)
+                    self?.reportFailure(GazeError.message(String(localized: "The camera stream was interrupted. Reconnect your camera and choose the mode again.")), token: token)
                 })
             }
             observers.append(NotificationCenter.default.addObserver(forName: AVCaptureDevice.wasDisconnectedNotification, object: nil, queue: nil) { [weak self] notification in
@@ -130,7 +157,7 @@ final class CameraSession: NSObject, AVCaptureVideoDataOutputSampleBufferDelegat
                 let removedID = removed.uniqueID
                 self.sessionQueue.async {
                     if self.capture.inputs.compactMap({ $0 as? AVCaptureDeviceInput }).contains(where: { $0.device.uniqueID == removedID }) {
-                        self.reportFailure(GazeError.message("The source camera was disconnected."), token: token)
+                        self.reportFailure(GazeError.message(String(localized: "The source camera was disconnected.")), token: token)
                     }
                 }
             })
@@ -150,6 +177,10 @@ final class CameraSession: NSObject, AVCaptureVideoDataOutputSampleBufferDelegat
                 for output in self.capture.outputs { self.capture.removeOutput(output) }
                 self.capture.commitConfiguration()
                 self.processingQueue.async {
+                    self.awayTimer?.cancel(); self.awayTimer = nil; self.player = nil; self.away = .none
+                    self.entered?.resume(); self.entered = nil
+                    self.left?(false); self.left = nil
+                    self.momentCapture?.cancel(CancellationError()); self.momentCapture = nil
                     self.publisher.stop(); self.pipeline?.reset(); self.pipeline = nil; self.modelStore = nil
                     self.inputPool = nil; self.outputPool = nil
                     self.processingGeneration = 0; self.modelFailure = nil
@@ -158,6 +189,168 @@ final class CameraSession: NSObject, AVCaptureVideoDataOutputSampleBufferDelegat
             }
         }
     }
+    // MARK: Away
+
+    /// Waits until the person has looked at the camera's picture calmly and blinked once, and
+    /// returns those two frames. The call sees the live picture meanwhile.
+    @MainActor func captureAwayMoment(settings: AwayMomentPicker.Settings) async throws -> AwayMoment {
+        let token = generation
+        return try await withCheckedThrowingContinuation { continuation in
+            processingQueue.async {
+                guard self.processingGeneration == token, token != 0, self.away == .none, self.momentCapture == nil else {
+                    continuation.resume(throwing: GazeError.message(String(localized: "Away could not start. Choose it again.")))
+                    return
+                }
+                let capture = AwayMomentCapture(settings: settings) { continuation.resume(with: $0) }
+                self.momentCapture = capture
+                // A camera that stops sending frames would otherwise never end the wait.
+                self.processingQueue.asyncAfter(deadline: .now() + settings.timeout + 3) {
+                    guard self.momentCapture === capture else { return }
+                    self.momentCapture = nil
+                    capture.cancel(GazeError.message(String(localized: "The camera stopped sending frames. Choose Away again.")))
+                }
+            }
+        }
+    }
+
+    /// The avatar of the moment Away shows is ready: the still photo begins to move.
+    @MainActor func showAvatar(_ avatar: AwayAvatar) async throws {
+        try await withCheckedThrowingContinuation { (continuation: CheckedContinuation<Void, Error>) in
+            processingQueue.async { continuation.resume(with: Result { try self.player?.begin(avatar) }) }
+        }
+    }
+
+    /// Fades the live picture into the photo of `moment`, then stops the source camera. The photo
+    /// begins to move with `showAvatar`. A timer keeps the virtual camera supplied: without
+    /// frames it turns black after `staleAfter`.
+    /// `sound` listens to the call until Away ends.
+    @MainActor func enterAway(_ moment: AwayMoment, direction: WritingDirection, settings: AwaySettings, sound: CallSound) async throws {
+        let token = generation
+        await withCheckedContinuation { (continuation: CheckedContinuation<Void, Never>) in
+            processingQueue.async {
+                guard self.processingGeneration == token, token != 0, self.away == .none, let models = self.modelStore,
+                      let player = try? AwayPlayer(moment: moment, models: models, direction: direction, settings: settings, hearing: { sound.hearing }) else {
+                    continuation.resume(); return
+                }
+                self.fadeFrames = settings.fadeFrames
+                self.player = player
+                self.away = .entering(step: 0)
+                self.entered = continuation
+                // Without live frames (a stalled camera) Away starts after a moment anyway.
+                self.processingQueue.asyncAfter(deadline: .now() + 1) {
+                    if case .entering = self.away, self.processingGeneration == token { self.beginPlaying() }
+                }
+            }
+        }
+        let playing = await withCheckedContinuation { continuation in
+            processingQueue.async { continuation.resume(returning: self.away == .playing) }
+        }
+        guard generation == token else { throw CancellationError() }
+        guard playing else { throw GazeError.message(String(localized: "Away could not start. Choose it again.")) }
+        await withCheckedContinuation { continuation in
+            sessionQueue.async { self.capture.stopRunning(); continuation.resume() }
+        }
+    }
+
+    /// Restarts the source camera. Away keeps playing while the camera warms up, then
+    /// fades into the live picture; returns once the live picture is back. A camera that
+    /// delivers nothing within `awayLeaveTimeout` leaves Away playing.
+    @MainActor func leaveAway() async throws {
+        let token = generation
+        await withCheckedContinuation { continuation in
+            processingQueue.async {
+                if self.away == .playing { self.away = .leaving(step: -Self.awayWarmUpFrames); self.pipelineWarm = false }
+                continuation.resume()
+            }
+        }
+        let running = await withCheckedContinuation { continuation in
+            sessionQueue.async { self.capture.startRunning(); continuation.resume(returning: self.capture.isRunning) }
+        }
+        guard generation == token else { throw CancellationError() }
+        guard running else {
+            processingQueue.async { if case .leaving = self.away { self.beginPlaying() } }
+            throw GazeError.message(String(localized: "The source camera could not start again. Choose the mode again, or choose Off."))
+        }
+        let live = await withCheckedContinuation { continuation in
+            processingQueue.async {
+                guard case .leaving = self.away, self.processingGeneration == token else {
+                    continuation.resume(returning: self.away == .none); return
+                }
+                let reply = ReplyOnce<Bool> { continuation.resume(returning: $0) }
+                self.left = { reply.finish($0) }
+                self.processingQueue.asyncAfter(deadline: .now() + Self.awayLeaveTimeout) {
+                    guard case .leaving = self.away, self.processingGeneration == token else { return }
+                    self.beginPlaying()
+                    self.left?(false); self.left = nil
+                }
+            }
+        }
+        guard generation == token else { throw CancellationError() }
+        guard live else {
+            throw GazeError.message(String(localized: "The source camera did not send a picture, so Away keeps playing. Choose the mode again, or choose Off."))
+        }
+    }
+
+    /// The crossfade frame for a live frame, while Away begins or ends.
+    private func awayOutput(live: CVPixelBuffer?, pool: CVPixelBufferPool) throws -> AwayOutput {
+        let fade = fadeFrames
+        switch away {
+        case .none, .playing: return .live
+        case .entering(let step):
+            guard let player, let live else { return .live }
+            let drawn = try player.next()
+            if step + 1 >= fade { beginPlaying() } else { away = .entering(step: step + 1) }
+            guard let blended = allocate(pool),
+                  PixelCopy.blendBGRA(live, toward: drawn, weight: Self.fadeWeight(step: step, of: fade), into: blended) else { return .live }
+            return .shown(blended)
+        case .leaving(let step):
+            guard let player, let live else { return .hidden }
+            if step < 0 { away = .leaving(step: step + 1); return .hidden }
+            if step == 0 { awayTimer?.cancel(); awayTimer = nil }
+            let drawn = try player.next()
+            if step + 1 >= fade { away = .none; self.player = nil; left?(true); left = nil } else { away = .leaving(step: step + 1) }
+            guard let blended = allocate(pool),
+                  PixelCopy.blendBGRA(drawn, toward: live, weight: Self.fadeWeight(step: step, of: fade), into: blended) else { return .live }
+            return .shown(blended)
+        }
+    }
+
+    /// Weight of the incoming picture at `step` of a fade, strictly between 0 and 1.
+    private static func fadeWeight(step: Int, of steps: Int) -> Float { Float(step + 1) / Float(steps + 1) }
+
+    private func beginPlaying() {
+        away = .playing
+        entered?.resume(); entered = nil
+        awayTimer?.cancel()
+        let timer = DispatchSource.makeTimerSource(queue: processingQueue)
+        timer.schedule(deadline: .now(), repeating: CameraContract.frameDuration.seconds, leeway: .milliseconds(2))
+        timer.setEventHandler { [weak self] in self?.awayTick() }
+        timer.resume()
+        awayTimer = timer
+    }
+
+    /// One Away frame to every consumer of the live picture.
+    private func awayTick() {
+        guard !failureReported, let player else { return }
+        switch away {
+        case .playing: break
+        case .leaving(let step) where step <= 0: break
+        default: return
+        }
+        autoreleasepool {
+            do {
+                let frame = try player.next()
+                if publishing { try publisher.send(frame) }
+                if let browser, browser.isWanted { browser.submit(frame, capturedAt: Date().timeIntervalSince1970 * 1000) }
+                if preview.isEnabled { preview.submit(original: frame, corrected: frame) }
+            } catch {
+                failureReported = true
+                awayTimer?.cancel(); awayTimer = nil
+                deliverFailure(error, token: processingGeneration)
+            }
+        }
+    }
+
     static func availableCameras() -> [AVCaptureDevice] {
         let discovered = AVCaptureDevice.DiscoverySession(deviceTypes: [.builtInWideAngleCamera, .external, .continuityCamera], mediaType: .video, position: .unspecified).devices
         let choices = CameraSelection.available(discovered.map {
@@ -178,7 +371,7 @@ final class CameraSession: NSObject, AVCaptureVideoDataOutputSampleBufferDelegat
         let attributes: [String: Any] = [kCVPixelBufferWidthKey as String: CameraContract.width,
             kCVPixelBufferHeightKey as String: CameraContract.height, kCVPixelBufferPixelFormatTypeKey as String: kCVPixelFormatType_32BGRA,
             kCVPixelBufferIOSurfacePropertiesKey as String: [:], kCVPixelBufferMetalCompatibilityKey as String: true]
-        guard CVPixelBufferPoolCreate(nil, nil, attributes as CFDictionary, &pool) == kCVReturnSuccess, let pool else { throw GazeError.message("Cannot allocate frame pool") }
+        guard CVPixelBufferPoolCreate(nil, nil, attributes as CFDictionary, &pool) == kCVReturnSuccess, let pool else { throw GazeError.technical("Cannot allocate frame pool") }
         return pool
     }
     private func allocate(_ pool: CVPixelBufferPool) -> CVPixelBuffer? {
@@ -190,6 +383,13 @@ final class CameraSession: NSObject, AVCaptureVideoDataOutputSampleBufferDelegat
     func captureOutput(_ output: AVCaptureOutput, didOutput sample: CMSampleBuffer, from connection: AVCaptureConnection) {
         guard let buffer = CMSampleBufferGetImageBuffer(sample) else { return }
         worker.submit(Frame(buffer: buffer, receivedAt: ProcessInfo.processInfo.systemUptime))
+    }
+    /// Switches the gaze between straight and natural micro-movements; takes effect on the next frame.
+    func setGaze(_ style: GazeStyle, direction: WritingDirection) {
+        processingQueue.async {
+            if style == .straight { self.gazeMotion = nil }
+            else if self.gazeMotion?.direction != direction { self.gazeMotion = GazeMicroMotion(direction: direction) }
+        }
     }
     private func loadModelsInBackground(_ models: URL, token: Int) {
         modelQueue.async {
@@ -209,6 +409,8 @@ final class CameraSession: NSObject, AVCaptureVideoDataOutputSampleBufferDelegat
     private func process(_ frame: Frame) {
         guard !failureReported, let inputPool, let outputPool,
               ProcessInfo.processInfo.systemUptime - frame.receivedAt < CameraContract.staleAfter else { return }
+        // The camera is stopping for Away: a frame still in flight is dropped.
+        if away == .playing { return }
         let cameraBuffer = frame.buffer
         autoreleasepool {
             do {
@@ -225,27 +427,41 @@ final class CameraSession: NSObject, AVCaptureVideoDataOutputSampleBufferDelegat
                     context.render(centered.composited(over: background), to: normalized)
                     input = normalized
                 }
-                // Inference runs for Locked Gaze, and in Pass-through only while the preview shows it.
+                // Inference runs for Locked Gaze, and in Pass-through only while the preview shows it
+                // or Away looks for its photo.
                 var corrected: CVPixelBuffer?
-                if let pipeline, correcting || preview.isEnabled, let output = allocate(outputPool) {
+                if let pipeline, correcting || preview.isEnabled || momentCapture != nil, let output = allocate(outputPool) {
                     if !pipelineWarm { pipeline.reset(); pipelineWarm = true }
+                    let gaze = gazeMotion?.offset(at: frame.receivedAt) ?? GazeMicroMotion.Offset(pitch: 0, yaw: 0)
+                    pipeline.setGazeOffsetPitch(Float(gaze.pitch), yaw: Float(gaze.yaw))
                     try pipeline.processPixelBuffer(input, into: output)
                     corrected = output
                 } else { pipelineWarm = false }
+                // What the virtual camera shows of the live picture.
+                let live = correcting && pipeline != nil ? corrected : input
+                let output = try awayOutput(live: live, pool: outputPool)
+                if case .hidden = output { return }
+                var blended: CVPixelBuffer?
+                if case .shown(let buffer) = output { blended = buffer }
                 if publishing && ProcessInfo.processInfo.systemUptime - frame.receivedAt < CameraContract.staleAfter {
-                    if correcting && pipeline != nil {
+                    if let blended {
+                        try publisher.send(blended)
+                    } else if correcting && pipeline != nil {
                         if let corrected { try publisher.send(corrected) }
                     } else if let original = allocate(outputPool), PixelCopy.bgra(from: input, to: original) {
                         // Pass-through, or Locked Gaze while its models are still loading.
                         try publisher.send(original)
                     }
                 }
-                // The browser camera shows what the virtual camera would show (LG-009).
-                if let browser, browser.isWanted, let shown = correcting && pipeline != nil ? corrected : input {
+                // The browser camera shows what the virtual camera would show.
+                if let browser, browser.isWanted, let shown = blended ?? live {
                     let age = ProcessInfo.processInfo.systemUptime - frame.receivedAt
                     browser.submit(shown, capturedAt: (Date().timeIntervalSince1970 - age) * 1000)
                 }
-                if let corrected { preview.submit(original: input, corrected: corrected) }
+                if let corrected { preview.submit(original: input, corrected: blended ?? corrected) }
+                // Without the models yet (Pass-through still loading them) the capture waits.
+                if away == .none, let capture = momentCapture, corrected != nil,
+                   !capture.add(input, points: pipeline?.lastPoints, at: frame.receivedAt) { momentCapture = nil }
             } catch {
                 failureReported = true
                 worker.stop()
@@ -261,7 +477,9 @@ final class CameraSession: NSObject, AVCaptureVideoDataOutputSampleBufferDelegat
     }
     private func reportFailure(_ error: Error, token: Int) {
         processingQueue.async {
-            guard token == self.processingGeneration, !self.failureReported else { return }
+            // While Away plays the source camera is not needed; leaving Away reports it.
+            // While Away is being left, leaveAway reports a camera that does not come back.
+            guard token == self.processingGeneration, !self.failureReported, self.away == .none || self.away.isEntering else { return }
             self.worker.stop()
             self.failureReported = true
             self.deliverFailure(error, token: token)

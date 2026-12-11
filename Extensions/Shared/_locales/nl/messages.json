@@ -1,0 +1,32 @@
+{
+  "extensionDescription": {
+    "message": "Alleen voor Macs die de Locked Gaze-camera blokkeren: voegt die toe aan webvergaderingen. Laat anders uit."
+  },
+  "buttonTurnOn": {
+    "message": "Klik om Locked Gaze Camera op deze site te gebruiken"
+  },
+  "buttonTurnOff": {
+    "message": "Locked Gaze Camera is ingeschakeld voor deze site. Klik om uit te schakelen."
+  },
+  "buttonAlwaysOn": {
+    "message": "Locked Gaze Camera is ingeschakeld voor deze site"
+  },
+  "buttonInsecure": {
+    "message": "Locked Gaze Camera werkt alleen op beveiligde sites (https)"
+  },
+  "starting": {
+    "message": "Locked Gaze starten…"
+  },
+  "notRunning": {
+    "message": "Locked Gaze is niet geopend"
+  },
+  "notAvailable": {
+    "message": "Locked Gaze is niet beschikbaar"
+  },
+  "chooseBrowser": {
+    "message": "Kies ‘Browser’ in het menu van Locked Gaze"
+  },
+  "setUpChrome": {
+    "message": "Open Locked Gaze en kies ‘Configureer Google Chrome’"
+  }
+}

@@ -1,0 +1,32 @@
+{
+  "extensionDescription": {
+    "message": "Nur für Macs, die die Locked Gaze-Kamera blockieren: fügt sie zu Web-Meetings hinzu. Sonst ausgeschaltet lassen."
+  },
+  "buttonTurnOn": {
+    "message": "Klicken, um Locked Gaze Camera auf dieser Website zu verwenden"
+  },
+  "buttonTurnOff": {
+    "message": "Locked Gaze Camera ist für diese Website eingeschaltet. Zum Ausschalten klicken."
+  },
+  "buttonAlwaysOn": {
+    "message": "Locked Gaze Camera ist für diese Website eingeschaltet"
+  },
+  "buttonInsecure": {
+    "message": "Locked Gaze Camera funktioniert nur auf sicheren Websites (https)"
+  },
+  "starting": {
+    "message": "Locked Gaze wird gestartet …"
+  },
+  "notRunning": {
+    "message": "Locked Gaze ist nicht geöffnet"
+  },
+  "notAvailable": {
+    "message": "Locked Gaze ist nicht verfügbar"
+  },
+  "chooseBrowser": {
+    "message": "Wähle „Browser“ im Locked Gaze-Menü"
+  },
+  "setUpChrome": {
+    "message": "Öffne Locked Gaze und wähle „Google Chrome einrichten“"
+  }
+}

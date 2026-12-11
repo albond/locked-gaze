@@ -1,0 +1,32 @@
+{
+  "extensionDescription": {
+    "message": "Bare for Macer som blokkerer Locked Gaze-kameraet: legger det til i nettmøter. Ellers bør utvidelsen være av."
+  },
+  "buttonTurnOn": {
+    "message": "Klikk for å bruke Locked Gaze Camera på dette nettstedet"
+  },
+  "buttonTurnOff": {
+    "message": "Locked Gaze Camera er på for dette nettstedet. Klikk for å slå det av."
+  },
+  "buttonAlwaysOn": {
+    "message": "Locked Gaze Camera er på for dette nettstedet"
+  },
+  "buttonInsecure": {
+    "message": "Locked Gaze Camera fungerer bare på sikre nettsteder (https)"
+  },
+  "starting": {
+    "message": "Starter Locked Gaze…"
+  },
+  "notRunning": {
+    "message": "Locked Gaze kjører ikke"
+  },
+  "notAvailable": {
+    "message": "Locked Gaze er ikke tilgjengelig"
+  },
+  "chooseBrowser": {
+    "message": "Velg «Nettleser» i Locked Gaze-menyen"
+  },
+  "setUpChrome": {
+    "message": "Åpne Locked Gaze og velg «Konfigurer Google Chrome»"
+  }
+}

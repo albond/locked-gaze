@@ -1,0 +1,32 @@
+{
+  "extensionDescription": {
+    "message": "Hanya untuk Mac yang menyekat kamera Locked Gaze: menambahnya pada mesyuarat web. Jika tidak, jangan aktifkan."
+  },
+  "buttonTurnOn": {
+    "message": "Klik untuk menggunakan Locked Gaze Camera di laman ini"
+  },
+  "buttonTurnOff": {
+    "message": "Locked Gaze Camera aktif untuk laman ini. Klik untuk menyahaktifkannya."
+  },
+  "buttonAlwaysOn": {
+    "message": "Locked Gaze Camera aktif untuk laman ini"
+  },
+  "buttonInsecure": {
+    "message": "Locked Gaze Camera hanya berfungsi di laman selamat (https)"
+  },
+  "starting": {
+    "message": "Memulakan Locked Gaze…"
+  },
+  "notRunning": {
+    "message": "Locked Gaze tidak berjalan"
+  },
+  "notAvailable": {
+    "message": "Locked Gaze tidak tersedia"
+  },
+  "chooseBrowser": {
+    "message": "Pilih “Pelayar” dalam menu Locked Gaze"
+  },
+  "setUpChrome": {
+    "message": "Buka Locked Gaze dan pilih “Sediakan Google Chrome”"
+  }
+}

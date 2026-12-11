@@ -1,0 +1,250 @@
+/* Suomi (fi)
+   Left: the English text used in the code, do not change it. Right: the translation, edit it freely.
+   Keep %@, %lld and %d: they are replaced with a name or a number. */
+
+/* Mode names */
+"Off" = "Pois";
+"Pass-through" = "Suora";
+"Locked Gaze" = "Locked Gaze";
+"Away" = "Tauko";
+"Browser" = "Selain";
+
+/* Camera state and Dock badge */
+"Web" = "Web";
+"Starting…" = "Käynnistyy…";
+"On" = "Päällä";
+"Pass" = "Suora";
+"Stopping…" = "Pysähtyy…";
+
+/* Menu, alerts */
+"Source Camera" = "Lähdekamera";
+"Application resources are missing." = "Apin resursseja puuttuu.";
+"Preview…" = "Esikatselu…";
+"Set Up Google Chrome…" = "Ota Google Chrome käyttöön…";
+"Set Up Virtual Camera Again…" = "Ota virtuaalikamera uudelleen käyttöön…";
+"Settings…" = "Asetukset…";
+"🙏 Please Rate Our App" = "🙏 Arvioi appimme";
+"Quit Locked Gaze" = "Lopeta Locked Gaze";
+"Locked Gaze is closing." = "Locked Gaze sulkeutuu.";
+"This Mac blocks the Locked Gaze camera" = "Tämä Mac estää Locked Gaze -kameran";
+"Use Locked Gaze in the Browser" = "Käytä Locked Gazea selaimessa";
+"Not Now" = "Ei nyt";
+"The virtual camera is ready. Choose Pass-through or Locked Gaze to use it in other apps." = "Virtuaalikamera on valmis. Valitse ”Suora” tai ”Locked Gaze”, niin voit käyttää sitä muissa apeissa.";
+"The camera did not start. Check the source camera, then choose Away again." = "Kamera ei käynnistynyt. Tarkista lähdekamera ja valitse ”Tauko” uudelleen.";
+"Your microphone is in use" = "Mikrofonisi on käytössä";
+"Make sure you have muted it in the call, to avoid awkward situations. Away replaces only your video." = "Varmista, että olet mykistänyt mikrofonin puhelussa, jotta muut eivät kuule mitään noloa. ”Tauko” korvaa vain videosi, ei ääntä.";
+"Microphone" = "Mikrofoni";
+"OK" = "OK";
+"This Mac blocks the Locked Gaze virtual camera, so %@ is unavailable. Choose Browser to use Locked Gaze in meetings in your web browser, or choose Set Up Virtual Camera Again in the menu after your IT administrator allows it." = "Tämä Mac estää Locked Gaze -virtuaalikameran, joten ”%@” ei ole käytettävissä. Valitse ”Selain”, jos haluat käyttää Locked Gazea verkkoselaimen kokouksissa, tai valitse valikosta ”Ota virtuaalikamera uudelleen käyttöön”, kun IT-ylläpitäjä on sallinut sen.";
+"Away starts from Pass-through or Locked Gaze. Choose one of them first, then Away." = "”Tauko” alkaa tilasta ”Suora” tai ”Locked Gaze”. Valitse ensin jompikumpi niistä ja sitten ”Tauko”.";
+"Set Up Google Chrome?" = "Otetaanko Google Chrome käyttöön?";
+"To use Locked Gaze in web meetings in Chrome (Google Meet, Microsoft Teams, Zoom and others), add the Locked Gaze extension to Chrome. In Safari, turn on Locked Gaze Camera in Safari Settings > Extensions instead. You can do this later from the menu." = "Jos haluat käyttää Locked Gazea Chromen verkkokokouksissa (Google Meet, Microsoft Teams, Zoom ja muut), lisää Locked Gaze -laajennus Chromeen. Jos käytät Safaria, laita sen sijaan Locked Gaze Camera päälle kohdassa Safari > Asetukset > Laajennukset. Voit tehdä tämän myöhemmin valikosta.";
+"Set Up Chrome…" = "Ota Chrome käyttöön…";
+
+/* Source Camera menu */
+"Automatic (System Preferred)" = "Automaattinen (järjestelmän valinta)";
+"Selected Camera Unavailable" = "Valittu kamera ei ole käytettävissä";
+"No Cameras Connected" = "Ei liitettyjä kameroita";
+
+/* Mode and Camera panel */
+"Hide Source Cameras" = "Kätke lähdekamerat";
+"Show Source Cameras" = "Näytä lähdekamerat";
+"Mode" = "Tila";
+
+/* What's New, permission window, About */
+"Apple M%@ or a newer chip" = "Apple M%@ tai uudempi siru";
+"Locked Gaze requires %@. This Mac has: %@." = "Locked Gazen vaatimus: %@. Tämän Macin siru: %@.";
+"Away wherever you switch modes" = "”Tauko” kaikkialla, missä vaihdat tilaa";
+"Choose Away in the menu, the Mode and Camera panel, the widget or Control Center. If a microphone is in use, Locked Gaze reminds you to mute it in the call." = "Valitse ”Tauko” täältä: valikko, ”Tila ja kamera” -paneeli, widgetti tai Ohjauskeskus. Jos mikrofoni on käytössä, Locked Gaze muistuttaa mykistämään sen puhelussa.";
+"Natural Eye Movements" = "Luonnolliset silmänliikkeet";
+"Choose it in Settings: your gaze stays on the camera but now and then moves a little, as people's eyes do, just below the camera or along a line of text. Settings can also show Browser mode." = "Valitse tämä asetuksista: katseesi pysyy kamerassa mutta liikahtaa välillä hieman, kuten silmät liikkuvat, aivan kameran alle tai tekstiriviä pitkin. Asetuksista saa näkyviin myös tilan ”Selain”.";
+"Kept only in memory" = "Vain muistissa";
+"The Away avatar is never saved and is gone when you quit Locked Gaze. During Away, your call receives it like your live video." = "Taukoavataria ei koskaan tallenneta, ja se katoaa, kun lopetat Locked Gazen. Kun ”Tauko” on käytössä, puhelu vastaanottaa avatarin kuten livevideosi.";
+"Private by design" = "Suunniteltu suojaamaan yksityisyyttäsi";
+"Cancel" = "Kumoa";
+"Check Again" = "Tarkista uudelleen";
+"Your camera frames stay on your Mac." = "Kamerasi kuvat pysyvät Macissasi.";
+"Keep your eyes on the conversation." = "Pidä katseesi keskustelussa.";
+"Version %@" = "Versio %@";
+"On-device" = "Vain Macissa";
+"Private" = "Yksityinen";
+"Offline" = "Ilman verkkoa";
+"Stay present. Stay yourself." = "Ole läsnä. Ole oma itsesi.";
+"A little help with eye contact, so you can focus on the people on your screen." = "Pientä apua katsekontaktiin, jotta voit keskittyä ihmisiin näytölläsi.";
+"No video uploads. No saved recordings: your Away avatar stays in memory until you quit." = "Videota ei lähetetä verkkoon. Tallenteita ei säilytetä: taukoavatarisi pysyy muistissa, kunnes lopetat apin.";
+"Follow on GitHub" = "Seuraa GitHubissa";
+"Open github.com/albond/locked-gaze in your browser" = "Avaa github.com/albond/locked-gaze selaimessa";
+"Follow Locked Gaze on GitHub" = "Seuraa Locked Gazea GitHubissa";
+"Made for Mac by albond" = "Tehnyt Macille: albond";
+
+/* What's New window */
+"What's New" = "Uutta";
+"Locked Gaze %@" = "Locked Gaze %@";
+"Continue" = "Jatka";
+"What's New in Locked Gaze" = "Uutta Locked Gazessa";
+
+/* Settings */
+"Settings" = "Asetukset";
+"About" = "Tietoja";
+"Eye Movements" = "Silmänliikkeet";
+"Your gaze stays exactly on the camera." = "Katseesi pysyy tarkasti kamerassa.";
+"Your gaze stays on the camera, but now and then moves a little, as people's eyes do: just below the camera, or along a line of text, then back." = "Katseesi pysyy kamerassa mutta liikahtaa välillä hieman, kuten silmät liikkuvat: aivan kameran alle tai tekstiriviä pitkin ja sitten takaisin.";
+"Reading direction" = "Lukusuunta";
+"Browser Mode" = "Selaintila";
+"Show Browser mode" = "Näytä tila ”Selain”";
+"Always on here: your Mac's management blocks the Locked Gaze camera, so meetings in Safari or Chrome are the way to use Locked Gaze." = "Aina päällä täällä: Macisi hallinta estää Locked Gaze -kameran, joten Locked Gazea voi käyttää vain Safarin tai Chromen kokouksissa.";
+"Use Locked Gaze in meetings in Safari or Chrome, without the Locked Gaze camera. Adds Browser to the menu and the Mode and Camera panel." = "Käytä Locked Gazea Safarin tai Chromen kokouksissa ilman Locked Gaze -kameraa. Lisää tilan ”Selain” valikkoon ja ”Tila ja kamera” -paneeliin.";
+"Changes apply right away, also during a call." = "Muutokset tulevat voimaan heti, myös puhelun aikana.";
+"Locked Gaze Settings" = "Locked Gazen asetukset";
+
+/* Settings: choices */
+"Look Straight" = "Katse suoraan";
+"Left to Right" = "Vasemmalta oikealle";
+"Right to Left" = "Oikealta vasemmalle";
+
+/* Preview window */
+"Preview" = "Esikatselu";
+"Original" = "Alkuperäinen";
+"Preview frames stay on your Mac and are never saved." = "Esikatselun kuvat pysyvät Macissasi, eikä niitä koskaan tallenneta.";
+"Away: calls see the avatar on the right while you are away." = "”Tauko”: muut puhelussa näkevät oikealla olevan avatarin, kun olet poissa.";
+"Locked Gaze is off. Choose Locked Gaze to send the view on the right to calls." = "Locked Gaze on pois päältä. Valitse ”Locked Gaze”, jos haluat lähettää oikeanpuoleisen kuvan puheluihin.";
+"Locked Gaze is off. Choose Browser to send the view on the right to calls." = "Locked Gaze on pois päältä. Valitse ”Selain”, jos haluat lähettää oikeanpuoleisen kuvan puheluihin.";
+"Pass-through: calls receive the original view on the left." = "”Suora”: puhelut saavat vasemmalla olevan alkuperäisen kuvan.";
+"Calls using the Locked Gaze camera see the view on the right." = "Locked Gaze -kameraa käyttävissä puheluissa näkyy oikeanpuoleinen kuva.";
+"Away: calls see your avatar while your camera rests." = "”Tauko”: muut puhelussa näkevät avatarisi, kun kamerasi lepää.";
+"Browser: meetings in your web browser that choose Locked Gaze Camera see the view on the right." = "”Selain”: verkkoselaimen kokouksissa, joissa on valittu Locked Gaze Camera, näkyy oikeanpuoleinen kuva.";
+"View" = "Näkymä";
+"Show the corrected camera or your Away avatar on the right" = "Näytä oikealla korjattu kamerakuva tai taukoavatarisi";
+"Source camera for the preview and the Locked Gaze camera" = "Esikatselun ja Locked Gaze -kameran lähdekamera";
+"Locked Gaze view" = "Locked Gazen kuva";
+"Original camera view" = "Kameran alkuperäinen kuva";
+"Starting camera…" = "Käynnistetään kameraa…";
+"Preview unavailable" = "Esikatselu ei ole käytettävissä";
+"Locked Gaze Preview" = "Locked Gazen esikatselu";
+
+/* Away */
+"Done" = "Valmis";
+
+/* Away problems */
+"The Away avatar could not be created or shown (error %d)." = "Taukoavataria ei voitu luoda tai näyttää (virhe %d).";
+
+/* Permission windows */
+"Camera Access Required" = "Kameran käyttöoikeus tarvitaan";
+"Camera access is restricted on this Mac. Check Screen Time, or ask your device administrator. After access is allowed, click Check Again." = "Kameran käyttöä on rajoitettu tässä Macissa. Tarkista Ruutuaika tai kysy laitteen ylläpitäjältä. Kun käyttö on sallittu, osoita ”Tarkista uudelleen”.";
+"Turn on Locked Gaze in System Settings > Privacy & Security > Camera. Then click Check Again to continue." = "Laita Locked Gaze päälle kohdassa Järjestelmäasetukset > Tietosuoja ja suojaus > Kamera. Jatka sitten osoittamalla ”Tarkista uudelleen”.";
+"Open Camera Extensions and turn on Locked Gaze. Then return here and click Check Again." = "Avaa Kameralaajennukset ja laita Locked Gaze päälle. Palaa sitten tänne ja osoita ”Tarkista uudelleen”.";
+"Open Camera Extensions…" = "Avaa Kameralaajennukset…";
+"Open Privacy & Security and allow the Locked Gaze camera extension. Then return here and click Check Again." = "Avaa Tietosuoja ja suojaus ja salli Locked Gaze -kameralaajennus. Palaa sitten tänne ja osoita ”Tarkista uudelleen”.";
+"Open Privacy & Security…" = "Avaa Tietosuoja ja suojaus…";
+"Camera Extension Approval Required" = "Kameralaajennus on hyväksyttävä";
+"Open System Settings…" = "Avaa Järjestelmäasetukset…";
+
+/* Camera extension */
+"Allow the Locked Gaze camera extension in System Settings, then click Check Again. On macOS 15 or later, open General > Login Items & Extensions > Camera Extensions. On macOS 14, open Privacy & Security." = "Avaa Järjestelmäasetukset, salli Locked Gaze -kameralaajennus ja osoita sitten ”Tarkista uudelleen”. Jos käytössä on macOS 15 tai uudempi, avaa Yleiset > Kirjautumiskohteet ja laajennukset > Kameralaajennukset. Jos käytössä on macOS 14, avaa Tietosuoja ja suojaus.";
+"Restart your Mac to finish installing the camera extension." = "Viimeistele kameralaajennuksen asennus käynnistämällä Mac uudelleen.";
+"Your organization's policy for this Mac blocks the Locked Gaze camera extension, so other apps can't use the Locked Gaze camera. Ask your IT administrator to allow this system extension: %@. Choose Browser to use Locked Gaze in meetings in your web browser; Preview still works." = "Organisaatiosi käytäntö tälle Macille estää Locked Gaze -kameralaajennuksen, joten muut apit eivät voi käyttää Locked Gaze -kameraa. Pyydä IT-ylläpitäjää sallimaan tämä järjestelmälaajennus: %@. Valitse ”Selain”, jos haluat käyttää Locked Gazea verkkoselaimen kokouksissa. ”Esikatselu” toimii edelleen.";
+
+/* Chrome setup window */
+"Save the Locked Gaze Extension for Chrome" = "Tallenna Locked Gaze -laajennus Chromelle";
+"Choose where to keep the extension folder. Chrome loads it from here, so keep the folder; Locked Gaze updates it after app updates." = "Valitse, missä laajennuksen kansiota säilytetään. Chrome lataa laajennuksen sieltä, joten säilytä kansio. Locked Gaze päivittää sen apin päivitysten jälkeen.";
+"Save" = "Tallenna";
+"Connect Google Chrome" = "Yhdistä Google Chrome";
+"Click Save so that the Locked Gaze extension in Google Chrome can receive video from Locked Gaze. The file tells Chrome where the Locked Gaze helper is; nothing leaves your Mac." = "Osoita ”Tallenna”, jotta Google Chromen Locked Gaze -laajennus voi vastaanottaa videota Locked Gazesta. Tiedosto kertoo Chromelle, missä Locked Gazen apuohjelma on. Mitään ei lähde Macistasi.";
+"Add Locked Gaze to Chrome" = "Lisää Locked Gaze Chromeen";
+"Do these steps once, in order." = "Tee nämä vaiheet kerran, järjestyksessä.";
+"Save the extension folder" = "Tallenna laajennuksen kansio";
+"Saved to %@. Keep this folder: Chrome loads the extension from it." = "Tallennuspaikka: %@. Säilytä tämä kansio: Chrome lataa laajennuksen siitä.";
+"Locked Gaze includes the Chrome extension. Choose where to save its folder, for example Documents." = "Chrome-laajennus sisältyy Locked Gazeen. Valitse, mihin sen kansio tallennetaan, esimerkiksi Dokumentit-kansioon.";
+"Save Extension Folder…" = "Tallenna laajennuksen kansio…";
+"Show in Finder" = "Näytä Finderissa";
+"Save Elsewhere…" = "Tallenna muualle…";
+"Let Chrome start Locked Gaze" = "Anna Chromen käynnistää Locked Gaze";
+"Done. Chrome can reach Locked Gaze on this Mac; nothing goes online." = "Valmis. Chrome saa yhteyden Locked Gazeen tässä Macissa. Mitään ei lähetetä verkkoon.";
+"Save a small file in Chrome's folder; the save window opens there with the name filled in. Just click Save." = "Tallenna pieni tiedosto Chromen kansioon. Tallennusikkuna avautuu oikeaan paikkaan, ja nimi on valmiina. Osoita vain ”Tallenna”.";
+"Allow Chrome…" = "Salli Chrome…";
+"Open Chrome's Extensions page" = "Avaa Chromen sivu ”Laajennukset”";
+"Chrome does not let apps open this page, so go there by its address: click Chrome's address bar, paste with ⌘V and press Return." = "Chrome ei anna appien avata tätä sivua, joten siirry sinne osoitteella: osoita Chromen osoitekenttää, sijoita osoite painamalla ⌘V ja paina rivinvaihtonäppäintä.";
+"Copied — Open Chrome Again" = "Kopioitu – avaa Chrome uudelleen";
+"Copy Address and Open Chrome" = "Kopioi osoite ja avaa Chrome";
+"Turn on Developer mode" = "Laita ”Kehittäjätila” päälle";
+"The switch is in the top-right corner of that page." = "Kytkin on sivun oikeassa yläkulmassa.";
+"Click Load unpacked" = "Osoita ”Lataa pakkaamaton”";
+"Choose the folder you saved in step 1: %@." = "Valitse kansio, jonka tallensit vaiheessa 1: %@.";
+"Choose the folder you saved in step 1." = "Valitse kansio, jonka tallensit vaiheessa 1.";
+"Pick the camera in your meeting" = "Valitse kamera kokouksessa";
+"In Google Meet, Microsoft Teams, Zoom, Webex, Jitsi, Whereby, Slack or Discord in Chrome, choose Locked Gaze Camera, with Browser selected in Locked Gaze. Chrome asks once per site to allow the camera." = "Kun Locked Gazessa on valittu ”Selain”, valitse kameraksi Locked Gaze Camera Chromessa näissä palveluissa: Google Meet, Microsoft Teams, Zoom, Webex, Jitsi, Whereby, Slack tai Discord. Chrome kysyy kameran käyttölupaa kerran kullakin sivustolla.";
+"Copy" = "Kopioi";
+"Copy the address" = "Kopioi osoite";
+"Address: chrome://extensions" = "Osoite: chrome://extensions";
+"Step %lld, done" = "Vaihe %lld, valmis";
+"Step %lld" = "Vaihe %lld";
+
+/* Camera problems */
+"Turn on Locked Gaze in System Settings > Privacy & Security > Camera." = "Laita Locked Gaze päälle kohdassa Järjestelmäasetukset > Tietosuoja ja suojaus > Kamera.";
+"Could not connect to the camera." = "Kameraan ei saatu yhteyttä.";
+"The camera could not start." = "Kamera ei voinut käynnistyä.";
+"The camera stream was interrupted. Reconnect your camera and choose the mode again." = "Kameran kuva katkesi. Liitä kamera uudelleen ja valitse tila uudelleen.";
+"The source camera was disconnected." = "Lähdekameran yhteys katkesi.";
+"Away could not start. Choose it again." = "”Tauko” ei voinut käynnistyä. Valitse se uudelleen.";
+"The source camera could not start again. Choose the mode again, or choose Off." = "Lähdekamera ei voinut käynnistyä uudelleen. Valitse tila uudelleen tai valitse ”Pois”.";
+"The source camera did not send a picture, so Away keeps playing. Choose the mode again, or choose Off." = "Lähdekamera ei lähettänyt kuvaa, joten ”Tauko” jatkuu. Valitse tila uudelleen tai valitse ”Pois”.";
+
+/* Camera problems: state */
+"The camera is changing state. Try again in a moment." = "Kameran tila on vaihtumassa. Yritä hetken kuluttua uudelleen.";
+
+/* Camera problems: modes */
+"Away starts from Pass-through, Locked Gaze or Browser. Choose one of them first, then Away." = "”Tauko” alkaa tilasta ”Suora”, ”Locked Gaze” tai ”Selain”. Valitse ensin jokin niistä ja sitten ”Tauko”.";
+
+/* Camera problems: choice of camera */
+"The selected camera is unavailable. Reconnect it or choose another source camera." = "Valittu kamera ei ole käytettävissä. Liitä se uudelleen tai valitse toinen lähdekamera.";
+"Connect a webcam or an iPhone using Continuity Camera." = "Liitä verkkokamera tai iPhone käyttämällä Jatkuvuuskameraa.";
+
+/* Virtual camera problems */
+"The virtual camera service did not respond. Choose the mode again." = "Virtuaalikameran palvelu ei vastannut. Valitse tila uudelleen.";
+"The virtual camera connection was interrupted. Choose the mode again." = "Yhteys virtuaalikameraan katkesi. Valitse tila uudelleen.";
+"The virtual camera stopped responding. Choose the mode again." = "Virtuaalikamera lakkasi vastaamasta. Valitse tila uudelleen.";
+
+/* Virtual camera problems: start */
+"macOS has not connected the virtual camera yet. Wait a moment and choose the mode again." = "macOS ei ole vielä yhdistänyt virtuaalikameraa. Odota hetki ja valitse tila uudelleen.";
+
+/* Technical problem */
+"Locked Gaze ran into a technical problem (%@). Quit Locked Gaze and open it again." = "Locked Gazessa ilmeni tekninen ongelma (%@). Lopeta Locked Gaze ja avaa se uudelleen.";
+
+/* Widget */
+"Switch between Off, Pass-through, Locked Gaze and Away." = "Vaihda tilaa: ”Pois”, ”Suora”, ”Locked Gaze” tai ”Tauko”.";
+
+/* Control Center */
+"Locked Gaze ›" = "Locked Gaze ›";
+"Mode and Camera" = "Tila ja kamera";
+"Open a panel to switch the mode and choose the source camera." = "Avaa paneeli, jossa voit vaihtaa tilaa ja valita lähdekameran.";
+"Correct eye contact. Add Pass-through, Away, Browser and Off next to it for a full mode switch." = "Korjaa katsekontakti. Lisää viereen ”Suora”, ”Tauko”, ”Selain” ja ”Pois”, niin voit vaihtaa kaikkien tilojen välillä.";
+"Send your original camera through the Locked Gaze camera." = "Lähetä kamerasi alkuperäinen kuva Locked Gaze -kameran kautta.";
+"Locked Gaze Off" = "Locked Gaze pois päältä";
+"Stop the Locked Gaze camera." = "Pysäytä Locked Gaze -kamera.";
+"Show your Away avatar while you are away. If you have none yet, Locked Gaze asks you to create one." = "Näytä taukoavatarisi, kun olet poissa. Jos sinulla ei vielä ole avataria, Locked Gaze pyytää luomaan sen.";
+"Correct eye contact for meetings in your web browser only." = "Korjaa katsekontakti vain verkkoselaimen kokouksissa.";
+
+/* Shortcuts and Control Center actions */
+"Open Locked Gaze and try again." = "Avaa Locked Gaze ja yritä uudelleen.";
+"Choose Locked Gaze Mode" = "Valitse Locked Gazen tila";
+"Switch Locked Gaze off, to pass-through, to eye contact correction, to your Away avatar, or to eye contact correction for web browsers only." = "Laita Locked Gaze pois päältä tai vaihda kameran alkuperäiseen kuvaan, katsekontaktin korjaukseen, taukoavatariisi tai vain verkkoselaimissa toimivaan katsekontaktin korjaukseen.";
+"Set Locked Gaze" = "Vaihda tilaan Locked Gaze";
+"Turn eye contact correction on, or switch Locked Gaze off." = "Laita katsekontaktin korjaus päälle tai laita Locked Gaze pois päältä.";
+"Set Pass-through" = "Vaihda tilaan Suora";
+"Send the original camera through Locked Gaze, or switch Locked Gaze off." = "Lähetä kameran alkuperäinen kuva Locked Gazen kautta tai laita Locked Gaze pois päältä.";
+"Switch Locked Gaze Off" = "Laita Locked Gaze pois päältä";
+"Set Away" = "Vaihda tilaan Tauko";
+"Show your Away avatar while you are away, or switch Locked Gaze off." = "Näytä taukoavatarisi, kun olet poissa, tai laita Locked Gaze pois päältä.";
+"Set Browser" = "Vaihda tilaan Selain";
+"Correct eye contact for meetings in your web browser only, or switch Locked Gaze off." = "Korjaa katsekontakti vain verkkoselaimen kokouksissa tai laita Locked Gaze pois päältä.";
+"Show Locked Gaze Mode and Camera" = "Näytä Locked Gazen ”Tila ja kamera”";
+"Open a panel to switch the Locked Gaze mode and choose the source camera." = "Avaa paneeli, jossa voit vaihtaa Locked Gazen tilaa ja valita lähdekameran.";
+"Look at the dot and blink once" = "Katso pistettä ja räpäytä silmiäsi kerran";
+"Stay in view, alone, with nothing in front of your face" = "Pysy kuvassa yksin, eikä kasvojesi edessä saa olla mitään";
+"Ready" = "Valmis";
+"Done. You can step away." = "Valmis. Voit poistua.";
+"Locked Gaze could not see your face. Sit in front of the camera and choose Away again." = "Locked Gaze ei nähnyt kasvojasi. Istu kameran eteen ja valitse ”Tauko” uudelleen.";
+"Locked Gaze did not see you blink. Choose Away again, look at the dot and blink once." = "Locked Gaze ei havainnut silmänräpäystä. Valitse ”Tauko” uudelleen, katso pistettä ja räpäytä silmiäsi kerran.";
+"The camera stopped sending frames. Choose Away again." = "Kamera lakkasi lähettämästä kuvaa. Valitse ”Tauko” uudelleen.";
+"Choose Away once to see it here" = "Valitse ”Tauko” kerran, niin näet sen tässä";
+"Choose Away when you step away, look at the dot in the middle of the screen and blink once. The call sees your avatar while your camera rests. Choose Pass-through or Locked Gaze to come back." = "Kun poistut, valitse ”Tauko”, katso näytön keskellä olevaa pistettä ja räpäytä silmiäsi kerran. Muut puhelussa näkevät avatarisi ja kamerasi lepää. Palaa valitsemalla ”Suora” tai ”Locked Gaze”.";

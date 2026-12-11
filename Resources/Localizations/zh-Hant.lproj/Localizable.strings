@@ -1,0 +1,250 @@
+/* 繁體中文 (zh-Hant)
+   Left: the English text used in the code, do not change it. Right: the translation, edit it freely.
+   Keep %@, %lld and %d: they are replaced with a name or a number. */
+
+/* Mode names */
+"Off" = "關閉";
+"Pass-through" = "原始畫面";
+"Locked Gaze" = "Locked Gaze";
+"Away" = "暫離";
+"Browser" = "瀏覽器";
+
+/* Camera state and Dock badge */
+"Web" = "網頁";
+"Starting…" = "正在啟動⋯";
+"On" = "開啟";
+"Pass" = "原始";
+"Stopping…" = "正在停止⋯";
+
+/* Menu, alerts */
+"Source Camera" = "來源相機";
+"Application resources are missing." = "缺少App所需的檔案。";
+"Preview…" = "預覽⋯";
+"Set Up Google Chrome…" = "設定Google Chrome⋯";
+"Set Up Virtual Camera Again…" = "重新設定虛擬相機⋯";
+"Settings…" = "設定⋯";
+"🙏 Please Rate Our App" = "🙏 請為我們的App評分";
+"Quit Locked Gaze" = "結束Locked Gaze";
+"Locked Gaze is closing." = "正在結束Locked Gaze。";
+"This Mac blocks the Locked Gaze camera" = "這部Mac封鎖了Locked Gaze相機";
+"Use Locked Gaze in the Browser" = "在瀏覽器中使用Locked Gaze";
+"Not Now" = "稍後再說";
+"The virtual camera is ready. Choose Pass-through or Locked Gaze to use it in other apps." = "虛擬相機已就緒。選擇「原始畫面」或「Locked Gaze」，即可在其他App中使用。";
+"The camera did not start. Check the source camera, then choose Away again." = "相機未能啟動。請檢查來源相機，然後再次選擇「暫離」。";
+"Your microphone is in use" = "您的麥克風正在使用中";
+"Make sure you have muted it in the call, to avoid awkward situations. Away replaces only your video." = "請確認您已在通話中將麥克風靜音，以免發生尷尬的狀況。「暫離」只會取代視訊畫面，其他人仍聽得到您的聲音。";
+"Microphone" = "麥克風";
+"OK" = "好";
+"This Mac blocks the Locked Gaze virtual camera, so %@ is unavailable. Choose Browser to use Locked Gaze in meetings in your web browser, or choose Set Up Virtual Camera Again in the menu after your IT administrator allows it." = "這部Mac封鎖了Locked Gaze虛擬相機，因此無法使用「%@」。若要在網頁瀏覽器的會議中使用Locked Gaze，請選擇「瀏覽器」；或是在IT管理者允許後，從選單中選擇「重新設定虛擬相機」。";
+"Away starts from Pass-through or Locked Gaze. Choose one of them first, then Away." = "「暫離」必須從「原始畫面」或「Locked Gaze」開始。請先選擇其中一個，再選擇「暫離」。";
+"Set Up Google Chrome?" = "要設定Google Chrome嗎？";
+"To use Locked Gaze in web meetings in Chrome (Google Meet, Microsoft Teams, Zoom and others), add the Locked Gaze extension to Chrome. In Safari, turn on Locked Gaze Camera in Safari Settings > Extensions instead. You can do this later from the menu." = "若要在Chrome的網頁會議（Google Meet、Microsoft Teams、Zoom等）中使用Locked Gaze，請將Locked Gaze擴充功能加入Chrome。若使用Safari，請改在Safari設定 > 延伸功能中開啟Locked Gaze Camera。您也可以稍後再從選單中設定。";
+"Set Up Chrome…" = "設定Chrome⋯";
+
+/* Source Camera menu */
+"Automatic (System Preferred)" = "自動（系統偏好）";
+"Selected Camera Unavailable" = "無法使用所選的相機";
+"No Cameras Connected" = "未連接相機";
+
+/* Mode and Camera panel */
+"Hide Source Cameras" = "隱藏來源相機";
+"Show Source Cameras" = "顯示來源相機";
+"Mode" = "模式";
+
+/* What's New, permission window, About */
+"Apple M%@ or a newer chip" = "Apple M%@或以上版本的晶片";
+"Locked Gaze requires %@. This Mac has: %@." = "Locked Gaze需要%@。這部Mac的晶片：%@。";
+"Away wherever you switch modes" = "在任何切換模式的地方都能使用「暫離」";
+"Choose Away in the menu, the Mode and Camera panel, the widget or Control Center. If a microphone is in use, Locked Gaze reminds you to mute it in the call." = "在選單、「模式與相機」面板、小工具或控制中心選擇「暫離」。如果麥克風正在使用中，Locked Gaze會提醒您在通話中將它靜音。";
+"Natural Eye Movements" = "自然的眼部動作";
+"Choose it in Settings: your gaze stays on the camera but now and then moves a little, as people's eyes do, just below the camera or along a line of text. Settings can also show Browser mode." = "請在「設定」中選擇：您的視線會停留在相機上，但會像人的眼睛一樣偶爾稍微移動，看向相機稍下方或沿著一行文字移動。您也可以在「設定」中顯示瀏覽器模式。";
+"Kept only in memory" = "只保留在記憶體中";
+"The Away avatar is never saved and is gone when you quit Locked Gaze. During Away, your call receives it like your live video." = "暫離虛擬分身絕不會儲存，結束Locked Gaze後便會消失。「暫離」期間，通話會如同接收即時視訊般接收它。";
+"Private by design" = "以保護隱私為設計原則";
+"Cancel" = "取消";
+"Check Again" = "再次檢查";
+"Your camera frames stay on your Mac." = "相機畫面不會離開您的Mac。";
+"Keep your eyes on the conversation." = "讓視線始終留在對話中。";
+"Version %@" = "版本%@";
+"On-device" = "裝置端處理";
+"Private" = "私密";
+"Offline" = "離線";
+"Stay present. Stay yourself." = "專注當下，展現自我。";
+"A little help with eye contact, so you can focus on the people on your screen." = "助您輕鬆保持眼神交流，讓您專注於螢幕上的人。";
+"No video uploads. No saved recordings: your Away avatar stays in memory until you quit." = "不上傳影片，也不儲存錄影：暫離虛擬分身只會保留在記憶體中，直到您結束App。";
+"Follow on GitHub" = "在GitHub上追蹤";
+"Open github.com/albond/locked-gaze in your browser" = "在瀏覽器中打開github.com/albond/locked-gaze";
+"Follow Locked Gaze on GitHub" = "在GitHub上追蹤Locked Gaze";
+"Made for Mac by albond" = "由albond專為Mac打造";
+
+/* What's New window */
+"What's New" = "新功能";
+"Locked Gaze %@" = "Locked Gaze %@";
+"Continue" = "繼續";
+"What's New in Locked Gaze" = "Locked Gaze的新功能";
+
+/* Settings */
+"Settings" = "設定";
+"About" = "關於";
+"Eye Movements" = "眼部動作";
+"Your gaze stays exactly on the camera." = "您的視線會始終準確對著相機。";
+"Your gaze stays on the camera, but now and then moves a little, as people's eyes do: just below the camera, or along a line of text, then back." = "您的視線會停留在相機上，但會像人的眼睛一樣偶爾稍微移動：看向相機稍下方或沿著一行文字移動，然後回到原處。";
+"Reading direction" = "閱讀方向";
+"Browser Mode" = "瀏覽器模式";
+"Show Browser mode" = "顯示瀏覽器模式";
+"Always on here: your Mac's management blocks the Locked Gaze camera, so meetings in Safari or Chrome are the way to use Locked Gaze." = "在這部Mac上一律開啟：Mac的管理設定封鎖了Locked Gaze相機，因此需透過Safari或Chrome中的會議來使用Locked Gaze。";
+"Use Locked Gaze in meetings in Safari or Chrome, without the Locked Gaze camera. Adds Browser to the menu and the Mode and Camera panel." = "不需要Locked Gaze相機，即可在Safari或Chrome的會議中使用Locked Gaze。此選項會將「瀏覽器」加入選單和「模式與相機」面板。";
+"Changes apply right away, also during a call." = "變更會立即套用，通話期間也一樣。";
+"Locked Gaze Settings" = "Locked Gaze設定";
+
+/* Settings: choices */
+"Look Straight" = "直視";
+"Left to Right" = "由左至右";
+"Right to Left" = "由右至左";
+
+/* Preview window */
+"Preview" = "預覽";
+"Original" = "原始畫面";
+"Preview frames stay on your Mac and are never saved." = "預覽畫面不會離開您的Mac，也絕不會儲存。";
+"Away: calls see the avatar on the right while you are away." = "暫離：您離開時，通話中的其他人會看到右側的虛擬分身。";
+"Locked Gaze is off. Choose Locked Gaze to send the view on the right to calls." = "Locked Gaze已關閉。選擇「Locked Gaze」即可將右側的畫面傳送到通話。";
+"Locked Gaze is off. Choose Browser to send the view on the right to calls." = "Locked Gaze已關閉。選擇「瀏覽器」即可將右側的畫面傳送到通話。";
+"Pass-through: calls receive the original view on the left." = "原始畫面：通話會接收左側的原始畫面。";
+"Calls using the Locked Gaze camera see the view on the right." = "使用Locked Gaze相機的通話會顯示右側的畫面。";
+"Away: calls see your avatar while your camera rests." = "暫離：相機休息期間，通話中的其他人會看到您的虛擬分身。";
+"Browser: meetings in your web browser that choose Locked Gaze Camera see the view on the right." = "瀏覽器：在網頁瀏覽器的會議中選擇Locked Gaze Camera後，會議會顯示右側的畫面。";
+"View" = "顯示";
+"Show the corrected camera or your Away avatar on the right" = "在右側顯示校正後的相機畫面或暫離虛擬分身";
+"Source camera for the preview and the Locked Gaze camera" = "用於預覽和Locked Gaze相機的來源相機";
+"Locked Gaze view" = "Locked Gaze畫面";
+"Original camera view" = "相機原始畫面";
+"Starting camera…" = "正在啟動相機⋯";
+"Preview unavailable" = "無法使用預覽";
+"Locked Gaze Preview" = "Locked Gaze預覽";
+
+/* Away */
+"Done" = "完成";
+
+/* Away problems */
+"The Away avatar could not be created or shown (error %d)." = "無法建立或顯示暫離虛擬分身（錯誤%d）。";
+
+/* Permission windows */
+"Camera Access Required" = "需要相機取用權限";
+"Camera access is restricted on this Mac. Check Screen Time, or ask your device administrator. After access is allowed, click Check Again." = "這部Mac限制了相機的取用權限。請檢查「螢幕使用時間」，或詢問裝置管理者。允許取用後，請按一下「再次檢查」。";
+"Turn on Locked Gaze in System Settings > Privacy & Security > Camera. Then click Check Again to continue." = "請在系統設定 > 隱私權與安全性 > 相機中開啟Locked Gaze，然後按一下「再次檢查」來繼續。";
+"Open Camera Extensions and turn on Locked Gaze. Then return here and click Check Again." = "請打開「相機延伸功能」並開啟Locked Gaze，然後回到這裡並按一下「再次檢查」。";
+"Open Camera Extensions…" = "打開「相機延伸功能」⋯";
+"Open Privacy & Security and allow the Locked Gaze camera extension. Then return here and click Check Again." = "請打開「隱私權與安全性」並允許Locked Gaze相機延伸功能，然後回到這裡並按一下「再次檢查」。";
+"Open Privacy & Security…" = "打開「隱私權與安全性」⋯";
+"Camera Extension Approval Required" = "需要核准相機延伸功能";
+"Open System Settings…" = "打開「系統設定」⋯";
+
+/* Camera extension */
+"Allow the Locked Gaze camera extension in System Settings, then click Check Again. On macOS 15 or later, open General > Login Items & Extensions > Camera Extensions. On macOS 14, open Privacy & Security." = "請在「系統設定」中允許Locked Gaze相機延伸功能，然後按一下「再次檢查」。在macOS 15或以上版本中，請打開一般 > 登入項目與延伸功能 > 相機延伸功能。在macOS 14中，請打開「隱私權與安全性」。";
+"Restart your Mac to finish installing the camera extension." = "請重新啟動Mac來完成安裝相機延伸功能。";
+"Your organization's policy for this Mac blocks the Locked Gaze camera extension, so other apps can't use the Locked Gaze camera. Ask your IT administrator to allow this system extension: %@. Choose Browser to use Locked Gaze in meetings in your web browser; Preview still works." = "您的組織針對這部Mac的政策封鎖了Locked Gaze相機延伸功能，因此其他App無法使用Locked Gaze相機。請要求IT管理者允許此系統延伸功能：%@。若要在網頁瀏覽器的會議中使用Locked Gaze，請選擇「瀏覽器」；「預覽」仍可使用。";
+
+/* Chrome setup window */
+"Save the Locked Gaze Extension for Chrome" = "儲存Chrome適用的Locked Gaze擴充功能";
+"Choose where to keep the extension folder. Chrome loads it from here, so keep the folder; Locked Gaze updates it after app updates." = "請選擇擴充功能檔案夾的存放位置。Chrome會從這裡載入擴充功能，因此請保留檔案夾；App更新後，Locked Gaze會更新其中的內容。";
+"Save" = "儲存";
+"Connect Google Chrome" = "連接Google Chrome";
+"Click Save so that the Locked Gaze extension in Google Chrome can receive video from Locked Gaze. The file tells Chrome where the Locked Gaze helper is; nothing leaves your Mac." = "按一下「儲存」，讓Google Chrome中的Locked Gaze擴充功能可以接收來自Locked Gaze的視訊。此檔案會告訴Chrome，Locked Gaze輔助程式位於何處；任何資料都不會離開您的Mac。";
+"Add Locked Gaze to Chrome" = "將Locked Gaze加入Chrome";
+"Do these steps once, in order." = "請依序完成下列步驟，只需操作一次。";
+"Save the extension folder" = "儲存擴充功能檔案夾";
+"Saved to %@. Keep this folder: Chrome loads the extension from it." = "已儲存到%@。請保留此檔案夾：Chrome會從中載入擴充功能。";
+"Locked Gaze includes the Chrome extension. Choose where to save its folder, for example Documents." = "Locked Gaze已包含Chrome擴充功能。請選擇檔案夾的儲存位置，例如「文件」。";
+"Save Extension Folder…" = "儲存擴充功能檔案夾⋯";
+"Show in Finder" = "顯示於Finder";
+"Save Elsewhere…" = "儲存到其他位置⋯";
+"Let Chrome start Locked Gaze" = "允許Chrome啟動Locked Gaze";
+"Done. Chrome can reach Locked Gaze on this Mac; nothing goes online." = "已完成。Chrome可以連接這部Mac上的Locked Gaze；不會將任何內容傳送到網路上。";
+"Save a small file in Chrome's folder; the save window opens there with the name filled in. Just click Save." = "在Chrome的檔案夾中儲存一個小檔案；儲存視窗會直接打開該檔案夾並填好名稱。只需按一下「儲存」。";
+"Allow Chrome…" = "允許Chrome⋯";
+"Open Chrome's Extensions page" = "打開Chrome的「擴充功能」頁面";
+"Chrome does not let apps open this page, so go there by its address: click Chrome's address bar, paste with ⌘V and press Return." = "Chrome不允許App打開此頁面，因此請透過網址前往：按一下Chrome的網址列，按下⌘V貼上，然後按下Return鍵。";
+"Copied — Open Chrome Again" = "已拷貝 — 再次打開Chrome";
+"Copy Address and Open Chrome" = "拷貝網址並打開Chrome";
+"Turn on Developer mode" = "開啟「開發人員模式」";
+"The switch is in the top-right corner of that page." = "開關位於該頁面的右上角。";
+"Click Load unpacked" = "按一下「載入未封裝項目」";
+"Choose the folder you saved in step 1: %@." = "選擇您在步驟1中儲存的檔案夾：%@。";
+"Choose the folder you saved in step 1." = "選擇您在步驟1中儲存的檔案夾。";
+"Pick the camera in your meeting" = "在會議中選擇相機";
+"In Google Meet, Microsoft Teams, Zoom, Webex, Jitsi, Whereby, Slack or Discord in Chrome, choose Locked Gaze Camera, with Browser selected in Locked Gaze. Chrome asks once per site to allow the camera." = "在Locked Gaze中選擇「瀏覽器」後，在Chrome的Google Meet、Microsoft Teams、Zoom、Webex、Jitsi、Whereby、Slack或Discord中選擇Locked Gaze Camera。Chrome會針對每個網站詢問一次是否允許使用相機。";
+"Copy" = "拷貝";
+"Copy the address" = "拷貝網址";
+"Address: chrome://extensions" = "網址：chrome://extensions";
+"Step %lld, done" = "步驟%lld，已完成";
+"Step %lld" = "步驟%lld";
+
+/* Camera problems */
+"Turn on Locked Gaze in System Settings > Privacy & Security > Camera." = "請在系統設定 > 隱私權與安全性 > 相機中開啟Locked Gaze。";
+"Could not connect to the camera." = "無法連接相機。";
+"The camera could not start." = "相機無法啟動。";
+"The camera stream was interrupted. Reconnect your camera and choose the mode again." = "相機的視訊串流已中斷。請重新連接相機，然後再次選擇模式。";
+"The source camera was disconnected." = "來源相機已中斷連接。";
+"Away could not start. Choose it again." = "「暫離」無法啟動。請再選擇一次。";
+"The source camera could not start again. Choose the mode again, or choose Off." = "來源相機無法重新啟動。請再次選擇模式，或選擇「關閉」。";
+"The source camera did not send a picture, so Away keeps playing. Choose the mode again, or choose Off." = "來源相機未傳送畫面，因此「暫離」會繼續播放。請再次選擇模式，或選擇「關閉」。";
+
+/* Camera problems: state */
+"The camera is changing state. Try again in a moment." = "相機正在切換狀態。請稍後再試一次。";
+
+/* Camera problems: modes */
+"Away starts from Pass-through, Locked Gaze or Browser. Choose one of them first, then Away." = "「暫離」必須從「原始畫面」、「Locked Gaze」或「瀏覽器」開始。請先選擇其中一個，再選擇「暫離」。";
+
+/* Camera problems: choice of camera */
+"The selected camera is unavailable. Reconnect it or choose another source camera." = "無法使用所選的相機。請重新連接，或選擇其他來源相機。";
+"Connect a webcam or an iPhone using Continuity Camera." = "請連接網路攝影機，或透過「接續互通相機」使用iPhone。";
+
+/* Virtual camera problems */
+"The virtual camera service did not respond. Choose the mode again." = "虛擬相機服務沒有回應。請再次選擇模式。";
+"The virtual camera connection was interrupted. Choose the mode again." = "虛擬相機的連線已中斷。請再次選擇模式。";
+"The virtual camera stopped responding. Choose the mode again." = "虛擬相機已停止回應。請再次選擇模式。";
+
+/* Virtual camera problems: start */
+"macOS has not connected the virtual camera yet. Wait a moment and choose the mode again." = "macOS尚未連接虛擬相機。請稍候片刻，然後再次選擇模式。";
+
+/* Technical problem */
+"Locked Gaze ran into a technical problem (%@). Quit Locked Gaze and open it again." = "Locked Gaze發生技術問題（%@）。請結束Locked Gaze，然後重新打開。";
+
+/* Widget */
+"Switch between Off, Pass-through, Locked Gaze and Away." = "在「關閉」、「原始畫面」、「Locked Gaze」和「暫離」之間切換。";
+
+/* Control Center */
+"Locked Gaze ›" = "Locked Gaze ›";
+"Mode and Camera" = "模式與相機";
+"Open a panel to switch the mode and choose the source camera." = "打開面板來切換模式並選擇來源相機。";
+"Correct eye contact. Add Pass-through, Away, Browser and Off next to it for a full mode switch." = "校正眼神交流。在旁邊加入「原始畫面」、「暫離」、「瀏覽器」和「關閉」，即可切換所有模式。";
+"Send your original camera through the Locked Gaze camera." = "透過Locked Gaze相機傳送相機的原始畫面。";
+"Locked Gaze Off" = "Locked Gaze關閉";
+"Stop the Locked Gaze camera." = "停止Locked Gaze相機。";
+"Show your Away avatar while you are away. If you have none yet, Locked Gaze asks you to create one." = "在您離開時顯示暫離虛擬分身。如果還沒有，Locked Gaze會請您建立一個。";
+"Correct eye contact for meetings in your web browser only." = "僅在網頁瀏覽器的會議中校正眼神交流。";
+
+/* Shortcuts and Control Center actions */
+"Open Locked Gaze and try again." = "請打開Locked Gaze，然後再試一次。";
+"Choose Locked Gaze Mode" = "選擇Locked Gaze模式";
+"Switch Locked Gaze off, to pass-through, to eye contact correction, to your Away avatar, or to eye contact correction for web browsers only." = "關閉Locked Gaze，或將其切換為原始畫面、眼神交流校正、暫離虛擬分身，或僅用於網頁瀏覽器的眼神交流校正。";
+"Set Locked Gaze" = "設定Locked Gaze";
+"Turn eye contact correction on, or switch Locked Gaze off." = "開啟眼神交流校正，或關閉Locked Gaze。";
+"Set Pass-through" = "設為「原始畫面」";
+"Send the original camera through Locked Gaze, or switch Locked Gaze off." = "透過Locked Gaze傳送相機的原始畫面，或關閉Locked Gaze。";
+"Switch Locked Gaze Off" = "關閉Locked Gaze";
+"Set Away" = "設為「暫離」";
+"Show your Away avatar while you are away, or switch Locked Gaze off." = "在您離開時顯示暫離虛擬分身，或關閉Locked Gaze。";
+"Set Browser" = "設為「瀏覽器」";
+"Correct eye contact for meetings in your web browser only, or switch Locked Gaze off." = "僅在網頁瀏覽器的會議中校正眼神交流，或關閉Locked Gaze。";
+"Show Locked Gaze Mode and Camera" = "顯示Locked Gaze「模式與相機」";
+"Open a panel to switch the Locked Gaze mode and choose the source camera." = "打開面板來切換Locked Gaze模式並選擇來源相機。";
+"Look at the dot and blink once" = "請看著圓點並眨一次眼";
+"Stay in view, alone, with nothing in front of your face" = "請獨自留在畫面內，臉部前方不要有任何遮擋物";
+"Ready" = "準備好了";
+"Done. You can step away." = "完成。您可以離開了。";
+"Locked Gaze could not see your face. Sit in front of the camera and choose Away again." = "Locked Gaze無法看到您的臉。請坐在相機前，再選擇一次「暫離」。";
+"Locked Gaze did not see you blink. Choose Away again, look at the dot and blink once." = "Locked Gaze沒有偵測到您眨眼。請再選擇一次「暫離」，看著圓點並眨一次眼。";
+"The camera stopped sending frames. Choose Away again." = "相機已停止傳送畫面。請再選擇一次「暫離」。";
+"Choose Away once to see it here" = "選擇一次「暫離」即可在此查看";
+"Choose Away when you step away, look at the dot in the middle of the screen and blink once. The call sees your avatar while your camera rests. Choose Pass-through or Locked Gaze to come back." = "離開時請選擇「暫離」，看著螢幕中央的圓點並眨一次眼。相機休息期間，通話中的其他人會看到您的虛擬分身。回來後，請選擇「原始畫面」或「Locked Gaze」。";

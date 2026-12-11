@@ -4,10 +4,10 @@ import ImageIO
 import UniformTypeIdentifiers
 import Security
 
-// Chrome Native Messaging host for the Locked Gaze browser camera (LG-009).
+// Chrome Native Messaging host for the Locked Gaze browser camera.
 // Chrome starts it over stdio. With source "app" it subscribes to the running Locked Gaze
 // over a local Mach port and forwards its JPEG frames; with source "synthetic" it draws
-// test frames for transport measurements. It never opens a camera, reads files or uses
+// a test picture. It never opens a camera, reads files or uses
 // the network, and sends nothing from the browser to Locked Gaze except its own port name.
 
 let width = 1280, height = 720
@@ -39,9 +39,9 @@ func send(_ object: [String: Any]) {
     if let data = try? JSONSerialization.data(withJSONObject: object) { send(data) }
 }
 
-// Low-amplitude noise makes JPEG size closer to a real webcam frame than a flat test card.
+// Low-amplitude noise gives a JPEG size close to a real webcam frame.
 let noise: CGImage = {
-    // Half-resolution noise, smoothly upscaled: closer to webcam sensor noise than per-pixel noise.
+    // Half-resolution noise, smoothly upscaled, like webcam sensor noise.
     let w = width / 2, h = height / 2
     var bytes = [UInt8](repeating: 0, count: w * h)
     var state: UInt32 = 0x9E3779B9
@@ -145,7 +145,7 @@ final class AppLink {
         sendFrame(seq: frame.seq, t0: frame.captureMs, render: 0, encode: frame.encodeMs, skipped: 0, jpeg: frame.jpeg)
     }, onConnection: { connected in
         if connected { send(["status": "connected"]) }
-        else { send(["error": "Choose Browser in the Locked Gaze menu"]) }
+        else { send(["error": "Choose Browser in the Locked Gaze menu", "code": "chooseBrowser"]) }
     })
     private var running = false
 

@@ -32,7 +32,7 @@ precondition(reader.mode { _ in false } == .off, "An exited host must not leave 
 try reader.publish(mode: .off, processID: 42)
 precondition(reader.mode { _ in preconditionFailure("An Off snapshot must not query a host") } == .off)
 try Data(#"{"active":true,"processID":42}"#.utf8).write(to: url)
-precondition(reader.mode { _ in true } == .off, "A snapshot from 1.0.1 reads as Off")
+precondition(reader.mode { _ in true } == .off, "An older snapshot reads as Off")
 precondition(!reader.virtualCameraBlocked, "A snapshot without the flag is not blocked")
 try Data("invalid snapshot".utf8).write(to: url)
 precondition(reader.mode { _ in true } == .off, "Corrupt state must fail closed")

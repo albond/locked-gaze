@@ -1,0 +1,250 @@
+/* 한국어 (ko)
+   Left: the English text used in the code, do not change it. Right: the translation, edit it freely.
+   Keep %@, %lld and %d: they are replaced with a name or a number. */
+
+/* Mode names */
+"Off" = "끔";
+"Pass-through" = "원본";
+"Locked Gaze" = "Locked Gaze";
+"Away" = "자리 비움";
+"Browser" = "브라우저";
+
+/* Camera state and Dock badge */
+"Web" = "웹";
+"Starting…" = "시작 중…";
+"On" = "켬";
+"Pass" = "원본";
+"Stopping…" = "중단 중…";
+
+/* Menu, alerts */
+"Source Camera" = "소스 카메라";
+"Application resources are missing." = "앱에 필요한 파일이 없습니다.";
+"Preview…" = "미리보기…";
+"Set Up Google Chrome…" = "Google Chrome 설정…";
+"Set Up Virtual Camera Again…" = "가상 카메라 다시 설정…";
+"Settings…" = "설정…";
+"🙏 Please Rate Our App" = "🙏 앱을 평가해 주세요";
+"Quit Locked Gaze" = "Locked Gaze 종료";
+"Locked Gaze is closing." = "Locked Gaze를 종료하는 중입니다.";
+"This Mac blocks the Locked Gaze camera" = "이 Mac에서 Locked Gaze 카메라가 차단되어 있음";
+"Use Locked Gaze in the Browser" = "브라우저에서 Locked Gaze 사용하기";
+"Not Now" = "지금 안 함";
+"The virtual camera is ready. Choose Pass-through or Locked Gaze to use it in other apps." = "가상 카메라가 준비되었습니다. 다른 앱에서 사용하려면 ‘원본’ 또는 ‘Locked Gaze’를 선택하십시오.";
+"The camera did not start. Check the source camera, then choose Away again." = "카메라가 시작되지 않았습니다. 소스 카메라를 확인한 다음 ‘자리 비움’을 다시 선택하십시오.";
+"Your microphone is in use" = "마이크가 사용 중입니다";
+"Make sure you have muted it in the call, to avoid awkward situations. Away replaces only your video." = "난처한 상황이 생기지 않도록 통화에서 마이크 소리를 껐는지 확인하십시오. ‘자리 비움’은 비디오만 대체합니다. 소리는 상대방에게 계속 들립니다.";
+"Microphone" = "마이크";
+"OK" = "확인";
+"This Mac blocks the Locked Gaze virtual camera, so %@ is unavailable. Choose Browser to use Locked Gaze in meetings in your web browser, or choose Set Up Virtual Camera Again in the menu after your IT administrator allows it." = "이 Mac에서 Locked Gaze 가상 카메라가 차단되어 있어 ‘%@’ 모드를 사용할 수 없습니다. 웹 브라우저 회의에서 Locked Gaze를 사용하려면 ‘브라우저’를 선택하십시오. 또는 IT 관리자가 허용한 후 메뉴에서 ‘가상 카메라 다시 설정’을 선택하십시오.";
+"Away starts from Pass-through or Locked Gaze. Choose one of them first, then Away." = "‘자리 비움’은 ‘원본’ 또는 ‘Locked Gaze’에서 시작됩니다. 먼저 둘 중 하나를 선택한 다음 ‘자리 비움’을 선택하십시오.";
+"Set Up Google Chrome?" = "Google Chrome 설정을 시작하겠습니까?";
+"To use Locked Gaze in web meetings in Chrome (Google Meet, Microsoft Teams, Zoom and others), add the Locked Gaze extension to Chrome. In Safari, turn on Locked Gaze Camera in Safari Settings > Extensions instead. You can do this later from the menu." = "Chrome의 웹 회의(Google Meet, Microsoft Teams, Zoom 등)에서 Locked Gaze를 사용하려면 Chrome에 Locked Gaze 확장 프로그램을 추가하십시오. Safari에서는 대신 Safari 설정 > 확장 프로그램에서 Locked Gaze Camera를 켜십시오. 나중에 메뉴에서 설정할 수도 있습니다.";
+"Set Up Chrome…" = "Chrome 설정…";
+
+/* Source Camera menu */
+"Automatic (System Preferred)" = "자동(시스템 기본 카메라)";
+"Selected Camera Unavailable" = "선택한 카메라를 사용할 수 없음";
+"No Cameras Connected" = "연결된 카메라 없음";
+
+/* Mode and Camera panel */
+"Hide Source Cameras" = "소스 카메라 가리기";
+"Show Source Cameras" = "소스 카메라 보기";
+"Mode" = "모드";
+
+/* What's New, permission window, About */
+"Apple M%@ or a newer chip" = "Apple M%@ 이상의 칩";
+"Locked Gaze requires %@. This Mac has: %@." = "Locked Gaze 사용에 필요한 사양: %@. 이 Mac의 칩: %@.";
+"Away wherever you switch modes" = "모드를 전환하는 모든 곳에서 ‘자리 비움’ 사용";
+"Choose Away in the menu, the Mode and Camera panel, the widget or Control Center. If a microphone is in use, Locked Gaze reminds you to mute it in the call." = "메뉴, ‘모드 및 카메라’ 패널, 위젯 또는 제어 센터에서 ‘자리 비움’을 선택하십시오. 마이크가 사용 중이면 Locked Gaze가 통화에서 마이크 소리를 끄도록 알려 줍니다.";
+"Natural Eye Movements" = "자연스러운 눈 움직임";
+"Choose it in Settings: your gaze stays on the camera but now and then moves a little, as people's eyes do, just below the camera or along a line of text. Settings can also show Browser mode." = "설정에서 선택하십시오. 시선은 카메라에 머무르면서 사람의 눈이 그렇듯 가끔 카메라 바로 아래나 글줄을 따라 조금씩 움직입니다. 설정에서 브라우저 모드를 표시할 수도 있습니다.";
+"Kept only in memory" = "메모리에만 보관";
+"The Away avatar is never saved and is gone when you quit Locked Gaze. During Away, your call receives it like your live video." = "자리 비움 아바타는 저장되지 않으며 Locked Gaze를 종료하면 사라집니다. ‘자리 비움’ 중에는 아바타가 실시간 비디오와 똑같이 통화에 전송됩니다.";
+"Private by design" = "개인정보를 보호하는 설계";
+"Cancel" = "취소";
+"Check Again" = "다시 확인";
+"Your camera frames stay on your Mac." = "카메라 영상은 사용자의 Mac에만 머무릅니다.";
+"Keep your eyes on the conversation." = "시선은 언제나 대화에.";
+"Version %@" = "버전 %@";
+"On-device" = "기기 내 처리";
+"Private" = "비공개";
+"Offline" = "오프라인";
+"Stay present. Stay yourself." = "대화에 집중하고, 나답게.";
+"A little help with eye contact, so you can focus on the people on your screen." = "눈맞춤을 살짝 도와드립니다. 화면 속 사람들에게 집중하십시오.";
+"No video uploads. No saved recordings: your Away avatar stays in memory until you quit." = "비디오를 업로드하거나 녹화본을 저장하지 않습니다. 자리 비움 아바타는 종료할 때까지 메모리에만 남아 있습니다.";
+"Follow on GitHub" = "GitHub에서 팔로우";
+"Open github.com/albond/locked-gaze in your browser" = "브라우저에서 github.com/albond/locked-gaze 열기";
+"Follow Locked Gaze on GitHub" = "GitHub에서 Locked Gaze 팔로우";
+"Made for Mac by albond" = "albond가 Mac용으로 제작";
+
+/* What's New window */
+"What's New" = "새로운 기능";
+"Locked Gaze %@" = "Locked Gaze %@";
+"Continue" = "계속";
+"What's New in Locked Gaze" = "Locked Gaze의 새로운 기능";
+
+/* Settings */
+"Settings" = "설정";
+"About" = "정보";
+"Eye Movements" = "눈 움직임";
+"Your gaze stays exactly on the camera." = "시선이 항상 카메라를 정확히 향합니다.";
+"Your gaze stays on the camera, but now and then moves a little, as people's eyes do: just below the camera, or along a line of text, then back." = "시선은 카메라에 머무르면서 사람의 눈이 그렇듯 가끔 조금씩 움직입니다. 카메라 바로 아래나 글줄을 따라 움직였다가 다시 돌아옵니다.";
+"Reading direction" = "읽는 방향";
+"Browser Mode" = "브라우저 모드";
+"Show Browser mode" = "브라우저 모드 보기";
+"Always on here: your Mac's management blocks the Locked Gaze camera, so meetings in Safari or Chrome are the way to use Locked Gaze." = "여기서는 항상 켜져 있습니다. Mac의 관리 설정에서 Locked Gaze 카메라를 차단하므로 Safari 또는 Chrome의 회의에서 Locked Gaze를 사용할 수 있습니다.";
+"Use Locked Gaze in meetings in Safari or Chrome, without the Locked Gaze camera. Adds Browser to the menu and the Mode and Camera panel." = "Locked Gaze 카메라 없이 Safari 또는 Chrome의 회의에서 Locked Gaze를 사용합니다. 메뉴와 ‘모드 및 카메라’ 패널에 ‘브라우저’가 추가됩니다.";
+"Changes apply right away, also during a call." = "변경 사항은 통화 중에도 바로 적용됩니다.";
+"Locked Gaze Settings" = "Locked Gaze 설정";
+
+/* Settings: choices */
+"Look Straight" = "정면 응시";
+"Left to Right" = "왼쪽에서 오른쪽";
+"Right to Left" = "오른쪽에서 왼쪽";
+
+/* Preview window */
+"Preview" = "미리보기";
+"Original" = "원본";
+"Preview frames stay on your Mac and are never saved." = "미리보기 영상은 사용자의 Mac에만 머무르며 저장되지 않습니다.";
+"Away: calls see the avatar on the right while you are away." = "자리 비움: 자리를 비운 동안 상대방에게 오른쪽 아바타가 보입니다.";
+"Locked Gaze is off. Choose Locked Gaze to send the view on the right to calls." = "Locked Gaze가 꺼져 있습니다. 오른쪽 화면을 통화에 보내려면 ‘Locked Gaze’를 선택하십시오.";
+"Locked Gaze is off. Choose Browser to send the view on the right to calls." = "Locked Gaze가 꺼져 있습니다. 오른쪽 화면을 통화에 보내려면 ‘브라우저’를 선택하십시오.";
+"Pass-through: calls receive the original view on the left." = "원본: 통화에 왼쪽의 원본 화면이 전송됩니다.";
+"Calls using the Locked Gaze camera see the view on the right." = "Locked Gaze 카메라를 사용하는 통화에 오른쪽 화면이 보입니다.";
+"Away: calls see your avatar while your camera rests." = "자리 비움: 카메라가 쉬는 동안 상대방에게 내 아바타가 보입니다.";
+"Browser: meetings in your web browser that choose Locked Gaze Camera see the view on the right." = "브라우저: Locked Gaze Camera를 선택한 웹 브라우저 회의에 오른쪽 화면이 보입니다.";
+"View" = "보기";
+"Show the corrected camera or your Away avatar on the right" = "보정된 카메라 화면 또는 자리 비움 아바타를 오른쪽에 표시";
+"Source camera for the preview and the Locked Gaze camera" = "미리보기 및 Locked Gaze 카메라에 사용할 소스 카메라";
+"Locked Gaze view" = "Locked Gaze 화면";
+"Original camera view" = "원본 카메라 화면";
+"Starting camera…" = "카메라 시작 중…";
+"Preview unavailable" = "미리보기를 사용할 수 없음";
+"Locked Gaze Preview" = "Locked Gaze 미리보기";
+
+/* Away */
+"Done" = "완료";
+
+/* Away problems */
+"The Away avatar could not be created or shown (error %d)." = "자리 비움 아바타를 만들거나 표시할 수 없습니다(오류 %d).";
+
+/* Permission windows */
+"Camera Access Required" = "카메라 접근 권한 필요";
+"Camera access is restricted on this Mac. Check Screen Time, or ask your device administrator. After access is allowed, click Check Again." = "이 Mac에서 카메라 접근이 제한되어 있습니다. 스크린 타임을 확인하거나 기기 관리자에게 문의하십시오. 접근이 허용되면 ‘다시 확인’을 클릭하십시오.";
+"Turn on Locked Gaze in System Settings > Privacy & Security > Camera. Then click Check Again to continue." = "시스템 설정 > 개인정보 보호 및 보안 > 카메라에서 Locked Gaze를 켜십시오. 그런 다음 ‘다시 확인’을 클릭하여 계속하십시오.";
+"Open Camera Extensions and turn on Locked Gaze. Then return here and click Check Again." = "‘카메라 확장 프로그램’을 열고 Locked Gaze를 켜십시오. 그런 다음 여기로 돌아와 ‘다시 확인’을 클릭하십시오.";
+"Open Camera Extensions…" = "카메라 확장 프로그램 열기…";
+"Open Privacy & Security and allow the Locked Gaze camera extension. Then return here and click Check Again." = "‘개인정보 보호 및 보안’을 열고 Locked Gaze 카메라 확장 프로그램을 허용하십시오. 그런 다음 여기로 돌아와 ‘다시 확인’을 클릭하십시오.";
+"Open Privacy & Security…" = "개인정보 보호 및 보안 열기…";
+"Camera Extension Approval Required" = "카메라 확장 프로그램 승인 필요";
+"Open System Settings…" = "시스템 설정 열기…";
+
+/* Camera extension */
+"Allow the Locked Gaze camera extension in System Settings, then click Check Again. On macOS 15 or later, open General > Login Items & Extensions > Camera Extensions. On macOS 14, open Privacy & Security." = "시스템 설정에서 Locked Gaze 카메라 확장 프로그램을 허용한 다음 ‘다시 확인’을 클릭하십시오. macOS 15 이상에서는 일반 > 로그인 항목 및 확장 프로그램 > 카메라 확장 프로그램을 여십시오. macOS 14에서는 ‘개인정보 보호 및 보안’을 여십시오.";
+"Restart your Mac to finish installing the camera extension." = "카메라 확장 프로그램 설치를 완료하려면 Mac을 재시동하십시오.";
+"Your organization's policy for this Mac blocks the Locked Gaze camera extension, so other apps can't use the Locked Gaze camera. Ask your IT administrator to allow this system extension: %@. Choose Browser to use Locked Gaze in meetings in your web browser; Preview still works." = "조직의 정책에 따라 이 Mac에서 Locked Gaze 카메라 확장 프로그램이 차단되어 다른 앱에서 Locked Gaze 카메라를 사용할 수 없습니다. IT 관리자에게 다음 시스템 확장 프로그램을 허용하도록 요청하십시오: %@. 웹 브라우저 회의에서 Locked Gaze를 사용하려면 ‘브라우저’를 선택하십시오. ‘미리보기’는 계속 사용할 수 있습니다.";
+
+/* Chrome setup window */
+"Save the Locked Gaze Extension for Chrome" = "Chrome용 Locked Gaze 확장 프로그램 저장";
+"Choose where to keep the extension folder. Chrome loads it from here, so keep the folder; Locked Gaze updates it after app updates." = "확장 프로그램 폴더를 보관할 위치를 선택하십시오. Chrome이 여기에서 확장 프로그램을 로드하므로 폴더를 삭제하지 마십시오. 앱을 업데이트하면 Locked Gaze가 폴더도 업데이트합니다.";
+"Save" = "저장";
+"Connect Google Chrome" = "Google Chrome 연결";
+"Click Save so that the Locked Gaze extension in Google Chrome can receive video from Locked Gaze. The file tells Chrome where the Locked Gaze helper is; nothing leaves your Mac." = "‘저장’을 클릭하면 Google Chrome의 Locked Gaze 확장 프로그램이 Locked Gaze에서 비디오를 받을 수 있습니다. 이 파일은 Chrome에 Locked Gaze 보조 프로그램의 위치를 알려 줍니다. 어떤 데이터도 Mac 밖으로 나가지 않습니다.";
+"Add Locked Gaze to Chrome" = "Chrome에 Locked Gaze 추가";
+"Do these steps once, in order." = "다음 단계를 순서대로 한 번만 진행하십시오.";
+"Save the extension folder" = "확장 프로그램 폴더 저장";
+"Saved to %@. Keep this folder: Chrome loads the extension from it." = "저장 위치: %@. Chrome이 이 폴더에서 확장 프로그램을 로드하므로 삭제하지 마십시오.";
+"Locked Gaze includes the Chrome extension. Choose where to save its folder, for example Documents." = "Locked Gaze에는 Chrome 확장 프로그램이 포함되어 있습니다. ‘문서’ 등 폴더를 저장할 위치를 선택하십시오.";
+"Save Extension Folder…" = "확장 프로그램 폴더 저장…";
+"Show in Finder" = "Finder에서 보기";
+"Save Elsewhere…" = "다른 위치에 저장…";
+"Let Chrome start Locked Gaze" = "Chrome에서 Locked Gaze를 시작하도록 허용";
+"Done. Chrome can reach Locked Gaze on this Mac; nothing goes online." = "완료되었습니다. Chrome이 이 Mac의 Locked Gaze에 연결할 수 있습니다. 인터넷으로는 아무것도 전송되지 않습니다.";
+"Save a small file in Chrome's folder; the save window opens there with the name filled in. Just click Save." = "Chrome 폴더에 작은 파일을 저장합니다. 저장 윈도우가 해당 폴더에서 열리고 이름도 입력되어 있습니다. ‘저장’만 클릭하십시오.";
+"Allow Chrome…" = "Chrome 허용…";
+"Open Chrome's Extensions page" = "Chrome의 ‘확장 프로그램’ 페이지 열기";
+"Chrome does not let apps open this page, so go there by its address: click Chrome's address bar, paste with ⌘V and press Return." = "Chrome에서는 앱이 이 페이지를 열 수 없으므로 주소로 이동해야 합니다. Chrome의 주소 표시줄을 클릭하고 ⌘V로 붙여넣은 다음 Return 키를 누르십시오.";
+"Copied — Open Chrome Again" = "복사됨 — Chrome 다시 열기";
+"Copy Address and Open Chrome" = "주소 복사 및 Chrome 열기";
+"Turn on Developer mode" = "‘개발자 모드’ 켜기";
+"The switch is in the top-right corner of that page." = "스위치는 해당 페이지의 오른쪽 상단에 있습니다.";
+"Click Load unpacked" = "‘압축해제된 확장 프로그램 로드’ 클릭";
+"Choose the folder you saved in step 1: %@." = "1단계에서 저장한 폴더를 선택하십시오: %@.";
+"Choose the folder you saved in step 1." = "1단계에서 저장한 폴더를 선택하십시오.";
+"Pick the camera in your meeting" = "회의에서 카메라 선택";
+"In Google Meet, Microsoft Teams, Zoom, Webex, Jitsi, Whereby, Slack or Discord in Chrome, choose Locked Gaze Camera, with Browser selected in Locked Gaze. Chrome asks once per site to allow the camera." = "Locked Gaze에서 ‘브라우저’를 선택한 상태로 Chrome의 Google Meet, Microsoft Teams, Zoom, Webex, Jitsi, Whereby, Slack 또는 Discord에서 Locked Gaze Camera를 선택하십시오. Chrome이 사이트마다 한 번씩 카메라 허용 여부를 묻습니다.";
+"Copy" = "복사";
+"Copy the address" = "주소 복사";
+"Address: chrome://extensions" = "주소: chrome://extensions";
+"Step %lld, done" = "%lld단계, 완료";
+"Step %lld" = "%lld단계";
+
+/* Camera problems */
+"Turn on Locked Gaze in System Settings > Privacy & Security > Camera." = "시스템 설정 > 개인정보 보호 및 보안 > 카메라에서 Locked Gaze를 켜십시오.";
+"Could not connect to the camera." = "카메라에 연결할 수 없습니다.";
+"The camera could not start." = "카메라를 시작할 수 없습니다.";
+"The camera stream was interrupted. Reconnect your camera and choose the mode again." = "카메라 영상이 중단되었습니다. 카메라를 다시 연결하고 모드를 다시 선택하십시오.";
+"The source camera was disconnected." = "소스 카메라의 연결이 해제되었습니다.";
+"Away could not start. Choose it again." = "‘자리 비움’을 시작할 수 없습니다. 다시 선택하십시오.";
+"The source camera could not start again. Choose the mode again, or choose Off." = "소스 카메라를 다시 시작할 수 없습니다. 모드를 다시 선택하거나 ‘끔’을 선택하십시오.";
+"The source camera did not send a picture, so Away keeps playing. Choose the mode again, or choose Off." = "소스 카메라에서 영상이 전송되지 않아 ‘자리 비움’이 계속 재생됩니다. 모드를 다시 선택하거나 ‘끔’을 선택하십시오.";
+
+/* Camera problems: state */
+"The camera is changing state. Try again in a moment." = "카메라 상태를 변경하는 중입니다. 잠시 후 다시 시도하십시오.";
+
+/* Camera problems: modes */
+"Away starts from Pass-through, Locked Gaze or Browser. Choose one of them first, then Away." = "‘자리 비움’은 ‘원본’, ‘Locked Gaze’ 또는 ‘브라우저’에서 시작됩니다. 먼저 그중 하나를 선택한 다음 ‘자리 비움’을 선택하십시오.";
+
+/* Camera problems: choice of camera */
+"The selected camera is unavailable. Reconnect it or choose another source camera." = "선택한 카메라를 사용할 수 없습니다. 다시 연결하거나 다른 소스 카메라를 선택하십시오.";
+"Connect a webcam or an iPhone using Continuity Camera." = "웹캠을 연결하거나 연속성 카메라로 iPhone을 연결하십시오.";
+
+/* Virtual camera problems */
+"The virtual camera service did not respond. Choose the mode again." = "가상 카메라 서비스가 응답하지 않았습니다. 모드를 다시 선택하십시오.";
+"The virtual camera connection was interrupted. Choose the mode again." = "가상 카메라 연결이 중단되었습니다. 모드를 다시 선택하십시오.";
+"The virtual camera stopped responding. Choose the mode again." = "가상 카메라가 더 이상 응답하지 않습니다. 모드를 다시 선택하십시오.";
+
+/* Virtual camera problems: start */
+"macOS has not connected the virtual camera yet. Wait a moment and choose the mode again." = "macOS가 아직 가상 카메라를 연결하지 않았습니다. 잠시 기다린 다음 모드를 다시 선택하십시오.";
+
+/* Technical problem */
+"Locked Gaze ran into a technical problem (%@). Quit Locked Gaze and open it again." = "Locked Gaze에 기술적인 문제가 발생했습니다(%@). Locked Gaze를 종료한 다음 다시 여십시오.";
+
+/* Widget */
+"Switch between Off, Pass-through, Locked Gaze and Away." = "‘끔’, ‘원본’, ‘Locked Gaze’, ‘자리 비움’ 간에 전환합니다.";
+
+/* Control Center */
+"Locked Gaze ›" = "Locked Gaze ›";
+"Mode and Camera" = "모드 및 카메라";
+"Open a panel to switch the mode and choose the source camera." = "모드를 전환하고 소스 카메라를 선택할 수 있는 패널을 엽니다.";
+"Correct eye contact. Add Pass-through, Away, Browser and Off next to it for a full mode switch." = "눈맞춤을 보정합니다. 옆에 ‘원본’, ‘자리 비움’, ‘브라우저’, ‘끔’을 추가하면 모든 모드로 전환할 수 있습니다.";
+"Send your original camera through the Locked Gaze camera." = "원본 카메라 화면을 Locked Gaze 카메라로 보냅니다.";
+"Locked Gaze Off" = "Locked Gaze 끔";
+"Stop the Locked Gaze camera." = "Locked Gaze 카메라를 중단합니다.";
+"Show your Away avatar while you are away. If you have none yet, Locked Gaze asks you to create one." = "자리를 비운 동안 자리 비움 아바타를 보여 줍니다. 아직 아바타가 없으면 Locked Gaze가 만들도록 요청합니다.";
+"Correct eye contact for meetings in your web browser only." = "웹 브라우저 회의에서만 눈맞춤을 보정합니다.";
+
+/* Shortcuts and Control Center actions */
+"Open Locked Gaze and try again." = "Locked Gaze를 열고 다시 시도하십시오.";
+"Choose Locked Gaze Mode" = "Locked Gaze 모드 선택";
+"Switch Locked Gaze off, to pass-through, to eye contact correction, to your Away avatar, or to eye contact correction for web browsers only." = "Locked Gaze를 끄거나 원본 화면, 눈맞춤 보정, 자리 비움 아바타 또는 웹 브라우저 전용 눈맞춤 보정으로 전환합니다.";
+"Set Locked Gaze" = "Locked Gaze 설정하기";
+"Turn eye contact correction on, or switch Locked Gaze off." = "눈맞춤 보정을 켜거나 Locked Gaze를 끕니다.";
+"Set Pass-through" = "‘원본’ 설정하기";
+"Send the original camera through Locked Gaze, or switch Locked Gaze off." = "원본 카메라 화면을 Locked Gaze로 보내거나 Locked Gaze를 끕니다.";
+"Switch Locked Gaze Off" = "Locked Gaze 끄기";
+"Set Away" = "‘자리 비움’ 설정하기";
+"Show your Away avatar while you are away, or switch Locked Gaze off." = "자리를 비운 동안 자리 비움 아바타를 보여 주거나 Locked Gaze를 끕니다.";
+"Set Browser" = "‘브라우저’ 설정하기";
+"Correct eye contact for meetings in your web browser only, or switch Locked Gaze off." = "웹 브라우저 회의에서만 눈맞춤을 보정하거나 Locked Gaze를 끕니다.";
+"Show Locked Gaze Mode and Camera" = "Locked Gaze ‘모드 및 카메라’ 보기";
+"Open a panel to switch the Locked Gaze mode and choose the source camera." = "Locked Gaze 모드를 전환하고 소스 카메라를 선택할 수 있는 패널을 엽니다.";
+"Look at the dot and blink once" = "점을 바라보며 눈을 한 번 깜박이십시오";
+"Stay in view, alone, with nothing in front of your face" = "화면 안에 혼자 있고 얼굴 앞에 아무것도 없게 하십시오";
+"Ready" = "준비됨";
+"Done. You can step away." = "완료되었습니다. 이제 자리를 비워도 됩니다.";
+"Locked Gaze could not see your face. Sit in front of the camera and choose Away again." = "Locked Gaze가 얼굴을 확인할 수 없습니다. 카메라 앞에 앉아 ‘자리 비움’을 다시 선택하십시오.";
+"Locked Gaze did not see you blink. Choose Away again, look at the dot and blink once." = "Locked Gaze가 눈 깜박임을 확인하지 못했습니다. ‘자리 비움’을 다시 선택하고 점을 바라보며 눈을 한 번 깜박이십시오.";
+"The camera stopped sending frames. Choose Away again." = "카메라에서 더 이상 영상이 전송되지 않습니다. ‘자리 비움’을 다시 선택하십시오.";
+"Choose Away once to see it here" = "여기에서 보려면 ‘자리 비움’을 한 번 선택하십시오";
+"Choose Away when you step away, look at the dot in the middle of the screen and blink once. The call sees your avatar while your camera rests. Choose Pass-through or Locked Gaze to come back." = "자리를 비울 때 ‘자리 비움’을 선택하고 화면 가운데의 점을 바라보며 눈을 한 번 깜박이십시오. 카메라가 쉬는 동안 상대방에게 내 아바타가 보입니다. 돌아오면 ‘원본’ 또는 ‘Locked Gaze’를 선택하십시오.";

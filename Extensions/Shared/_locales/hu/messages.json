@@ -1,0 +1,32 @@
+{
+  "extensionDescription": {
+    "message": "Csak a Locked Gaze kamerát letiltó Macekhez: hozzáadja a webes értekezletekhez. Egyébként hagyja kikapcsolva."
+  },
+  "buttonTurnOn": {
+    "message": "Kattintson, ha ezen a webhelyen a Locked Gaze Camera kamerát szeretné használni"
+  },
+  "buttonTurnOff": {
+    "message": "A Locked Gaze Camera be van kapcsolva ezen a webhelyen. Kattintson a kikapcsoláshoz."
+  },
+  "buttonAlwaysOn": {
+    "message": "A Locked Gaze Camera be van kapcsolva ezen a webhelyen"
+  },
+  "buttonInsecure": {
+    "message": "A Locked Gaze Camera csak biztonságos (https) webhelyeken működik"
+  },
+  "starting": {
+    "message": "A Locked Gaze indítása…"
+  },
+  "notRunning": {
+    "message": "A Locked Gaze nem fut"
+  },
+  "notAvailable": {
+    "message": "A Locked Gaze nem érhető el"
+  },
+  "chooseBrowser": {
+    "message": "Válassza a „Böngésző” módot a Locked Gaze menüjében"
+  },
+  "setUpChrome": {
+    "message": "Nyissa meg a Locked Gaze appot, és válassza a „Google Chrome beállítása” parancsot"
+  }
+}

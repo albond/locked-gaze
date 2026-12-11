@@ -1,0 +1,250 @@
+/* Română (ro)
+   Left: the English text used in the code, do not change it. Right: the translation, edit it freely.
+   Keep %@, %lld and %d: they are replaced with a name or a number. */
+
+/* Mode names */
+"Off" = "Oprit";
+"Pass-through" = "Original";
+"Locked Gaze" = "Locked Gaze";
+"Away" = "Absență";
+"Browser" = "Browser";
+
+/* Camera state and Dock badge */
+"Web" = "Web";
+"Starting…" = "Se pornește…";
+"On" = "Pornit";
+"Pass" = "Orig.";
+"Stopping…" = "Se oprește…";
+
+/* Menu, alerts */
+"Source Camera" = "Cameră sursă";
+"Application resources are missing." = "Lipsesc resurse ale aplicației.";
+"Preview…" = "Previzualizare…";
+"Set Up Google Chrome…" = "Configurați Google Chrome…";
+"Set Up Virtual Camera Again…" = "Configurați din nou camera virtuală…";
+"Settings…" = "Configurări…";
+"🙏 Please Rate Our App" = "🙏 Evaluați aplicația noastră";
+"Quit Locked Gaze" = "Închideți aplicația Locked Gaze";
+"Locked Gaze is closing." = "Locked Gaze se închide.";
+"This Mac blocks the Locked Gaze camera" = "Acest Mac blochează camera Locked Gaze";
+"Use Locked Gaze in the Browser" = "Utilizați Locked Gaze în browser";
+"Not Now" = "Nu acum";
+"The virtual camera is ready. Choose Pass-through or Locked Gaze to use it in other apps." = "Camera virtuală este gata. Alegeți „Original” sau „Locked Gaze” pentru a o utiliza în alte aplicații.";
+"The camera did not start. Check the source camera, then choose Away again." = "Camera nu a pornit. Verificați camera sursă, apoi alegeți din nou „Absență”.";
+"Your microphone is in use" = "Microfonul dvs. este în uz";
+"Make sure you have muted it in the call, to avoid awkward situations. Away replaces only your video." = "Asigurați-vă că l-ați dezactivat în apel. Altfel, ceilalți ar putea auzi ceva jenant. „Absență” înlocuiește doar imaginea video, nu și sunetul.";
+"Microphone" = "Microfon";
+"OK" = "OK";
+"This Mac blocks the Locked Gaze virtual camera, so %@ is unavailable. Choose Browser to use Locked Gaze in meetings in your web browser, or choose Set Up Virtual Camera Again in the menu after your IT administrator allows it." = "Acest Mac blochează camera virtuală Locked Gaze, așa că „%@” nu este disponibil. Alegeți „Browser” pentru a utiliza Locked Gaze la întâlnirile din browserul web sau alegeți „Configurați din nou camera virtuală” din meniu după ce administratorul IT permite acest lucru.";
+"Away starts from Pass-through or Locked Gaze. Choose one of them first, then Away." = "„Absență” pornește din „Original” sau „Locked Gaze”. Alegeți mai întâi unul dintre ele, apoi „Absență”.";
+"Set Up Google Chrome?" = "Configurați Google Chrome?";
+"To use Locked Gaze in web meetings in Chrome (Google Meet, Microsoft Teams, Zoom and others), add the Locked Gaze extension to Chrome. In Safari, turn on Locked Gaze Camera in Safari Settings > Extensions instead. You can do this later from the menu." = "Pentru a utiliza Locked Gaze la întâlniri web în Chrome (Google Meet, Microsoft Teams, Zoom și altele), adăugați extensia Locked Gaze în Chrome. În Safari, activați Locked Gaze Camera în Configurări Safari > Extensii. Puteți face acest lucru și mai târziu, din meniu.";
+"Set Up Chrome…" = "Configurați Chrome…";
+
+/* Source Camera menu */
+"Automatic (System Preferred)" = "Automată (preferată de sistem)";
+"Selected Camera Unavailable" = "Camera selectată este indisponibilă";
+"No Cameras Connected" = "Nicio cameră conectată";
+
+/* Mode and Camera panel */
+"Hide Source Cameras" = "Ascundeți camerele sursă";
+"Show Source Cameras" = "Afișați camerele sursă";
+"Mode" = "Mod";
+
+/* What's New, permission window, About */
+"Apple M%@ or a newer chip" = "un cip Apple M%@ sau mai nou";
+"Locked Gaze requires %@. This Mac has: %@." = "Locked Gaze necesită %@. Acest Mac are: %@.";
+"Away wherever you switch modes" = "„Absență” oriunde schimbați modul";
+"Choose Away in the menu, the Mode and Camera panel, the widget or Control Center. If a microphone is in use, Locked Gaze reminds you to mute it in the call." = "Alegeți „Absență” din meniu, din panoul „Mod și cameră”, din widget sau din Centru de control. Dacă un microfon este în uz, Locked Gaze vă amintește să îl dezactivați în apel.";
+"Natural Eye Movements" = "Mișcări naturale ale ochilor";
+"Choose it in Settings: your gaze stays on the camera but now and then moves a little, as people's eyes do, just below the camera or along a line of text. Settings can also show Browser mode." = "Alegeți această opțiune în Configurări: privirea rămâne spre cameră, dar din când în când se mișcă puțin, ca a oricui, chiar sub cameră sau de-a lungul unui rând de text. Din Configurări puteți afișa și modul Browser.";
+"Kept only in memory" = "Doar în memorie";
+"The Away avatar is never saved and is gone when you quit Locked Gaze. During Away, your call receives it like your live video." = "Avatarul de absență nu se salvează niciodată și dispare când închideți Locked Gaze. În „Absență”, apelul îl primește la fel ca pe imaginea dvs. în direct.";
+"Private by design" = "Intimitate din start";
+"Cancel" = "Anulați";
+"Check Again" = "Verificați din nou";
+"Your camera frames stay on your Mac." = "Imaginile camerei rămân pe Mac-ul dvs.";
+"Keep your eyes on the conversation." = "Păstrați privirea asupra conversației.";
+"Version %@" = "Versiunea %@";
+"On-device" = "Pe Mac";
+"Private" = "Privat";
+"Offline" = "Offline";
+"Stay present. Stay yourself." = "Prezență autentică, în felul dvs.";
+"A little help with eye contact, so you can focus on the people on your screen." = "Un mic ajutor pentru contactul vizual, ca să vă puteți concentra asupra persoanelor de pe ecran.";
+"No video uploads. No saved recordings: your Away avatar stays in memory until you quit." = "Niciun videoclip încărcat pe internet. Nicio înregistrare salvată: avatarul de absență rămâne în memorie până închideți aplicația.";
+"Follow on GitHub" = "Urmăriți pe GitHub";
+"Open github.com/albond/locked-gaze in your browser" = "Deschideți github.com/albond/locked-gaze în browser";
+"Follow Locked Gaze on GitHub" = "Urmăriți Locked Gaze pe GitHub";
+"Made for Mac by albond" = "Creat pentru Mac de albond";
+
+/* What's New window */
+"What's New" = "Noutăți";
+"Locked Gaze %@" = "Locked Gaze %@";
+"Continue" = "Continuați";
+"What's New in Locked Gaze" = "Noutăți în Locked Gaze";
+
+/* Settings */
+"Settings" = "Configurări";
+"About" = "Despre";
+"Eye Movements" = "Mișcările ochilor";
+"Your gaze stays exactly on the camera." = "Privirea rămâne fixată exact pe cameră.";
+"Your gaze stays on the camera, but now and then moves a little, as people's eyes do: just below the camera, or along a line of text, then back." = "Privirea rămâne spre cameră, dar din când în când se mișcă puțin, ca a oricui: chiar sub cameră sau de-a lungul unui rând de text, apoi revine.";
+"Reading direction" = "Direcția de citire";
+"Browser Mode" = "Modul Browser";
+"Show Browser mode" = "Afișați modul Browser";
+"Always on here: your Mac's management blocks the Locked Gaze camera, so meetings in Safari or Chrome are the way to use Locked Gaze." = "Aici este mereu activat: administrarea Mac-ului dvs. blochează camera Locked Gaze, așa că puteți utiliza Locked Gaze la întâlnirile din Safari sau Chrome.";
+"Use Locked Gaze in meetings in Safari or Chrome, without the Locked Gaze camera. Adds Browser to the menu and the Mode and Camera panel." = "Utilizați Locked Gaze la întâlniri în Safari sau Chrome, fără camera Locked Gaze. Adaugă „Browser” în meniu și în panoul „Mod și cameră”.";
+"Changes apply right away, also during a call." = "Modificările se aplică imediat, chiar și în timpul unui apel.";
+"Locked Gaze Settings" = "Configurări Locked Gaze";
+
+/* Settings: choices */
+"Look Straight" = "Privire fixă";
+"Left to Right" = "Stânga–dreapta";
+"Right to Left" = "Dreapta–stânga";
+
+/* Preview window */
+"Preview" = "Previzualizare";
+"Original" = "Original";
+"Preview frames stay on your Mac and are never saved." = "Imaginile din previzualizare rămân pe Mac-ul dvs. și nu se salvează niciodată.";
+"Away: calls see the avatar on the right while you are away." = "Absență: în apeluri se vede avatarul din dreapta cât timp lipsiți.";
+"Locked Gaze is off. Choose Locked Gaze to send the view on the right to calls." = "Locked Gaze este oprit. Alegeți „Locked Gaze” pentru a trimite în apeluri imaginea din dreapta.";
+"Locked Gaze is off. Choose Browser to send the view on the right to calls." = "Locked Gaze este oprit. Alegeți „Browser” pentru a trimite în apeluri imaginea din dreapta.";
+"Pass-through: calls receive the original view on the left." = "Original: apelurile primesc imaginea originală din stânga.";
+"Calls using the Locked Gaze camera see the view on the right." = "În apelurile care utilizează camera Locked Gaze se vede imaginea din dreapta.";
+"Away: calls see your avatar while your camera rests." = "Absență: în apeluri se vede avatarul dvs., cât timp camera se odihnește.";
+"Browser: meetings in your web browser that choose Locked Gaze Camera see the view on the right." = "Browser: la întâlnirile din browserul web în care este aleasă Locked Gaze Camera se vede imaginea din dreapta.";
+"View" = "Vizualizare";
+"Show the corrected camera or your Away avatar on the right" = "Afișați în dreapta imaginea corectată sau avatarul de absență";
+"Source camera for the preview and the Locked Gaze camera" = "Camera sursă pentru previzualizare și pentru camera Locked Gaze";
+"Locked Gaze view" = "Imaginea Locked Gaze";
+"Original camera view" = "Imaginea originală a camerei";
+"Starting camera…" = "Se pornește camera…";
+"Preview unavailable" = "Previzualizare indisponibilă";
+"Locked Gaze Preview" = "Previzualizare Locked Gaze";
+
+/* Away */
+"Done" = "OK";
+
+/* Away problems */
+"The Away avatar could not be created or shown (error %d)." = "Avatarul de absență nu a putut fi creat sau afișat (eroare %d).";
+
+/* Permission windows */
+"Camera Access Required" = "Este necesar accesul la cameră";
+"Camera access is restricted on this Mac. Check Screen Time, or ask your device administrator. After access is allowed, click Check Again." = "Accesul la cameră este restricționat pe acest Mac. Verificați „Timp de utilizare” sau întrebați administratorul dispozitivului. După ce accesul este permis, faceți clic pe „Verificați din nou”.";
+"Turn on Locked Gaze in System Settings > Privacy & Security > Camera. Then click Check Again to continue." = "Activați Locked Gaze în Configurări sistem > Intimitate și securitate > Cameră. Apoi faceți clic pe „Verificați din nou” pentru a continua.";
+"Open Camera Extensions and turn on Locked Gaze. Then return here and click Check Again." = "Deschideți „Extensii de cameră” și activați Locked Gaze. Apoi reveniți aici și faceți clic pe „Verificați din nou”.";
+"Open Camera Extensions…" = "Deschideți Extensii de cameră…";
+"Open Privacy & Security and allow the Locked Gaze camera extension. Then return here and click Check Again." = "Deschideți „Intimitate și securitate” și permiteți extensia de cameră Locked Gaze. Apoi reveniți aici și faceți clic pe „Verificați din nou”.";
+"Open Privacy & Security…" = "Deschideți Intimitate și securitate…";
+"Camera Extension Approval Required" = "Extensia de cameră necesită aprobare";
+"Open System Settings…" = "Deschideți Configurări sistem…";
+
+/* Camera extension */
+"Allow the Locked Gaze camera extension in System Settings, then click Check Again. On macOS 15 or later, open General > Login Items & Extensions > Camera Extensions. On macOS 14, open Privacy & Security." = "Permiteți extensia de cameră Locked Gaze în Configurări sistem, apoi faceți clic pe „Verificați din nou”. Pe macOS 15 sau ulterior, deschideți General > Lansare la login și extensii > Extensii de cameră. Pe macOS 14, deschideți „Intimitate și securitate”.";
+"Restart your Mac to finish installing the camera extension." = "Reporniți Mac-ul pentru a finaliza instalarea extensiei de cameră.";
+"Your organization's policy for this Mac blocks the Locked Gaze camera extension, so other apps can't use the Locked Gaze camera. Ask your IT administrator to allow this system extension: %@. Choose Browser to use Locked Gaze in meetings in your web browser; Preview still works." = "Politica organizației dvs. pentru acest Mac blochează extensia de cameră Locked Gaze, așa că alte aplicații nu pot utiliza camera Locked Gaze. Cereți administratorului IT să permită această extensie de sistem: %@. Alegeți „Browser” pentru a utiliza Locked Gaze la întâlnirile din browserul web; „Previzualizare” funcționează în continuare.";
+
+/* Chrome setup window */
+"Save the Locked Gaze Extension for Chrome" = "Salvați extensia Locked Gaze pentru Chrome";
+"Choose where to keep the extension folder. Chrome loads it from here, so keep the folder; Locked Gaze updates it after app updates." = "Alegeți unde să păstrați dosarul extensiei. Chrome o încarcă de aici, așa că nu ștergeți dosarul; Locked Gaze îl actualizează după actualizările aplicației.";
+"Save" = "Salvați";
+"Connect Google Chrome" = "Conectați Google Chrome";
+"Click Save so that the Locked Gaze extension in Google Chrome can receive video from Locked Gaze. The file tells Chrome where the Locked Gaze helper is; nothing leaves your Mac." = "Faceți clic pe „Salvați” pentru ca extensia Locked Gaze din Google Chrome să poată primi imagini video de la Locked Gaze. Fișierul îi indică lui Chrome unde se află componenta auxiliară Locked Gaze; nimic nu părăsește Mac-ul dvs.";
+"Add Locked Gaze to Chrome" = "Adăugați Locked Gaze în Chrome";
+"Do these steps once, in order." = "Urmați acești pași o singură dată, în ordine.";
+"Save the extension folder" = "Salvați dosarul extensiei";
+"Saved to %@. Keep this folder: Chrome loads the extension from it." = "Salvat în %@. Nu ștergeți acest dosar: Chrome încarcă extensia din el.";
+"Locked Gaze includes the Chrome extension. Choose where to save its folder, for example Documents." = "Locked Gaze include extensia pentru Chrome. Alegeți unde să salvați dosarul, de exemplu în Documente.";
+"Save Extension Folder…" = "Salvați dosarul extensiei…";
+"Show in Finder" = "Afișați în Finder";
+"Save Elsewhere…" = "Salvați în alt loc…";
+"Let Chrome start Locked Gaze" = "Permiteți ca Chrome să pornească Locked Gaze";
+"Done. Chrome can reach Locked Gaze on this Mac; nothing goes online." = "Gata. Chrome poate comunica cu Locked Gaze pe acest Mac; nimic nu se trimite pe internet.";
+"Save a small file in Chrome's folder; the save window opens there with the name filled in. Just click Save." = "Salvați un fișier mic în dosarul Chrome; fereastra de salvare se deschide acolo, cu numele deja completat. Trebuie doar să faceți clic pe „Salvați”.";
+"Allow Chrome…" = "Permiteți Chrome…";
+"Open Chrome's Extensions page" = "Deschideți pagina „Extensii” din Chrome";
+"Chrome does not let apps open this page, so go there by its address: click Chrome's address bar, paste with ⌘V and press Return." = "Chrome nu permite aplicațiilor să deschidă această pagină, așa că accesați-o prin adresa ei: faceți clic pe bara de adrese din Chrome, lipiți cu ⌘V și apăsați Retur.";
+"Copied — Open Chrome Again" = "Copiată. Deschideți din nou Chrome";
+"Copy Address and Open Chrome" = "Copiați adresa și deschideți Chrome";
+"Turn on Developer mode" = "Activați „Mod pentru dezvoltatori”";
+"The switch is in the top-right corner of that page." = "Comutatorul se află în colțul din dreapta sus al paginii respective.";
+"Click Load unpacked" = "Faceți clic pe „Încarcă extensia neîmpachetată”";
+"Choose the folder you saved in step 1: %@." = "Alegeți dosarul pe care l-ați salvat la pasul 1: %@.";
+"Choose the folder you saved in step 1." = "Alegeți dosarul pe care l-ați salvat la pasul 1.";
+"Pick the camera in your meeting" = "Alegeți camera în întâlnire";
+"In Google Meet, Microsoft Teams, Zoom, Webex, Jitsi, Whereby, Slack or Discord in Chrome, choose Locked Gaze Camera, with Browser selected in Locked Gaze. Chrome asks once per site to allow the camera." = "În Google Meet, Microsoft Teams, Zoom, Webex, Jitsi, Whereby, Slack sau Discord din Chrome, alegeți Locked Gaze Camera, cu „Browser” selectat în Locked Gaze. Chrome cere o singură dată pentru fiecare site permisiunea de a utiliza camera.";
+"Copy" = "Copiați";
+"Copy the address" = "Copiați adresa";
+"Address: chrome://extensions" = "Adresă: chrome://extensions";
+"Step %lld, done" = "Pasul %lld, finalizat";
+"Step %lld" = "Pasul %lld";
+
+/* Camera problems */
+"Turn on Locked Gaze in System Settings > Privacy & Security > Camera." = "Activați Locked Gaze în Configurări sistem > Intimitate și securitate > Cameră.";
+"Could not connect to the camera." = "Conectarea la cameră nu a reușit.";
+"The camera could not start." = "Camera nu a putut porni.";
+"The camera stream was interrupted. Reconnect your camera and choose the mode again." = "Fluxul camerei a fost întrerupt. Reconectați camera și alegeți din nou modul.";
+"The source camera was disconnected." = "Camera sursă a fost deconectată.";
+"Away could not start. Choose it again." = "„Absență” nu a putut porni. Alegeți din nou acest mod.";
+"The source camera could not start again. Choose the mode again, or choose Off." = "Camera sursă nu a putut porni din nou. Alegeți din nou modul sau alegeți „Oprit”.";
+"The source camera did not send a picture, so Away keeps playing. Choose the mode again, or choose Off." = "Camera sursă nu a trimis nicio imagine, așa că „Absență” rămâne activ. Alegeți din nou modul sau alegeți „Oprit”.";
+
+/* Camera problems: state */
+"The camera is changing state. Try again in a moment." = "Camera își schimbă starea. Încercați din nou peste câteva momente.";
+
+/* Camera problems: modes */
+"Away starts from Pass-through, Locked Gaze or Browser. Choose one of them first, then Away." = "„Absență” pornește din „Original”, „Locked Gaze” sau „Browser”. Alegeți mai întâi unul dintre ele, apoi „Absență”.";
+
+/* Camera problems: choice of camera */
+"The selected camera is unavailable. Reconnect it or choose another source camera." = "Camera selectată este indisponibilă. Reconectați-o sau alegeți altă cameră sursă.";
+"Connect a webcam or an iPhone using Continuity Camera." = "Conectați o cameră web sau un iPhone prin Cameră Continuitate.";
+
+/* Virtual camera problems */
+"The virtual camera service did not respond. Choose the mode again." = "Serviciul camerei virtuale nu a răspuns. Alegeți din nou modul.";
+"The virtual camera connection was interrupted. Choose the mode again." = "Conexiunea cu camera virtuală a fost întreruptă. Alegeți din nou modul.";
+"The virtual camera stopped responding. Choose the mode again." = "Camera virtuală nu mai răspunde. Alegeți din nou modul.";
+
+/* Virtual camera problems: start */
+"macOS has not connected the virtual camera yet. Wait a moment and choose the mode again." = "macOS nu a conectat încă camera virtuală. Așteptați puțin și alegeți din nou modul.";
+
+/* Technical problem */
+"Locked Gaze ran into a technical problem (%@). Quit Locked Gaze and open it again." = "Locked Gaze a întâmpinat o problemă tehnică (%@). Închideți Locked Gaze și deschideți-l din nou.";
+
+/* Widget */
+"Switch between Off, Pass-through, Locked Gaze and Away." = "Comutați între „Oprit”, „Original”, „Locked Gaze” și „Absență”.";
+
+/* Control Center */
+"Locked Gaze ›" = "Locked Gaze ›";
+"Mode and Camera" = "Mod și cameră";
+"Open a panel to switch the mode and choose the source camera." = "Deschideți un panou pentru a schimba modul și a alege camera sursă.";
+"Correct eye contact. Add Pass-through, Away, Browser and Off next to it for a full mode switch." = "Corectați contactul vizual. Adăugați alături „Original”, „Absență”, „Browser” și „Oprit” pentru a avea toate modurile la îndemână.";
+"Send your original camera through the Locked Gaze camera." = "Trimiteți imaginea originală a camerei prin camera Locked Gaze.";
+"Locked Gaze Off" = "Locked Gaze oprit";
+"Stop the Locked Gaze camera." = "Opriți camera Locked Gaze.";
+"Show your Away avatar while you are away. If you have none yet, Locked Gaze asks you to create one." = "Afișați avatarul de absență cât timp lipsiți. Dacă nu aveți încă unul, Locked Gaze vă cere să îl creați.";
+"Correct eye contact for meetings in your web browser only." = "Corectați contactul vizual doar la întâlnirile din browserul web.";
+
+/* Shortcuts and Control Center actions */
+"Open Locked Gaze and try again." = "Deschideți Locked Gaze și încercați din nou.";
+"Choose Locked Gaze Mode" = "Alegeți modul Locked Gaze";
+"Switch Locked Gaze off, to pass-through, to eye contact correction, to your Away avatar, or to eye contact correction for web browsers only." = "Opriți Locked Gaze sau comutați la imaginea originală, la corectarea contactului vizual, la avatarul de absență ori la corectarea contactului vizual doar pentru browsere web.";
+"Set Locked Gaze" = "Activați sau dezactivați Locked Gaze";
+"Turn eye contact correction on, or switch Locked Gaze off." = "Activați corectarea contactului vizual sau opriți Locked Gaze.";
+"Set Pass-through" = "Activați sau dezactivați „Original”";
+"Send the original camera through Locked Gaze, or switch Locked Gaze off." = "Trimiteți imaginea originală a camerei prin Locked Gaze sau opriți Locked Gaze.";
+"Switch Locked Gaze Off" = "Opriți Locked Gaze";
+"Set Away" = "Activați sau dezactivați „Absență”";
+"Show your Away avatar while you are away, or switch Locked Gaze off." = "Afișați avatarul de absență cât timp lipsiți sau opriți Locked Gaze.";
+"Set Browser" = "Activați sau dezactivați „Browser”";
+"Correct eye contact for meetings in your web browser only, or switch Locked Gaze off." = "Corectați contactul vizual doar la întâlnirile din browserul web sau opriți Locked Gaze.";
+"Show Locked Gaze Mode and Camera" = "Afișați „Mod și cameră” din Locked Gaze";
+"Open a panel to switch the Locked Gaze mode and choose the source camera." = "Deschideți un panou pentru a schimba modul Locked Gaze și a alege camera sursă.";
+"Look at the dot and blink once" = "Priviți punctul și clipiți o dată";
+"Stay in view, alone, with nothing in front of your face" = "Rămâneți în cadru, fără alte persoane și fără nimic în fața feței";
+"Ready" = "Gata";
+"Done. You can step away." = "Gata. Puteți pleca.";
+"Locked Gaze could not see your face. Sit in front of the camera and choose Away again." = "Locked Gaze nu v-a putut vedea fața. Așezați-vă în fața camerei și alegeți din nou „Absență”.";
+"Locked Gaze did not see you blink. Choose Away again, look at the dot and blink once." = "Locked Gaze nu v-a văzut clipind. Alegeți din nou „Absență”, priviți punctul și clipiți o dată.";
+"The camera stopped sending frames. Choose Away again." = "Camera nu mai trimite imagini. Alegeți din nou „Absență”.";
+"Choose Away once to see it here" = "Alegeți o dată „Absență” pentru a o vedea aici";
+"Choose Away when you step away, look at the dot in the middle of the screen and blink once. The call sees your avatar while your camera rests. Choose Pass-through or Locked Gaze to come back." = "Alegeți „Absență” când plecați, priviți punctul din mijlocul ecranului și clipiți o dată. În apel se vede avatarul dvs., cât timp camera se odihnește. Alegeți „Original” sau „Locked Gaze” pentru a reveni.";

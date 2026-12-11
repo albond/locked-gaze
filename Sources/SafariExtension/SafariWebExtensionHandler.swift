@@ -1,7 +1,7 @@
 import Foundation
 import SafariServices
 
-/// Native side of the Locked Gaze Safari extension (LG-009). The extension's background
+/// Native side of the Locked Gaze Safari extension. The extension's background
 /// script asks for the next frame; this handler answers from the newest frame Locked Gaze
 /// sent over the authenticated local channel, waiting briefly when none is newer.
 final class SafariWebExtensionHandler: NSObject, NSExtensionRequestHandling {
@@ -34,6 +34,8 @@ final class SafariFrameStore: @unchecked Sendable {
     /// Without a request for this long (the tab closed or switched cameras), the camera is released.
     private let idleAfter = 3.0
     private let waitLimit = 0.25
+    /// The extension shows `code` in the browser's language; `error` is the English fallback.
+    private let hostClosed: [String: Any] = ["error": "Choose Browser in the Locked Gaze menu", "code": "chooseBrowser"]
 
     func handle(_ message: [String: Any], reply: @escaping ([String: Any]) -> Void) {
         queue.async { [self] in
@@ -43,7 +45,7 @@ final class SafariFrameStore: @unchecked Sendable {
                 startIfNeeded()
                 let after = (message["after"] as? NSNumber)?.uint64Value ?? 0
                 if let latest, latest.seq > after { reply(payload(latest)); return }
-                if connected == false { reply(["error": "Choose Browser in the Locked Gaze menu"]); return }
+                if connected == false { reply(hostClosed); return }
                 nextWaiter += 1
                 let id = nextWaiter
                 waiters.append((id, after, reply))
@@ -51,7 +53,7 @@ final class SafariFrameStore: @unchecked Sendable {
                     // Still unanswered: let the background script ask again.
                     guard let index = waiters.firstIndex(where: { $0.id == id }) else { return }
                     let expired = waiters.remove(at: index)
-                    expired.reply(connected == false ? ["error": "Choose Browser in the Locked Gaze menu"] : ["status": "waiting"])
+                    expired.reply(connected == false ? hostClosed : ["status": "waiting"])
                 }
             case "stop":
                 stopIfRunning(); reply(["stopped": true])

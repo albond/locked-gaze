@@ -1,0 +1,32 @@
+{
+  "extensionDescription": {
+    "message": "Samo za Mac računala koja blokiraju kameru Locked Gaze: dodaje je u web-sastanke. Inače ostavite isključeno."
+  },
+  "buttonTurnOn": {
+    "message": "Kliknite za korištenje Locked Gaze Camera na ovoj web-stranici"
+  },
+  "buttonTurnOff": {
+    "message": "Locked Gaze Camera uključena je za ovu web-stranicu. Kliknite kako biste je isključili."
+  },
+  "buttonAlwaysOn": {
+    "message": "Locked Gaze Camera uključena je za ovu web-stranicu"
+  },
+  "buttonInsecure": {
+    "message": "Locked Gaze Camera radi samo na sigurnim web-stranicama (https)"
+  },
+  "starting": {
+    "message": "Pokretanje Locked Gaze…"
+  },
+  "notRunning": {
+    "message": "Locked Gaze nije pokrenut"
+  },
+  "notAvailable": {
+    "message": "Locked Gaze nije dostupan"
+  },
+  "chooseBrowser": {
+    "message": "Odaberite “Preglednik” u izborniku Locked Gaze"
+  },
+  "setUpChrome": {
+    "message": "Otvorite Locked Gaze i odaberite “Podesi Google Chrome”"
+  }
+}

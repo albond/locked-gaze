@@ -1,0 +1,10 @@
+/* हिन्दी (hi): texts macOS shows for the app and its extensions */
+
+/* Locked Gaze uses your camera to correct your gaze in video calls. All processing happens on this Mac. */
+"NSCameraUsageDescription" = "वीडियो कॉल में आपकी नज़र ठीक करने के लिए Locked Gaze आपके कैमरे का इस्तेमाल करता है। सारी प्रोसेसिंग इसी Mac पर होती है।";
+/* Locked Gaze listens for speech in your call so that your Away avatar can nod along. The sound is never recorded and never leaves this Mac. */
+"NSAudioCaptureUsageDescription" = "Locked Gaze आपकी कॉल में बोलने की आवाज़ सुनता है ताकि आपका अवतार सिर हिला सके। आवाज़ कभी रिकॉर्ड नहीं होती और इस Mac से बाहर नहीं जाती।";
+/* Locked Gaze supplies processed video to other camera apps. */
+"NSSystemExtensionUsageDescription" = "Locked Gaze कैमरे का इस्तेमाल करने वाले दूसरे ऐप को प्रोसेस किया गया वीडियो देता है।";
+/* Adds Locked Gaze Camera to web meetings in Safari. */
+"NSHumanReadableDescription" = "Safari की वेब मीटिंग में Locked Gaze Camera जोड़ता है।";

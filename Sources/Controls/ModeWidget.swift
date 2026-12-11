@@ -8,7 +8,7 @@ struct ModeEntry: TimelineEntry {
     var virtualCameraBlocked = false
 }
 
-/// A four-position switch for the desktop and Notification Center. It sits on the system
+/// A mode switch for the desktop and Notification Center. It sits on the system
 /// widget background like Apple's widgets; the peach accent marks the title and the knob.
 struct ModeWidget: Widget {
     var body: some WidgetConfiguration {
@@ -17,7 +17,7 @@ struct ModeWidget: Widget {
                 .containerBackground(.background, for: .widget)
         }
         .configurationDisplayName("Locked Gaze")
-        .description("Switch between Off, Pass-through and Locked Gaze.")
+        .description("Switch between Off, Pass-through, Locked Gaze and Away.")
         .supportedFamilies([.systemSmall, .systemMedium])
     }
 
@@ -40,7 +40,7 @@ struct WidgetPalette {
     private func hex(_ value: UInt32) -> Color {
         Color(red: Double((value >> 16) & 255) / 255, green: Double((value >> 8) & 255) / 255, blue: Double(value & 255) / 255)
     }
-    /// The peach of the orange AirPods Max, as in the app: a fill with dark symbols on it.
+    /// The peach accent, as in the app: a fill with dark symbols on it.
     var accent: Color { hex(0xF7A982) }
     /// The title's accent, deeper on the light background where the peach fill is too pale.
     var accentInk: Color { hex(dark ? 0xF7A982 : 0xE57B4F) }
@@ -53,7 +53,7 @@ struct WidgetPalette {
 /// that mode, laid out like Apple's widgets.
 struct ModeWidgetView: View {
     let mode: GazeMode
-    /// Pass-through and Locked Gaze are dimmed; the host refuses them on such a Mac.
+    /// Pass-through and Locked Gaze are left out: they cannot run on such a Mac.
     var virtualCameraBlocked = false
     /// Overrides the environment family, for rendering outside WidgetKit.
     var familyOverride: WidgetFamily?
@@ -75,7 +75,7 @@ struct ModeWidgetView: View {
             .foregroundStyle(fullColor ? palette.accentInk : .secondary)
             .widgetAccentable()
             .lineLimit(1)
-            Text(mode == .lockedGaze ? "On" : mode.title)
+            Text(mode == .lockedGaze ? String(localized: "On") : mode.title)
                 .font(.system(size: small ? 30 : 34, weight: .bold))
                 .lineLimit(1).minimumScaleFactor(0.6)
                 .contentTransition(.opacity)
@@ -87,8 +87,11 @@ struct ModeWidgetView: View {
 
     private var track: some View {
         HStack(spacing: 0) {
-            // Browser appears only on a Mac whose device management blocks the virtual camera.
-            ForEach(GazeMode.allCases.filter { $0 != .browser || virtualCameraBlocked || mode == .browser }, id: \.self) { segment($0) }
+            // Browser takes the place of the virtual camera modes on a Mac whose device management
+            // blocks that camera.
+            ForEach(GazeMode.allCases.filter { option in
+                option == mode || (option == .browser ? virtualCameraBlocked : !(virtualCameraBlocked && option.usesVirtualCamera))
+            }, id: \.self) { segment($0) }
         }
         .padding(3)
         .background(Capsule().fill(fullColor ? palette.track : Color.primary.opacity(0.14)))
@@ -96,13 +99,11 @@ struct ModeWidgetView: View {
 
     private func segment(_ option: GazeMode) -> some View {
         let selected = option == mode
-        let available = !(virtualCameraBlocked && option.usesVirtualCamera)
         return Button(intent: SelectGazeModeIntent(mode: option)) {
             Image(systemName: Self.symbol(option))
                 .font(.system(size: small ? 15 : 18, weight: .semibold))
                 .frame(maxWidth: .infinity, minHeight: small ? 34 : 40)
                 .foregroundStyle(foreground(selected))
-                .opacity(available ? 1 : 0.35)
                 .background { if selected { knob } }
                 .contentShape(Capsule())
         }
@@ -130,6 +131,7 @@ struct ModeWidgetView: View {
         case .off: "eye.slash"
         case .passThrough: "video"
         case .lockedGaze: "eye"
+        case .away: "figure.walk"
         case .browser: "globe"
         }
     }

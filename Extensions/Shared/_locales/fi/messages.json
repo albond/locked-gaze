@@ -1,0 +1,32 @@
+{
+  "extensionDescription": {
+    "message": "Vain Maceille, jotka estävät Locked Gaze -kameran: lisää sen verkkokokouksiin. Muuten pidä pois päältä."
+  },
+  "buttonTurnOn": {
+    "message": "Osoita, jos haluat käyttää tällä sivustolla kameraa Locked Gaze Camera"
+  },
+  "buttonTurnOff": {
+    "message": "Locked Gaze Camera on päällä tällä sivustolla. Laita se pois päältä osoittamalla."
+  },
+  "buttonAlwaysOn": {
+    "message": "Locked Gaze Camera on päällä tällä sivustolla"
+  },
+  "buttonInsecure": {
+    "message": "Locked Gaze Camera toimii vain suojatuilla sivustoilla (https)"
+  },
+  "starting": {
+    "message": "Käynnistetään Locked Gazea…"
+  },
+  "notRunning": {
+    "message": "Locked Gaze ei ole käynnissä"
+  },
+  "notAvailable": {
+    "message": "Locked Gaze ei ole käytettävissä"
+  },
+  "chooseBrowser": {
+    "message": "Valitse Locked Gazen valikosta ”Selain”"
+  },
+  "setUpChrome": {
+    "message": "Avaa Locked Gaze ja valitse ”Ota Google Chrome käyttöön”"
+  }
+}

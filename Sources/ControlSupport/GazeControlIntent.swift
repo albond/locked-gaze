@@ -5,11 +5,12 @@ import OSLog
 
 // Shared between host and WidgetKit extension. Only the host changes camera state.
 enum GazeControlState {
-    /// The Locked Gaze control keeps the 1.0.x kind, so controls added earlier still work.
+    /// A fixed kind, so controls already added to Control Center keep working.
     static let kind = "local.lockedgaze.app.eye-contact"
     static let passThroughKind = "local.lockedgaze.app.mode.pass-through"
     static let offKind = "local.lockedgaze.app.mode.off"
     static let browserKind = "local.lockedgaze.app.mode.browser"
+    static let awayKind = "local.lockedgaze.app.mode.away"
     static let widgetKind = "local.lockedgaze.app.mode-widget"
     static let panelKind = "local.lockedgaze.app.mode-panel"
     private static var store: ControlStateStore? {
@@ -51,15 +52,15 @@ enum GazeControlState {
     }
     enum ControlError: LocalizedError {
         case hostUnavailable
-        var errorDescription: String? { "Open Locked Gaze and try again." }
+        var errorDescription: String? { String(localized: "Open Locked Gaze and try again.") }
     }
 }
 
 enum GazeModeOption: String, AppEnum {
-    case off, passThrough, lockedGaze, browser
+    case off, passThrough, lockedGaze, away, browser
     static var typeDisplayRepresentation: TypeDisplayRepresentation = "Mode"
     static var caseDisplayRepresentations: [GazeModeOption: DisplayRepresentation] = [
-        .off: "Off", .passThrough: "Pass-through", .lockedGaze: "Locked Gaze", .browser: "Browser"
+        .off: "Off", .passThrough: "Pass-through", .lockedGaze: "Locked Gaze", .away: "Away", .browser: "Browser"
     ]
     init(_ mode: GazeMode) { self = GazeModeOption(rawValue: mode.rawValue) ?? .off }
     var mode: GazeMode { GazeMode(rawValue: rawValue) ?? .off }
@@ -68,7 +69,7 @@ enum GazeModeOption: String, AppEnum {
 /// Desktop widget buttons. The host app owns the camera, so the intent runs there.
 struct SelectGazeModeIntent: AppIntent {
     static var title: LocalizedStringResource = "Choose Locked Gaze Mode"
-    static var description = IntentDescription("Switch Locked Gaze off, to pass-through, to eye contact correction, or to eye contact correction for web browsers only.")
+    static var description = IntentDescription("Switch Locked Gaze off, to pass-through, to eye contact correction, to your Away avatar, or to eye contact correction for web browsers only.")
     static var openAppWhenRun = true
     @Parameter(title: "Mode") var mode: GazeModeOption
 
@@ -81,8 +82,7 @@ struct SelectGazeModeIntent: AppIntent {
     }
 }
 
-// Control Center toggles. Each carries only its Bool value: Control Center cannot turn
-// a toggle action with extra parameters into a link action (CHSErrorDomain 1107).
+// Control Center toggles. Each carries only its Bool value, as Control Center requires.
 @available(macOS 26.0, *)
 struct SetLockedGazeIntent: SetValueIntent {
     static var title: LocalizedStringResource = "Set Locked Gaze"
@@ -115,6 +115,18 @@ struct SetGazeOffIntent: SetValueIntent {
     @Parameter(title: "Off") var value: Bool
     @MainActor func perform() async throws -> some IntentResult {
         try await GazeControlState.select(.off, on: value)
+        return .result()
+    }
+}
+
+@available(macOS 26.0, *)
+struct SetAwayIntent: SetValueIntent {
+    static var title: LocalizedStringResource = "Set Away"
+    static var description = IntentDescription("Show your Away avatar while you are away, or switch Locked Gaze off.")
+    static var supportedModes: IntentModes { .foreground }
+    @Parameter(title: "Away") var value: Bool
+    @MainActor func perform() async throws -> some IntentResult {
+        try await GazeControlState.select(.away, on: value)
         return .result()
     }
 }

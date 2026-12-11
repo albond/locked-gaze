@@ -1,0 +1,32 @@
+{
+  "extensionDescription": {
+    "message": "สำหรับ Mac ที่ปิดกั้นกล้อง Locked Gaze เท่านั้น: เพิ่มกล้องนี้ในการประชุมบนเว็บ กรณีอื่นให้ปิดไว้"
+  },
+  "buttonTurnOn": {
+    "message": "คลิกเพื่อใช้ Locked Gaze Camera บนเว็บไซต์นี้"
+  },
+  "buttonTurnOff": {
+    "message": "Locked Gaze Camera เปิดใช้อยู่บนเว็บไซต์นี้ คลิกเพื่อปิดใช้"
+  },
+  "buttonAlwaysOn": {
+    "message": "Locked Gaze Camera เปิดใช้อยู่บนเว็บไซต์นี้"
+  },
+  "buttonInsecure": {
+    "message": "Locked Gaze Camera ใช้งานได้เฉพาะบนเว็บไซต์ที่ปลอดภัย (https)"
+  },
+  "starting": {
+    "message": "กำลังเริ่ม Locked Gaze…"
+  },
+  "notRunning": {
+    "message": "Locked Gaze ไม่ได้ทำงานอยู่"
+  },
+  "notAvailable": {
+    "message": "Locked Gaze ไม่พร้อมใช้งาน"
+  },
+  "chooseBrowser": {
+    "message": "เลือก “เบราว์เซอร์” ในเมนู Locked Gaze"
+  },
+  "setUpChrome": {
+    "message": "เปิด Locked Gaze แล้วเลือก “ตั้งค่า Google Chrome”"
+  }
+}

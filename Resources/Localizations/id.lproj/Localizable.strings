@@ -1,0 +1,250 @@
+/* Bahasa Indonesia (id)
+   Left: the English text used in the code, do not change it. Right: the translation, edit it freely.
+   Keep %@, %lld and %d: they are replaced with a name or a number. */
+
+/* Mode names */
+"Off" = "Mati";
+"Pass-through" = "Asli";
+"Locked Gaze" = "Locked Gaze";
+"Away" = "Istirahat";
+"Browser" = "Browser";
+
+/* Camera state and Dock badge */
+"Web" = "Web";
+"Starting…" = "Memulai…";
+"On" = "Nyala";
+"Pass" = "Asli";
+"Stopping…" = "Berhenti…";
+
+/* Menu, alerts */
+"Source Camera" = "Kamera Sumber";
+"Application resources are missing." = "Sumber daya aplikasi tidak ditemukan.";
+"Preview…" = "Pratinjau…";
+"Set Up Google Chrome…" = "Siapkan Google Chrome…";
+"Set Up Virtual Camera Again…" = "Siapkan Ulang Kamera Virtual…";
+"Settings…" = "Pengaturan…";
+"🙏 Please Rate Our App" = "🙏 Beri Nilai Aplikasi Kami";
+"Quit Locked Gaze" = "Tutup Locked Gaze";
+"Locked Gaze is closing." = "Locked Gaze sedang ditutup.";
+"This Mac blocks the Locked Gaze camera" = "Mac ini memblokir kamera Locked Gaze";
+"Use Locked Gaze in the Browser" = "Gunakan Locked Gaze di Browser";
+"Not Now" = "Nanti";
+"The virtual camera is ready. Choose Pass-through or Locked Gaze to use it in other apps." = "Kamera virtual siap. Pilih “Asli” atau “Locked Gaze” untuk menggunakannya di aplikasi lain.";
+"The camera did not start. Check the source camera, then choose Away again." = "Kamera tidak menyala. Periksa kamera sumber, lalu pilih “Istirahat” lagi.";
+"Your microphone is in use" = "Mikrofon Anda sedang digunakan";
+"Make sure you have muted it in the call, to avoid awkward situations. Away replaces only your video." = "Pastikan Anda telah membisukan mikrofon di panggilan agar orang lain tidak mendengar hal yang memalukan. “Istirahat” hanya menggantikan video Anda, bukan suara.";
+"Microphone" = "Mikrofon";
+"OK" = "OK";
+"This Mac blocks the Locked Gaze virtual camera, so %@ is unavailable. Choose Browser to use Locked Gaze in meetings in your web browser, or choose Set Up Virtual Camera Again in the menu after your IT administrator allows it." = "Mac ini memblokir kamera virtual Locked Gaze, sehingga “%@” tidak tersedia. Pilih “Browser” untuk menggunakan Locked Gaze dalam rapat di browser web, atau pilih “Siapkan Ulang Kamera Virtual” di menu setelah administrator TI Anda mengizinkannya.";
+"Away starts from Pass-through or Locked Gaze. Choose one of them first, then Away." = "“Istirahat” dimulai dari “Asli” atau “Locked Gaze”. Pilih salah satunya terlebih dahulu, lalu “Istirahat”.";
+"Set Up Google Chrome?" = "Siapkan Google Chrome?";
+"To use Locked Gaze in web meetings in Chrome (Google Meet, Microsoft Teams, Zoom and others), add the Locked Gaze extension to Chrome. In Safari, turn on Locked Gaze Camera in Safari Settings > Extensions instead. You can do this later from the menu." = "Untuk menggunakan Locked Gaze dalam rapat web di Chrome (Google Meet, Microsoft Teams, Zoom, dan lainnya), tambahkan ekstensi Locked Gaze ke Chrome. Di Safari, cukup nyalakan Locked Gaze Camera di Safari > Pengaturan > Ekstensi. Anda dapat melakukannya nanti dari menu.";
+"Set Up Chrome…" = "Siapkan Chrome…";
+
+/* Source Camera menu */
+"Automatic (System Preferred)" = "Otomatis (Pilihan Sistem)";
+"Selected Camera Unavailable" = "Kamera yang Dipilih Tidak Tersedia";
+"No Cameras Connected" = "Tidak Ada Kamera yang Terhubung";
+
+/* Mode and Camera panel */
+"Hide Source Cameras" = "Sembunyikan Kamera Sumber";
+"Show Source Cameras" = "Tampilkan Kamera Sumber";
+"Mode" = "Mode";
+
+/* What's New, permission window, About */
+"Apple M%@ or a newer chip" = "Apple M%@ atau chip yang lebih baru";
+"Locked Gaze requires %@. This Mac has: %@." = "Locked Gaze memerlukan %@. Mac ini memiliki: %@.";
+"Away wherever you switch modes" = "“Istirahat” di semua tempat Anda mengganti mode";
+"Choose Away in the menu, the Mode and Camera panel, the widget or Control Center. If a microphone is in use, Locked Gaze reminds you to mute it in the call." = "Pilih “Istirahat” di menu, panel “Mode dan Kamera”, widget, atau Pusat Kontrol. Jika mikrofon sedang digunakan, Locked Gaze mengingatkan Anda untuk membisukannya di panggilan.";
+"Natural Eye Movements" = "Gerakan Mata Alami";
+"Choose it in Settings: your gaze stays on the camera but now and then moves a little, as people's eyes do, just below the camera or along a line of text. Settings can also show Browser mode." = "Pilih ini di “Pengaturan”: pandangan Anda tetap ke kamera, tetapi sesekali bergerak sedikit seperti mata pada umumnya, tepat di bawah kamera atau mengikuti sebaris teks. Di “Pengaturan”, Anda juga dapat menampilkan mode “Browser”.";
+"Kept only in memory" = "Hanya disimpan di memori";
+"The Away avatar is never saved and is gone when you quit Locked Gaze. During Away, your call receives it like your live video." = "Avatar Istirahat tidak pernah disimpan dan akan hilang saat Anda menutup Locked Gaze. Selama “Istirahat”, panggilan menerimanya seperti video langsung Anda.";
+"Private by design" = "Dirancang untuk menjaga privasi";
+"Cancel" = "Batalkan";
+"Check Again" = "Periksa Lagi";
+"Your camera frames stay on your Mac." = "Gambar dari kamera Anda tetap berada di Mac.";
+"Keep your eyes on the conversation." = "Arahkan pandangan Anda ke percakapan.";
+"Version %@" = "Versi %@";
+"On-device" = "Di Mac Anda";
+"Private" = "Pribadi";
+"Offline" = "Offline";
+"Stay present. Stay yourself." = "Tetap hadir. Tetap jadi diri sendiri.";
+"A little help with eye contact, so you can focus on the people on your screen." = "Sedikit bantuan untuk kontak mata, agar Anda dapat fokus pada orang-orang di layar.";
+"No video uploads. No saved recordings: your Away avatar stays in memory until you quit." = "Tidak ada video yang diunggah. Tidak ada rekaman yang disimpan: avatar Istirahat Anda tetap di memori hingga Anda menutup aplikasi.";
+"Follow on GitHub" = "Ikuti di GitHub";
+"Open github.com/albond/locked-gaze in your browser" = "Buka github.com/albond/locked-gaze di browser Anda";
+"Follow Locked Gaze on GitHub" = "Ikuti Locked Gaze di GitHub";
+"Made for Mac by albond" = "Dibuat untuk Mac oleh albond";
+
+/* What's New window */
+"What's New" = "Yang Baru";
+"Locked Gaze %@" = "Locked Gaze %@";
+"Continue" = "Lanjutkan";
+"What's New in Locked Gaze" = "Yang Baru di Locked Gaze";
+
+/* Settings */
+"Settings" = "Pengaturan";
+"About" = "Mengenai";
+"Eye Movements" = "Gerakan Mata";
+"Your gaze stays exactly on the camera." = "Pandangan Anda tetap tepat ke kamera.";
+"Your gaze stays on the camera, but now and then moves a little, as people's eyes do: just below the camera, or along a line of text, then back." = "Pandangan Anda tetap ke kamera, tetapi sesekali bergerak sedikit seperti mata pada umumnya: tepat di bawah kamera atau mengikuti sebaris teks, lalu kembali.";
+"Reading direction" = "Arah membaca";
+"Browser Mode" = "Mode Browser";
+"Show Browser mode" = "Tampilkan mode “Browser”";
+"Always on here: your Mac's management blocks the Locked Gaze camera, so meetings in Safari or Chrome are the way to use Locked Gaze." = "Selalu nyala di sini: pengelolaan Mac Anda memblokir kamera Locked Gaze, sehingga Locked Gaze hanya dapat digunakan dalam rapat di Safari atau Chrome.";
+"Use Locked Gaze in meetings in Safari or Chrome, without the Locked Gaze camera. Adds Browser to the menu and the Mode and Camera panel." = "Gunakan Locked Gaze dalam rapat di Safari atau Chrome, tanpa kamera Locked Gaze. Menambahkan “Browser” ke menu dan panel “Mode dan Kamera”.";
+"Changes apply right away, also during a call." = "Perubahan langsung berlaku, juga selama panggilan.";
+"Locked Gaze Settings" = "Pengaturan Locked Gaze";
+
+/* Settings: choices */
+"Look Straight" = "Lihat Lurus";
+"Left to Right" = "Kiri ke Kanan";
+"Right to Left" = "Kanan ke Kiri";
+
+/* Preview window */
+"Preview" = "Pratinjau";
+"Original" = "Asli";
+"Preview frames stay on your Mac and are never saved." = "Gambar pratinjau tetap berada di Mac Anda dan tidak pernah disimpan.";
+"Away: calls see the avatar on the right while you are away." = "“Istirahat”: peserta panggilan melihat avatar di sebelah kanan saat Anda pergi.";
+"Locked Gaze is off. Choose Locked Gaze to send the view on the right to calls." = "Locked Gaze mati. Pilih “Locked Gaze” untuk mengirim gambar di sebelah kanan ke panggilan.";
+"Locked Gaze is off. Choose Browser to send the view on the right to calls." = "Locked Gaze mati. Pilih “Browser” untuk mengirim gambar di sebelah kanan ke panggilan.";
+"Pass-through: calls receive the original view on the left." = "“Asli”: panggilan menerima gambar asli di sebelah kiri.";
+"Calls using the Locked Gaze camera see the view on the right." = "Panggilan yang menggunakan kamera Locked Gaze menampilkan gambar di sebelah kanan.";
+"Away: calls see your avatar while your camera rests." = "“Istirahat”: peserta panggilan melihat avatar Anda selagi kamera Anda beristirahat.";
+"Browser: meetings in your web browser that choose Locked Gaze Camera see the view on the right." = "“Browser”: rapat di browser web yang menggunakan Locked Gaze Camera menampilkan gambar di sebelah kanan.";
+"View" = "Tampilan";
+"Show the corrected camera or your Away avatar on the right" = "Tampilkan gambar kamera yang dikoreksi atau avatar Istirahat Anda di sebelah kanan";
+"Source camera for the preview and the Locked Gaze camera" = "Kamera sumber untuk pratinjau dan kamera Locked Gaze";
+"Locked Gaze view" = "Gambar Locked Gaze";
+"Original camera view" = "Gambar asli kamera";
+"Starting camera…" = "Memulai kamera…";
+"Preview unavailable" = "Pratinjau tidak tersedia";
+"Locked Gaze Preview" = "Pratinjau Locked Gaze";
+
+/* Away */
+"Done" = "Selesai";
+
+/* Away problems */
+"The Away avatar could not be created or shown (error %d)." = "Avatar Istirahat tidak dapat dibuat atau ditampilkan (kesalahan %d).";
+
+/* Permission windows */
+"Camera Access Required" = "Akses Kamera Diperlukan";
+"Camera access is restricted on this Mac. Check Screen Time, or ask your device administrator. After access is allowed, click Check Again." = "Akses kamera dibatasi di Mac ini. Periksa Durasi Layar, atau tanyakan kepada administrator perangkat Anda. Setelah akses diizinkan, klik “Periksa Lagi”.";
+"Turn on Locked Gaze in System Settings > Privacy & Security > Camera. Then click Check Again to continue." = "Nyalakan Locked Gaze di Pengaturan Sistem > Privasi & Keamanan > Kamera. Lalu klik “Periksa Lagi” untuk melanjutkan.";
+"Open Camera Extensions and turn on Locked Gaze. Then return here and click Check Again." = "Buka Ekstensi Kamera dan nyalakan Locked Gaze. Lalu kembali ke sini dan klik “Periksa Lagi”.";
+"Open Camera Extensions…" = "Buka Ekstensi Kamera…";
+"Open Privacy & Security and allow the Locked Gaze camera extension. Then return here and click Check Again." = "Buka Privasi & Keamanan dan izinkan ekstensi kamera Locked Gaze. Lalu kembali ke sini dan klik “Periksa Lagi”.";
+"Open Privacy & Security…" = "Buka Privasi & Keamanan…";
+"Camera Extension Approval Required" = "Ekstensi Kamera Perlu Disetujui";
+"Open System Settings…" = "Buka Pengaturan Sistem…";
+
+/* Camera extension */
+"Allow the Locked Gaze camera extension in System Settings, then click Check Again. On macOS 15 or later, open General > Login Items & Extensions > Camera Extensions. On macOS 14, open Privacy & Security." = "Izinkan ekstensi kamera Locked Gaze di Pengaturan Sistem, lalu klik “Periksa Lagi”. Di macOS 15 atau lebih baru, buka Umum > Item Masuk & Ekstensi > Ekstensi Kamera. Di macOS 14, buka Privasi & Keamanan.";
+"Restart your Mac to finish installing the camera extension." = "Mulai ulang Mac Anda untuk menyelesaikan penginstalan ekstensi kamera.";
+"Your organization's policy for this Mac blocks the Locked Gaze camera extension, so other apps can't use the Locked Gaze camera. Ask your IT administrator to allow this system extension: %@. Choose Browser to use Locked Gaze in meetings in your web browser; Preview still works." = "Kebijakan organisasi Anda untuk Mac ini memblokir ekstensi kamera Locked Gaze, sehingga aplikasi lain tidak dapat menggunakan kamera Locked Gaze. Minta administrator TI Anda untuk mengizinkan ekstensi sistem ini: %@. Pilih “Browser” untuk menggunakan Locked Gaze dalam rapat di browser web. “Pratinjau” tetap berfungsi.";
+
+/* Chrome setup window */
+"Save the Locked Gaze Extension for Chrome" = "Simpan Ekstensi Locked Gaze untuk Chrome";
+"Choose where to keep the extension folder. Chrome loads it from here, so keep the folder; Locked Gaze updates it after app updates." = "Pilih tempat menyimpan folder ekstensi. Chrome memuat ekstensi dari sini, jadi jangan hapus folder ini. Locked Gaze memperbaruinya setelah aplikasi diperbarui.";
+"Save" = "Simpan";
+"Connect Google Chrome" = "Hubungkan Google Chrome";
+"Click Save so that the Locked Gaze extension in Google Chrome can receive video from Locked Gaze. The file tells Chrome where the Locked Gaze helper is; nothing leaves your Mac." = "Klik “Simpan” agar ekstensi Locked Gaze di Google Chrome dapat menerima video dari Locked Gaze. File ini memberi tahu Chrome lokasi program pembantu Locked Gaze. Tidak ada yang keluar dari Mac Anda.";
+"Add Locked Gaze to Chrome" = "Tambahkan Locked Gaze ke Chrome";
+"Do these steps once, in order." = "Lakukan langkah-langkah ini sekali saja, secara berurutan.";
+"Save the extension folder" = "Simpan folder ekstensi";
+"Saved to %@. Keep this folder: Chrome loads the extension from it." = "Disimpan di %@. Jangan hapus folder ini: Chrome memuat ekstensi dari sini.";
+"Locked Gaze includes the Chrome extension. Choose where to save its folder, for example Documents." = "Locked Gaze sudah menyertakan ekstensi Chrome. Pilih tempat menyimpan foldernya, misalnya Dokumen.";
+"Save Extension Folder…" = "Simpan Folder Ekstensi…";
+"Show in Finder" = "Tampilkan pada Finder";
+"Save Elsewhere…" = "Simpan di Tempat Lain…";
+"Let Chrome start Locked Gaze" = "Izinkan Chrome memulai Locked Gaze";
+"Done. Chrome can reach Locked Gaze on this Mac; nothing goes online." = "Selesai. Chrome dapat menjangkau Locked Gaze di Mac ini. Tidak ada yang dikirim ke internet.";
+"Save a small file in Chrome's folder; the save window opens there with the name filled in. Just click Save." = "Simpan file kecil di folder Chrome. Jendela penyimpanan terbuka di tempat yang tepat dengan nama yang sudah terisi. Cukup klik “Simpan”.";
+"Allow Chrome…" = "Izinkan Chrome…";
+"Open Chrome's Extensions page" = "Buka halaman “Ekstensi” di Chrome";
+"Chrome does not let apps open this page, so go there by its address: click Chrome's address bar, paste with ⌘V and press Return." = "Chrome tidak mengizinkan aplikasi membuka halaman ini, jadi bukalah melalui alamatnya: klik bar alamat Chrome, tempel dengan ⌘V, lalu tekan Return.";
+"Copied — Open Chrome Again" = "Disalin – Buka Chrome Lagi";
+"Copy Address and Open Chrome" = "Salin Alamat dan Buka Chrome";
+"Turn on Developer mode" = "Nyalakan “Mode developer”";
+"The switch is in the top-right corner of that page." = "Tombolnya ada di pojok kanan atas halaman tersebut.";
+"Click Load unpacked" = "Klik “Muat yang belum dibuka”";
+"Choose the folder you saved in step 1: %@." = "Pilih folder yang Anda simpan di langkah 1: %@.";
+"Choose the folder you saved in step 1." = "Pilih folder yang Anda simpan di langkah 1.";
+"Pick the camera in your meeting" = "Pilih kamera di rapat Anda";
+"In Google Meet, Microsoft Teams, Zoom, Webex, Jitsi, Whereby, Slack or Discord in Chrome, choose Locked Gaze Camera, with Browser selected in Locked Gaze. Chrome asks once per site to allow the camera." = "Di Google Meet, Microsoft Teams, Zoom, Webex, Jitsi, Whereby, Slack, atau Discord di Chrome, pilih Locked Gaze Camera, dengan “Browser” dipilih di Locked Gaze. Chrome meminta izin kamera satu kali untuk setiap situs.";
+"Copy" = "Salin";
+"Copy the address" = "Salin alamat";
+"Address: chrome://extensions" = "Alamat: chrome://extensions";
+"Step %lld, done" = "Langkah %lld, selesai";
+"Step %lld" = "Langkah %lld";
+
+/* Camera problems */
+"Turn on Locked Gaze in System Settings > Privacy & Security > Camera." = "Nyalakan Locked Gaze di Pengaturan Sistem > Privasi & Keamanan > Kamera.";
+"Could not connect to the camera." = "Tidak dapat terhubung ke kamera.";
+"The camera could not start." = "Kamera tidak dapat dimulai.";
+"The camera stream was interrupted. Reconnect your camera and choose the mode again." = "Video dari kamera terputus. Hubungkan kembali kamera Anda dan pilih mode lagi.";
+"The source camera was disconnected." = "Kamera sumber terputus.";
+"Away could not start. Choose it again." = "“Istirahat” tidak dapat dimulai. Pilih lagi.";
+"The source camera could not start again. Choose the mode again, or choose Off." = "Kamera sumber tidak dapat dimulai lagi. Pilih mode lagi, atau pilih “Mati”.";
+"The source camera did not send a picture, so Away keeps playing. Choose the mode again, or choose Off." = "Kamera sumber tidak mengirim gambar, sehingga “Istirahat” tetap berjalan. Pilih mode lagi, atau pilih “Mati”.";
+
+/* Camera problems: state */
+"The camera is changing state. Try again in a moment." = "Status kamera sedang berubah. Coba lagi sebentar lagi.";
+
+/* Camera problems: modes */
+"Away starts from Pass-through, Locked Gaze or Browser. Choose one of them first, then Away." = "“Istirahat” dimulai dari “Asli”, “Locked Gaze”, atau “Browser”. Pilih salah satunya terlebih dahulu, lalu “Istirahat”.";
+
+/* Camera problems: choice of camera */
+"The selected camera is unavailable. Reconnect it or choose another source camera." = "Kamera yang dipilih tidak tersedia. Hubungkan kembali atau pilih kamera sumber lain.";
+"Connect a webcam or an iPhone using Continuity Camera." = "Hubungkan webcam atau iPhone menggunakan Kamera Kontinuitas.";
+
+/* Virtual camera problems */
+"The virtual camera service did not respond. Choose the mode again." = "Layanan kamera virtual tidak merespons. Pilih mode lagi.";
+"The virtual camera connection was interrupted. Choose the mode again." = "Koneksi kamera virtual terputus. Pilih mode lagi.";
+"The virtual camera stopped responding. Choose the mode again." = "Kamera virtual berhenti merespons. Pilih mode lagi.";
+
+/* Virtual camera problems: start */
+"macOS has not connected the virtual camera yet. Wait a moment and choose the mode again." = "macOS belum menghubungkan kamera virtual. Tunggu sebentar dan pilih mode lagi.";
+
+/* Technical problem */
+"Locked Gaze ran into a technical problem (%@). Quit Locked Gaze and open it again." = "Locked Gaze mengalami masalah teknis (%@). Tutup Locked Gaze, lalu buka lagi.";
+
+/* Widget */
+"Switch between Off, Pass-through, Locked Gaze and Away." = "Beralih antara “Mati”, “Asli”, “Locked Gaze”, dan “Istirahat”.";
+
+/* Control Center */
+"Locked Gaze ›" = "Locked Gaze ›";
+"Mode and Camera" = "Mode dan Kamera";
+"Open a panel to switch the mode and choose the source camera." = "Buka panel untuk mengganti mode dan memilih kamera sumber.";
+"Correct eye contact. Add Pass-through, Away, Browser and Off next to it for a full mode switch." = "Koreksi kontak mata. Tambahkan “Asli”, “Istirahat”, “Browser”, dan “Mati” di sebelahnya untuk beralih di antara semua mode.";
+"Send your original camera through the Locked Gaze camera." = "Kirim gambar asli kamera Anda melalui kamera Locked Gaze.";
+"Locked Gaze Off" = "Locked Gaze Mati";
+"Stop the Locked Gaze camera." = "Hentikan kamera Locked Gaze.";
+"Show your Away avatar while you are away. If you have none yet, Locked Gaze asks you to create one." = "Tampilkan avatar Istirahat saat Anda pergi. Jika Anda belum memilikinya, Locked Gaze meminta Anda membuatnya.";
+"Correct eye contact for meetings in your web browser only." = "Koreksi kontak mata hanya untuk rapat di browser web.";
+
+/* Shortcuts and Control Center actions */
+"Open Locked Gaze and try again." = "Buka Locked Gaze dan coba lagi.";
+"Choose Locked Gaze Mode" = "Pilih Mode Locked Gaze";
+"Switch Locked Gaze off, to pass-through, to eye contact correction, to your Away avatar, or to eye contact correction for web browsers only." = "Matikan Locked Gaze, atau beralih ke gambar asli kamera, koreksi kontak mata, avatar Istirahat Anda, atau koreksi kontak mata hanya untuk browser web.";
+"Set Locked Gaze" = "Beralih ke Locked Gaze";
+"Turn eye contact correction on, or switch Locked Gaze off." = "Nyalakan koreksi kontak mata, atau matikan Locked Gaze.";
+"Set Pass-through" = "Beralih ke Asli";
+"Send the original camera through Locked Gaze, or switch Locked Gaze off." = "Kirim gambar asli kamera melalui Locked Gaze, atau matikan Locked Gaze.";
+"Switch Locked Gaze Off" = "Matikan Locked Gaze";
+"Set Away" = "Beralih ke Istirahat";
+"Show your Away avatar while you are away, or switch Locked Gaze off." = "Tampilkan avatar Istirahat saat Anda pergi, atau matikan Locked Gaze.";
+"Set Browser" = "Beralih ke Browser";
+"Correct eye contact for meetings in your web browser only, or switch Locked Gaze off." = "Koreksi kontak mata hanya untuk rapat di browser web, atau matikan Locked Gaze.";
+"Show Locked Gaze Mode and Camera" = "Tampilkan “Mode dan Kamera” Locked Gaze";
+"Open a panel to switch the Locked Gaze mode and choose the source camera." = "Buka panel untuk mengganti mode Locked Gaze dan memilih kamera sumber.";
+"Look at the dot and blink once" = "Lihat titik dan berkediplah sekali";
+"Stay in view, alone, with nothing in front of your face" = "Tetap di dalam gambar, sendirian, dan tanpa apa pun di depan wajah Anda";
+"Ready" = "Siap";
+"Done. You can step away." = "Selesai. Anda boleh pergi.";
+"Locked Gaze could not see your face. Sit in front of the camera and choose Away again." = "Locked Gaze tidak dapat melihat wajah Anda. Duduklah di depan kamera dan pilih “Istirahat” lagi.";
+"Locked Gaze did not see you blink. Choose Away again, look at the dot and blink once." = "Locked Gaze tidak melihat Anda berkedip. Pilih “Istirahat” lagi, lihat titik, dan berkediplah sekali.";
+"The camera stopped sending frames. Choose Away again." = "Kamera berhenti mengirim gambar. Pilih “Istirahat” lagi.";
+"Choose Away once to see it here" = "Pilih “Istirahat” sekali untuk melihatnya di sini";
+"Choose Away when you step away, look at the dot in the middle of the screen and blink once. The call sees your avatar while your camera rests. Choose Pass-through or Locked Gaze to come back." = "Pilih “Istirahat” saat Anda pergi, lihat titik di tengah layar, dan berkediplah sekali. Peserta lain melihat avatar Anda selagi kamera Anda beristirahat. Pilih “Asli” atau “Locked Gaze” untuk kembali.";

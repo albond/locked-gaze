@@ -1,5 +1,19 @@
 # What's New
 
+## 1.3.0
+
+- Locked Gaze speaks your language: the app, its controls and the Safari and Chrome extensions come in 37 languages and follow the language of your Mac. The translations are machine-made; corrections are welcome.
+- Away: when you step away, choose Away, look at the dot in the middle of the screen and blink once. Your avatar takes your place in the call at once and your camera rests; choose Pass-through or Locked Gaze to come back, with a smooth crossfade both ways.
+- The avatar is made on your Mac from a single picture, so it looks like you do right now. It breathes, sways a little, blinks and now and then tilts its head, never the same way twice, while the background stays still.
+- While somebody speaks in the call, the avatar nods along a little. For this Locked Gaze follows how loud the sound on your Mac is, on macOS 14.2 or later and only during Away; macOS asks you first. The sound is never recorded, and your microphone is not used.
+- Away has its own Control Center control and a place in the widget, the Mode and Camera panel and the menu. If a microphone is in use, Locked Gaze reminds you to mute.
+- The avatar stays in memory and is never saved: it is gone when you quit Locked Gaze.
+- Settings, in the menu in place of About: choose Look Straight or Natural Eye Movements. With Natural Eye Movements your gaze stays on the camera but now and then looks just below it or moves a little along an imaginary line of text, so it no longer looks frozen. The movements are a few degrees at most and follow your reading direction (Left to Right or Right to Left).
+- Locked Gaze lets go of your eyes gently when you throw your head far back, look far down or turn far away, and takes over again when you return.
+- Settings can also show Browser mode on any Mac, for meetings in Safari or Chrome. About Locked Gaze is now a tab of Settings.
+- Away works in Browser mode too: on Macs that block the Locked Gaze camera, choose Away from Browser and the meeting in your browser sees your avatar; choose Browser to come back.
+- On Macs that block the Locked Gaze camera, Pass-through and Locked Gaze are hidden from the menu, the Mode and Camera panel and the widget instead of being turned off there.
+
 ## 1.2.0
 
 - Browser mode, for Macs whose management blocks the Locked Gaze camera: use Locked Gaze in Google Meet, Microsoft Teams, Zoom, Webex, Jitsi, Whereby, Slack, Discord and Preply in Safari or Chrome; turn on any other site with the Locked Gaze button in the browser toolbar. It appears only on such Macs; hold Option while opening the menu to see it anyway.

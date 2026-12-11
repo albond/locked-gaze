@@ -1,0 +1,32 @@
+{
+  "extensionDescription": {
+    "message": "Yalnızca Locked Gaze kamerasını engelleyen Mac’ler için: kamerayı web toplantılarına ekler. Yoksa kapalı tutun."
+  },
+  "buttonTurnOn": {
+    "message": "Bu sitede Locked Gaze Camera kamerasını kullanmak için tıklayın"
+  },
+  "buttonTurnOff": {
+    "message": "Locked Gaze Camera bu sitede açık. Kapatmak için tıklayın."
+  },
+  "buttonAlwaysOn": {
+    "message": "Locked Gaze Camera bu sitede açık"
+  },
+  "buttonInsecure": {
+    "message": "Locked Gaze Camera yalnızca güvenli (https) sitelerde çalışır"
+  },
+  "starting": {
+    "message": "Locked Gaze başlatılıyor…"
+  },
+  "notRunning": {
+    "message": "Locked Gaze çalışmıyor"
+  },
+  "notAvailable": {
+    "message": "Locked Gaze kullanılamıyor"
+  },
+  "chooseBrowser": {
+    "message": "Locked Gaze menüsünden “Tarayıcı” modunu seçin"
+  },
+  "setUpChrome": {
+    "message": "Locked Gaze’i açın ve “Google Chrome’u Ayarla” komutunu seçin"
+  }
+}

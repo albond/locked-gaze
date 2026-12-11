@@ -5,7 +5,8 @@ let visible = NSRect(x: 0, y: 0, width: 1512, height: 944)
 precondition(ModePanelLayout.origin(for: NSSize(width: 300, height: 200), in: visible) == NSPoint(x: 1202, y: 736))
 let second = NSRect(x: -1920, y: 100, width: 1920, height: 1055)
 precondition(ModePanelLayout.origin(for: NSSize(width: 300, height: 320), in: second) == NSPoint(x: -310, y: 827))
-print("Panel opens below the menu bar at the right edge of the screen in use")
+precondition(ModePanelLayout.origin(for: NSSize(width: 300, height: 200), in: visible, rightToLeft: true) == NSPoint(x: 10, y: 736))
+print("Panel opens below the menu bar at the right edge of the screen in use, at the left one in right-to-left languages")
 
 let usb = CameraChoice(id: "usb", name: "USB Camera", connected: true)
 let builtIn = CameraChoice(id: "builtin", name: "FaceTime HD Camera", connected: true)
@@ -40,3 +41,12 @@ for mode in GazeMode.allCases {
     precondition(NSImage(systemSymbolName: ModePanelView.symbol(mode), accessibilityDescription: nil) != nil)
 }
 print("PASS: panel camera rows match the Source Camera menu and every symbol exists")
+
+// Mode switch: equal shares, a long name takes what it needs, and everything shrinks only together.
+precondition(ModeRow.widths(ideal: [40, 50, 60], total: 300) == [100, 100, 100])
+precondition(ModeRow.widths(ideal: [20, 20, 90], total: 150) == [30, 30, 90])
+precondition(ModeRow.widths(ideal: [100, 200], total: 150) == [50, 100])
+for ideal in [[66.0, 53, 75, 51, 77], [26, 79, 75, 36, 52]] as [[CGFloat]] {
+    precondition(abs(ModeRow.widths(ideal: ideal, total: 300).reduce(0, +) - 300) < 0.001)
+}
+print("PASS: mode names get the width they need")

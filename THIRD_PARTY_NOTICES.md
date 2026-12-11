@@ -42,6 +42,33 @@ BSD-style copyright and license headers are reproduced in
 [Carotene-NOTICES.txt](LICENSES/Carotene-NOTICES.txt). This component retains
 its own terms and is not relicensed under the project's AGPL-3.0-only license.
 
+## MediaPipe selfie multiclass segmenter
+
+The Away avatar uses the MediaPipe selfie multiclass (256 × 256) segmentation
+network by Google, licensed under Apache License 2.0. It is converted to Core ML
+with unchanged weights; the channel order is changed and the final softmax is
+part of the converted model.
+
+- [Model card](https://huggingface.co/litert-community/MediaPipe-ImageSegmenter-Selfie-Multiclass)
+
+## Depth Anything V2 Small
+
+The Away avatar uses the Depth Anything V2 Small network by Lihe Yang et al.,
+licensed under Apache License 2.0. It is converted to Core ML with unchanged
+weights, a fixed 770 × 770 input, and the input normalization inside the model.
+
+- [Depth Anything V2 source](https://github.com/DepthAnything/Depth-Anything-V2)
+
+## MediaPipe canonical face model
+
+`Native/LGOneFrameFace.h` contains the points of the MediaPipe canonical face
+model, Copyright The MediaPipe Authors, licensed under Apache License 2.0.
+
+- [MediaPipe source](https://github.com/google-ai-edge/mediapipe)
+
+The Apache License 2.0 text for both networks and the face model is the one preserved in
+[OpenCV-LICENSE.txt](LICENSES/OpenCV-LICENSE.txt), which ships with the application.
+
 ## Apple frameworks
 
 The application uses macOS frameworks including AppKit, SwiftUI, AVFoundation,

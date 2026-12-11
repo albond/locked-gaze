@@ -37,11 +37,11 @@ final class CameraPublisherClient: @unchecked Sendable {
                         Logger(subsystem: CameraContract.appID, category: "Publisher").notice("Connected camera publisher pid=\(pid)")
                         reply.finish(.success(()))
                     } else if status == 1 { reply.finish(.failure(CameraConnectionError.notReady)) }
-                    else { reply.finish(.failure(GazeError.message(message ?? "Camera publisher failed."))) }
+                    else { reply.finish(.failure(GazeError.technical(message ?? "Camera publisher failed"))) }
                 }
                 // launchd may throttle a service recycled shortly after launch.
                 DispatchQueue.global().asyncAfter(deadline: .now() + 15) {
-                    reply.finish(.failure(GazeError.message("The virtual camera service did not respond. Choose the mode again.")))
+                    reply.finish(.failure(GazeError.message(String(localized: "The virtual camera service did not respond. Choose the mode again."))))
                 }
               }
             }, onCancel: { self.stop() })
@@ -57,15 +57,15 @@ final class CameraPublisherClient: @unchecked Sendable {
     func send(_ pixelBuffer: CVPixelBuffer, completion: ((String?) -> Void)? = nil) throws {
         let state: (NSXPCConnection, Int)? = try lock.withLock {
             if let failure { throw GazeError.message(failure) }
-            guard let connection else { throw GazeError.message("Camera publisher is stopped.") }
+            guard let connection else { throw GazeError.technical("Camera publisher is stopped") }
             guard !sending else { return nil }
             sending = true
             return (connection, generation)
         }
-        guard let (connection, token) = state else { completion?("Camera publisher is busy."); return }
+        guard let (connection, token) = state else { completion?(GazeError.technical("Camera publisher is busy").localizedDescription); return }
         guard let surface = CVPixelBufferGetIOSurface(pixelBuffer)?.takeUnretainedValue() else {
             lock.withLock { if generation == token { sending = false } }
-            throw GazeError.message("Camera frame has no shared storage.")
+            throw GazeError.technical("Camera frame has no shared storage")
         }
         // Keep the pool buffer retained until the service has taken ownership.
         let done: (String?) -> Void = { [weak self, pixelBuffer] error in
@@ -80,11 +80,14 @@ final class CameraPublisherClient: @unchecked Sendable {
         }
         let reply = ReplyOnce<String?>(done)
         let proxy = connection.remoteObjectProxyWithErrorHandler { _ in
-            reply.finish("The virtual camera connection was interrupted. Choose the mode again.")
+            reply.finish(String(localized: "The virtual camera connection was interrupted. Choose the mode again."))
         } as! CameraPublisherProtocol
-        proxy.send(surface, timestamp: ProcessInfo.processInfo.systemUptime) { reply.finish($0) }
+        proxy.send(surface, timestamp: ProcessInfo.processInfo.systemUptime) { fault in
+            // The service reports faults in English, for support.
+            reply.finish(fault.map { GazeError.technical($0).localizedDescription })
+        }
         DispatchQueue.global().asyncAfter(deadline: .now() + 2) {
-            reply.finish("The virtual camera stopped responding. Choose the mode again.")
+            reply.finish(String(localized: "The virtual camera stopped responding. Choose the mode again."))
         }
     }
 

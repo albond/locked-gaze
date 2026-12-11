@@ -1,0 +1,32 @@
+{
+  "extensionDescription": {
+    "message": "רק עבור מחשבי Mac שחוסמים את המצלמה Locked Gaze: מוסיף אותה לפגישות אינטרנט. אחרת, יש להשאיר כבוי."
+  },
+  "buttonTurnOn": {
+    "message": "יש ללחוץ כדי להשתמש ב-Locked Gaze Camera באתר הזה"
+  },
+  "buttonTurnOff": {
+    "message": "המצלמה Locked Gaze Camera פעילה באתר הזה. יש ללחוץ כדי לכבות אותה."
+  },
+  "buttonAlwaysOn": {
+    "message": "המצלמה Locked Gaze Camera פעילה באתר הזה"
+  },
+  "buttonInsecure": {
+    "message": "המצלמה Locked Gaze Camera פועלת רק באתרים מאובטחים (https)"
+  },
+  "starting": {
+    "message": "הפעלת Locked Gaze…"
+  },
+  "notRunning": {
+    "message": "היישום Locked Gaze אינו פועל"
+  },
+  "notAvailable": {
+    "message": "היישום Locked Gaze אינו זמין"
+  },
+  "chooseBrowser": {
+    "message": "יש לבחור ״דפדפן״ בתפריט Locked Gaze"
+  },
+  "setUpChrome": {
+    "message": "יש לפתוח את Locked Gaze ולבחור ״הגדרת Google Chrome״"
+  }
+}

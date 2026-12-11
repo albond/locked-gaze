@@ -3,7 +3,7 @@ import Foundation
 enum CameraConnectionError: LocalizedError {
     case notReady
     var errorDescription: String? {
-        "macOS has not connected the virtual camera yet. Wait a moment and choose the mode again."
+        String(localized: "macOS has not connected the virtual camera yet. Wait a moment and choose the mode again.")
     }
 }
 

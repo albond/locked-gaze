@@ -1,0 +1,250 @@
+/* Tiếng Việt (vi)
+   Left: the English text used in the code, do not change it. Right: the translation, edit it freely.
+   Keep %@, %lld and %d: they are replaced with a name or a number. */
+
+/* Mode names */
+"Off" = "Tắt";
+"Pass-through" = "Gốc";
+"Locked Gaze" = "Locked Gaze";
+"Away" = "Vắng mặt";
+"Browser" = "Trình duyệt";
+
+/* Camera state and Dock badge */
+"Web" = "Web";
+"Starting…" = "Đang bắt đầu…";
+"On" = "Bật";
+"Pass" = "Gốc";
+"Stopping…" = "Đang dừng…";
+
+/* Menu, alerts */
+"Source Camera" = "Camera nguồn";
+"Application resources are missing." = "Thiếu tài nguyên của ứng dụng.";
+"Preview…" = "Xem trước…";
+"Set Up Google Chrome…" = "Thiết lập Google Chrome…";
+"Set Up Virtual Camera Again…" = "Thiết lập lại camera ảo…";
+"Settings…" = "Cài đặt…";
+"🙏 Please Rate Our App" = "🙏 Hãy đánh giá ứng dụng của chúng tôi";
+"Quit Locked Gaze" = "Thoát Locked Gaze";
+"Locked Gaze is closing." = "Locked Gaze đang đóng.";
+"This Mac blocks the Locked Gaze camera" = "Máy Mac này chặn camera Locked Gaze";
+"Use Locked Gaze in the Browser" = "Sử dụng Locked Gaze trong trình duyệt";
+"Not Now" = "Để sau";
+"The virtual camera is ready. Choose Pass-through or Locked Gaze to use it in other apps." = "Camera ảo đã sẵn sàng. Chọn “Gốc” hoặc “Locked Gaze” để sử dụng camera này trong các ứng dụng khác.";
+"The camera did not start. Check the source camera, then choose Away again." = "Camera không khởi động. Hãy kiểm tra camera nguồn, sau đó chọn lại “Vắng mặt”.";
+"Your microphone is in use" = "Micrô của bạn đang được sử dụng";
+"Make sure you have muted it in the call, to avoid awkward situations. Away replaces only your video." = "Hãy chắc chắn rằng bạn đã tắt tiếng micrô trong cuộc gọi để người khác không nghe thấy điều gì khó xử. “Vắng mặt” chỉ thay thế video của bạn, không thay thế âm thanh.";
+"Microphone" = "Micrô";
+"OK" = "OK";
+"This Mac blocks the Locked Gaze virtual camera, so %@ is unavailable. Choose Browser to use Locked Gaze in meetings in your web browser, or choose Set Up Virtual Camera Again in the menu after your IT administrator allows it." = "Máy Mac này chặn camera ảo Locked Gaze nên “%@” không khả dụng. Chọn “Trình duyệt” để sử dụng Locked Gaze khi họp trong trình duyệt web, hoặc chọn “Thiết lập lại camera ảo” trong menu sau khi quản trị viên CNTT của bạn cho phép.";
+"Away starts from Pass-through or Locked Gaze. Choose one of them first, then Away." = "“Vắng mặt” bắt đầu từ “Gốc” hoặc “Locked Gaze”. Hãy chọn một trong hai chế độ đó trước, sau đó chọn “Vắng mặt”.";
+"Set Up Google Chrome?" = "Thiết lập Google Chrome?";
+"To use Locked Gaze in web meetings in Chrome (Google Meet, Microsoft Teams, Zoom and others), add the Locked Gaze extension to Chrome. In Safari, turn on Locked Gaze Camera in Safari Settings > Extensions instead. You can do this later from the menu." = "Để sử dụng Locked Gaze khi họp trên web trong Chrome (Google Meet, Microsoft Teams, Zoom và các dịch vụ khác), hãy thêm tiện ích Locked Gaze vào Chrome. Còn trong Safari, hãy bật Locked Gaze Camera trong Safari > Cài đặt > Phần mở rộng. Bạn có thể thực hiện việc này sau từ menu.";
+"Set Up Chrome…" = "Thiết lập Chrome…";
+
+/* Source Camera menu */
+"Automatic (System Preferred)" = "Tự động (Hệ thống chọn)";
+"Selected Camera Unavailable" = "Camera đã chọn không khả dụng";
+"No Cameras Connected" = "Không có camera nào được kết nối";
+
+/* Mode and Camera panel */
+"Hide Source Cameras" = "Ẩn các camera nguồn";
+"Show Source Cameras" = "Hiển thị các camera nguồn";
+"Mode" = "Chế độ";
+
+/* What's New, permission window, About */
+"Apple M%@ or a newer chip" = "Apple M%@ hoặc chip mới hơn";
+"Locked Gaze requires %@. This Mac has: %@." = "Locked Gaze yêu cầu %@. Máy Mac này có: %@.";
+"Away wherever you switch modes" = "“Vắng mặt” ở mọi nơi bạn chuyển chế độ";
+"Choose Away in the menu, the Mode and Camera panel, the widget or Control Center. If a microphone is in use, Locked Gaze reminds you to mute it in the call." = "Chọn “Vắng mặt” trong menu, bảng “Chế độ và camera”, widget hoặc Trung tâm điều khiển. Nếu micrô đang được sử dụng, Locked Gaze sẽ nhắc bạn tắt tiếng micrô trong cuộc gọi.";
+"Natural Eye Movements" = "Chuyển động mắt tự nhiên";
+"Choose it in Settings: your gaze stays on the camera but now and then moves a little, as people's eyes do, just below the camera or along a line of text. Settings can also show Browser mode." = "Chọn mục này trong “Cài đặt”: ánh mắt của bạn vẫn hướng vào camera nhưng thỉnh thoảng di chuyển một chút như mắt người thật, ngay bên dưới camera hoặc dọc theo một dòng chữ. Trong “Cài đặt”, bạn cũng có thể hiển thị chế độ “Trình duyệt”.";
+"Kept only in memory" = "Chỉ lưu trong bộ nhớ tạm";
+"The Away avatar is never saved and is gone when you quit Locked Gaze. During Away, your call receives it like your live video." = "Avatar Vắng mặt không bao giờ được lưu và sẽ biến mất khi bạn thoát Locked Gaze. Trong chế độ “Vắng mặt”, cuộc gọi nhận avatar giống như video trực tiếp của bạn.";
+"Private by design" = "Được thiết kế để bảo vệ quyền riêng tư";
+"Cancel" = "Hủy";
+"Check Again" = "Kiểm tra lại";
+"Your camera frames stay on your Mac." = "Hình ảnh từ camera luôn ở trên máy Mac của bạn.";
+"Keep your eyes on the conversation." = "Luôn hướng mắt vào cuộc trò chuyện.";
+"Version %@" = "Phiên bản %@";
+"On-device" = "Trên máy Mac";
+"Private" = "Riêng tư";
+"Offline" = "Ngoại tuyến";
+"Stay present. Stay yourself." = "Luôn hiện diện. Luôn là chính mình.";
+"A little help with eye contact, so you can focus on the people on your screen." = "Một chút trợ giúp về giao tiếp bằng mắt để bạn tập trung vào những người trên màn hình.";
+"No video uploads. No saved recordings: your Away avatar stays in memory until you quit." = "Không tải video lên mạng. Không lưu bản ghi: avatar Vắng mặt của bạn chỉ ở trong bộ nhớ tạm cho đến khi bạn thoát.";
+"Follow on GitHub" = "Theo dõi trên GitHub";
+"Open github.com/albond/locked-gaze in your browser" = "Mở github.com/albond/locked-gaze trong trình duyệt của bạn";
+"Follow Locked Gaze on GitHub" = "Theo dõi Locked Gaze trên GitHub";
+"Made for Mac by albond" = "albond tạo ra cho máy Mac";
+
+/* What's New window */
+"What's New" = "Tính năng mới";
+"Locked Gaze %@" = "Locked Gaze %@";
+"Continue" = "Tiếp tục";
+"What's New in Locked Gaze" = "Tính năng mới trong Locked Gaze";
+
+/* Settings */
+"Settings" = "Cài đặt";
+"About" = "Giới thiệu";
+"Eye Movements" = "Chuyển động mắt";
+"Your gaze stays exactly on the camera." = "Ánh mắt của bạn luôn hướng chính xác vào camera.";
+"Your gaze stays on the camera, but now and then moves a little, as people's eyes do: just below the camera, or along a line of text, then back." = "Ánh mắt của bạn vẫn hướng vào camera nhưng thỉnh thoảng di chuyển một chút như mắt người thật: ngay bên dưới camera hoặc dọc theo một dòng chữ, rồi quay lại.";
+"Reading direction" = "Hướng đọc";
+"Browser Mode" = "Chế độ trình duyệt";
+"Show Browser mode" = "Hiển thị chế độ “Trình duyệt”";
+"Always on here: your Mac's management blocks the Locked Gaze camera, so meetings in Safari or Chrome are the way to use Locked Gaze." = "Luôn bật tại đây: hệ thống quản lý máy Mac của bạn chặn camera Locked Gaze, nên bạn chỉ có thể sử dụng Locked Gaze khi họp trong Safari hoặc Chrome.";
+"Use Locked Gaze in meetings in Safari or Chrome, without the Locked Gaze camera. Adds Browser to the menu and the Mode and Camera panel." = "Sử dụng Locked Gaze khi họp trong Safari hoặc Chrome mà không cần camera Locked Gaze. Thêm “Trình duyệt” vào menu và bảng “Chế độ và camera”.";
+"Changes apply right away, also during a call." = "Các thay đổi được áp dụng ngay, kể cả trong cuộc gọi.";
+"Locked Gaze Settings" = "Cài đặt Locked Gaze";
+
+/* Settings: choices */
+"Look Straight" = "Nhìn thẳng";
+"Left to Right" = "Trái sang phải";
+"Right to Left" = "Phải sang trái";
+
+/* Preview window */
+"Preview" = "Xem trước";
+"Original" = "Gốc";
+"Preview frames stay on your Mac and are never saved." = "Hình ảnh xem trước luôn ở trên máy Mac của bạn và không bao giờ được lưu.";
+"Away: calls see the avatar on the right while you are away." = "“Vắng mặt”: những người trong cuộc gọi thấy avatar ở bên phải khi bạn vắng mặt.";
+"Locked Gaze is off. Choose Locked Gaze to send the view on the right to calls." = "Locked Gaze đang tắt. Chọn “Locked Gaze” để gửi hình ảnh ở bên phải đến cuộc gọi.";
+"Locked Gaze is off. Choose Browser to send the view on the right to calls." = "Locked Gaze đang tắt. Chọn “Trình duyệt” để gửi hình ảnh ở bên phải đến cuộc gọi.";
+"Pass-through: calls receive the original view on the left." = "“Gốc”: cuộc gọi nhận hình ảnh gốc ở bên trái.";
+"Calls using the Locked Gaze camera see the view on the right." = "Các cuộc gọi sử dụng camera Locked Gaze hiển thị hình ảnh ở bên phải.";
+"Away: calls see your avatar while your camera rests." = "“Vắng mặt”: những người trong cuộc gọi thấy avatar của bạn trong khi camera của bạn nghỉ.";
+"Browser: meetings in your web browser that choose Locked Gaze Camera see the view on the right." = "“Trình duyệt”: các cuộc họp trong trình duyệt web có chọn Locked Gaze Camera hiển thị hình ảnh ở bên phải.";
+"View" = "Chế độ xem";
+"Show the corrected camera or your Away avatar on the right" = "Hiển thị hình ảnh camera đã hiệu chỉnh hoặc avatar Vắng mặt của bạn ở bên phải";
+"Source camera for the preview and the Locked Gaze camera" = "Camera nguồn cho phần xem trước và camera Locked Gaze";
+"Locked Gaze view" = "Hình ảnh Locked Gaze";
+"Original camera view" = "Hình ảnh gốc của camera";
+"Starting camera…" = "Đang khởi động camera…";
+"Preview unavailable" = "Không thể xem trước";
+"Locked Gaze Preview" = "Xem trước Locked Gaze";
+
+/* Away */
+"Done" = "Xong";
+
+/* Away problems */
+"The Away avatar could not be created or shown (error %d)." = "Không thể tạo hoặc hiển thị avatar Vắng mặt (lỗi %d).";
+
+/* Permission windows */
+"Camera Access Required" = "Cần quyền truy cập camera";
+"Camera access is restricted on this Mac. Check Screen Time, or ask your device administrator. After access is allowed, click Check Again." = "Quyền truy cập camera bị hạn chế trên máy Mac này. Hãy kiểm tra Thời gian sử dụng hoặc hỏi quản trị viên thiết bị của bạn. Sau khi quyền truy cập được cho phép, hãy bấm “Kiểm tra lại”.";
+"Turn on Locked Gaze in System Settings > Privacy & Security > Camera. Then click Check Again to continue." = "Bật Locked Gaze trong Cài đặt hệ thống > Quyền riêng tư & Bảo mật > Camera. Sau đó, bấm “Kiểm tra lại” để tiếp tục.";
+"Open Camera Extensions and turn on Locked Gaze. Then return here and click Check Again." = "Mở Phần mở rộng camera và bật Locked Gaze. Sau đó, quay lại đây và bấm “Kiểm tra lại”.";
+"Open Camera Extensions…" = "Mở Phần mở rộng camera…";
+"Open Privacy & Security and allow the Locked Gaze camera extension. Then return here and click Check Again." = "Mở Quyền riêng tư & Bảo mật và cho phép phần mở rộng camera Locked Gaze. Sau đó, quay lại đây và bấm “Kiểm tra lại”.";
+"Open Privacy & Security…" = "Mở Quyền riêng tư & Bảo mật…";
+"Camera Extension Approval Required" = "Cần phê duyệt phần mở rộng camera";
+"Open System Settings…" = "Mở Cài đặt hệ thống…";
+
+/* Camera extension */
+"Allow the Locked Gaze camera extension in System Settings, then click Check Again. On macOS 15 or later, open General > Login Items & Extensions > Camera Extensions. On macOS 14, open Privacy & Security." = "Cho phép phần mở rộng camera Locked Gaze trong Cài đặt hệ thống, sau đó bấm “Kiểm tra lại”. Trên macOS 15 trở lên, mở Cài đặt chung > Mục đăng nhập & Phần mở rộng > Phần mở rộng camera. Trên macOS 14, mở Quyền riêng tư & Bảo mật.";
+"Restart your Mac to finish installing the camera extension." = "Khởi động lại máy Mac để hoàn tất cài đặt phần mở rộng camera.";
+"Your organization's policy for this Mac blocks the Locked Gaze camera extension, so other apps can't use the Locked Gaze camera. Ask your IT administrator to allow this system extension: %@. Choose Browser to use Locked Gaze in meetings in your web browser; Preview still works." = "Chính sách của tổ chức bạn cho máy Mac này chặn phần mở rộng camera Locked Gaze nên các ứng dụng khác không thể sử dụng camera Locked Gaze. Hãy yêu cầu quản trị viên CNTT cho phép phần mở rộng hệ thống này: %@. Chọn “Trình duyệt” để sử dụng Locked Gaze khi họp trong trình duyệt web. “Xem trước” vẫn hoạt động.";
+
+/* Chrome setup window */
+"Save the Locked Gaze Extension for Chrome" = "Lưu tiện ích Locked Gaze cho Chrome";
+"Choose where to keep the extension folder. Chrome loads it from here, so keep the folder; Locked Gaze updates it after app updates." = "Chọn nơi lưu giữ thư mục tiện ích. Chrome tải tiện ích từ đây nên hãy giữ lại thư mục này. Locked Gaze cập nhật thư mục sau khi ứng dụng được cập nhật.";
+"Save" = "Lưu";
+"Connect Google Chrome" = "Kết nối Google Chrome";
+"Click Save so that the Locked Gaze extension in Google Chrome can receive video from Locked Gaze. The file tells Chrome where the Locked Gaze helper is; nothing leaves your Mac." = "Bấm “Lưu” để tiện ích Locked Gaze trong Google Chrome có thể nhận video từ Locked Gaze. Tệp này cho Chrome biết vị trí của trình trợ giúp Locked Gaze. Không có dữ liệu nào rời khỏi máy Mac của bạn.";
+"Add Locked Gaze to Chrome" = "Thêm Locked Gaze vào Chrome";
+"Do these steps once, in order." = "Thực hiện các bước này một lần, theo thứ tự.";
+"Save the extension folder" = "Lưu thư mục tiện ích";
+"Saved to %@. Keep this folder: Chrome loads the extension from it." = "Đã lưu vào %@. Hãy giữ lại thư mục này: Chrome tải tiện ích từ đây.";
+"Locked Gaze includes the Chrome extension. Choose where to save its folder, for example Documents." = "Locked Gaze có sẵn tiện ích Chrome. Chọn nơi lưu thư mục của tiện ích, ví dụ như Tài liệu.";
+"Save Extension Folder…" = "Lưu thư mục tiện ích…";
+"Show in Finder" = "Hiển thị trong Finder";
+"Save Elsewhere…" = "Lưu ở nơi khác…";
+"Let Chrome start Locked Gaze" = "Cho phép Chrome khởi động Locked Gaze";
+"Done. Chrome can reach Locked Gaze on this Mac; nothing goes online." = "Đã xong. Chrome có thể kết nối với Locked Gaze trên máy Mac này. Không có dữ liệu nào được gửi lên mạng.";
+"Save a small file in Chrome's folder; the save window opens there with the name filled in. Just click Save." = "Lưu một tệp nhỏ vào thư mục của Chrome. Cửa sổ lưu sẽ mở đúng vị trí với tên đã điền sẵn. Bạn chỉ cần bấm “Lưu”.";
+"Allow Chrome…" = "Cho phép Chrome…";
+"Open Chrome's Extensions page" = "Mở trang “Tiện ích” của Chrome";
+"Chrome does not let apps open this page, so go there by its address: click Chrome's address bar, paste with ⌘V and press Return." = "Chrome không cho phép ứng dụng mở trang này, vì vậy hãy mở bằng địa chỉ: bấm vào thanh địa chỉ của Chrome, dán bằng ⌘V rồi nhấn Return.";
+"Copied — Open Chrome Again" = "Đã sao chép – Mở lại Chrome";
+"Copy Address and Open Chrome" = "Sao chép địa chỉ và mở Chrome";
+"Turn on Developer mode" = "Bật “Chế độ dành cho nhà phát triển”";
+"The switch is in the top-right corner of that page." = "Công tắc nằm ở góc trên cùng bên phải của trang đó.";
+"Click Load unpacked" = "Bấm “Tải tiện ích đã giải nén”";
+"Choose the folder you saved in step 1: %@." = "Chọn thư mục bạn đã lưu ở bước 1: %@.";
+"Choose the folder you saved in step 1." = "Chọn thư mục bạn đã lưu ở bước 1.";
+"Pick the camera in your meeting" = "Chọn camera trong cuộc họp của bạn";
+"In Google Meet, Microsoft Teams, Zoom, Webex, Jitsi, Whereby, Slack or Discord in Chrome, choose Locked Gaze Camera, with Browser selected in Locked Gaze. Chrome asks once per site to allow the camera." = "Trong Google Meet, Microsoft Teams, Zoom, Webex, Jitsi, Whereby, Slack hoặc Discord trên Chrome, hãy chọn Locked Gaze Camera, với “Trình duyệt” được chọn trong Locked Gaze. Chrome hỏi quyền sử dụng camera một lần cho mỗi trang web.";
+"Copy" = "Sao chép";
+"Copy the address" = "Sao chép địa chỉ";
+"Address: chrome://extensions" = "Địa chỉ: chrome://extensions";
+"Step %lld, done" = "Bước %lld, đã xong";
+"Step %lld" = "Bước %lld";
+
+/* Camera problems */
+"Turn on Locked Gaze in System Settings > Privacy & Security > Camera." = "Bật Locked Gaze trong Cài đặt hệ thống > Quyền riêng tư & Bảo mật > Camera.";
+"Could not connect to the camera." = "Không thể kết nối với camera.";
+"The camera could not start." = "Camera không thể khởi động.";
+"The camera stream was interrupted. Reconnect your camera and choose the mode again." = "Video từ camera bị gián đoạn. Hãy kết nối lại camera và chọn lại chế độ.";
+"The source camera was disconnected." = "Camera nguồn đã bị ngắt kết nối.";
+"Away could not start. Choose it again." = "Không thể bắt đầu “Vắng mặt”. Hãy chọn lại.";
+"The source camera could not start again. Choose the mode again, or choose Off." = "Camera nguồn không thể khởi động lại. Hãy chọn lại chế độ hoặc chọn “Tắt”.";
+"The source camera did not send a picture, so Away keeps playing. Choose the mode again, or choose Off." = "Camera nguồn không gửi hình ảnh nên “Vắng mặt” vẫn tiếp tục. Hãy chọn lại chế độ hoặc chọn “Tắt”.";
+
+/* Camera problems: state */
+"The camera is changing state. Try again in a moment." = "Camera đang thay đổi trạng thái. Hãy thử lại sau giây lát.";
+
+/* Camera problems: modes */
+"Away starts from Pass-through, Locked Gaze or Browser. Choose one of them first, then Away." = "“Vắng mặt” bắt đầu từ “Gốc”, “Locked Gaze” hoặc “Trình duyệt”. Hãy chọn một trong các chế độ đó trước, sau đó chọn “Vắng mặt”.";
+
+/* Camera problems: choice of camera */
+"The selected camera is unavailable. Reconnect it or choose another source camera." = "Camera đã chọn không khả dụng. Hãy kết nối lại hoặc chọn camera nguồn khác.";
+"Connect a webcam or an iPhone using Continuity Camera." = "Hãy kết nối webcam hoặc iPhone bằng Camera thông suốt.";
+
+/* Virtual camera problems */
+"The virtual camera service did not respond. Choose the mode again." = "Dịch vụ camera ảo không phản hồi. Hãy chọn lại chế độ.";
+"The virtual camera connection was interrupted. Choose the mode again." = "Kết nối với camera ảo bị gián đoạn. Hãy chọn lại chế độ.";
+"The virtual camera stopped responding. Choose the mode again." = "Camera ảo đã ngừng phản hồi. Hãy chọn lại chế độ.";
+
+/* Virtual camera problems: start */
+"macOS has not connected the virtual camera yet. Wait a moment and choose the mode again." = "macOS chưa kết nối camera ảo. Hãy đợi giây lát rồi chọn lại chế độ.";
+
+/* Technical problem */
+"Locked Gaze ran into a technical problem (%@). Quit Locked Gaze and open it again." = "Locked Gaze gặp sự cố kỹ thuật (%@). Hãy thoát Locked Gaze rồi mở lại.";
+
+/* Widget */
+"Switch between Off, Pass-through, Locked Gaze and Away." = "Chuyển đổi giữa “Tắt”, “Gốc”, “Locked Gaze” và “Vắng mặt”.";
+
+/* Control Center */
+"Locked Gaze ›" = "Locked Gaze ›";
+"Mode and Camera" = "Chế độ và camera";
+"Open a panel to switch the mode and choose the source camera." = "Mở bảng để chuyển chế độ và chọn camera nguồn.";
+"Correct eye contact. Add Pass-through, Away, Browser and Off next to it for a full mode switch." = "Hiệu chỉnh giao tiếp bằng mắt. Thêm “Gốc”, “Vắng mặt”, “Trình duyệt” và “Tắt” bên cạnh để chuyển đổi giữa tất cả các chế độ.";
+"Send your original camera through the Locked Gaze camera." = "Gửi hình ảnh gốc của camera qua camera Locked Gaze.";
+"Locked Gaze Off" = "Tắt Locked Gaze";
+"Stop the Locked Gaze camera." = "Dừng camera Locked Gaze.";
+"Show your Away avatar while you are away. If you have none yet, Locked Gaze asks you to create one." = "Hiển thị avatar Vắng mặt khi bạn rời đi. Nếu bạn chưa có avatar, Locked Gaze sẽ yêu cầu bạn tạo.";
+"Correct eye contact for meetings in your web browser only." = "Chỉ hiệu chỉnh giao tiếp bằng mắt cho các cuộc họp trong trình duyệt web.";
+
+/* Shortcuts and Control Center actions */
+"Open Locked Gaze and try again." = "Hãy mở Locked Gaze và thử lại.";
+"Choose Locked Gaze Mode" = "Chọn chế độ Locked Gaze";
+"Switch Locked Gaze off, to pass-through, to eye contact correction, to your Away avatar, or to eye contact correction for web browsers only." = "Tắt Locked Gaze hoặc chuyển sang hình ảnh gốc của camera, hiệu chỉnh giao tiếp bằng mắt, avatar Vắng mặt của bạn hoặc hiệu chỉnh giao tiếp bằng mắt chỉ cho trình duyệt web.";
+"Set Locked Gaze" = "Chuyển sang Locked Gaze";
+"Turn eye contact correction on, or switch Locked Gaze off." = "Bật hiệu chỉnh giao tiếp bằng mắt hoặc tắt Locked Gaze.";
+"Set Pass-through" = "Chuyển sang Gốc";
+"Send the original camera through Locked Gaze, or switch Locked Gaze off." = "Gửi hình ảnh gốc của camera qua Locked Gaze hoặc tắt Locked Gaze.";
+"Switch Locked Gaze Off" = "Tắt Locked Gaze";
+"Set Away" = "Chuyển sang Vắng mặt";
+"Show your Away avatar while you are away, or switch Locked Gaze off." = "Hiển thị avatar Vắng mặt khi bạn rời đi hoặc tắt Locked Gaze.";
+"Set Browser" = "Chuyển sang Trình duyệt";
+"Correct eye contact for meetings in your web browser only, or switch Locked Gaze off." = "Chỉ hiệu chỉnh giao tiếp bằng mắt cho các cuộc họp trong trình duyệt web hoặc tắt Locked Gaze.";
+"Show Locked Gaze Mode and Camera" = "Hiển thị “Chế độ và camera” của Locked Gaze";
+"Open a panel to switch the Locked Gaze mode and choose the source camera." = "Mở bảng để chuyển chế độ Locked Gaze và chọn camera nguồn.";
+"Look at the dot and blink once" = "Nhìn vào chấm và chớp mắt một lần";
+"Stay in view, alone, with nothing in front of your face" = "Ở trong khung hình một mình và không để gì trước mặt";
+"Ready" = "Sẵn sàng";
+"Done. You can step away." = "Xong. Bạn có thể rời đi.";
+"Locked Gaze could not see your face. Sit in front of the camera and choose Away again." = "Locked Gaze không thấy khuôn mặt của bạn. Hãy ngồi trước camera và chọn lại “Vắng mặt”.";
+"Locked Gaze did not see you blink. Choose Away again, look at the dot and blink once." = "Locked Gaze không thấy bạn chớp mắt. Hãy chọn lại “Vắng mặt”, nhìn vào chấm và chớp mắt một lần.";
+"The camera stopped sending frames. Choose Away again." = "Camera đã ngừng gửi hình ảnh. Hãy chọn lại “Vắng mặt”.";
+"Choose Away once to see it here" = "Chọn “Vắng mặt” một lần để xem tại đây";
+"Choose Away when you step away, look at the dot in the middle of the screen and blink once. The call sees your avatar while your camera rests. Choose Pass-through or Locked Gaze to come back." = "Chọn “Vắng mặt” khi bạn rời đi, nhìn vào chấm ở giữa màn hình và chớp mắt một lần. Những người trong cuộc gọi thấy avatar của bạn trong khi camera của bạn nghỉ. Chọn “Gốc” hoặc “Locked Gaze” để quay lại.";

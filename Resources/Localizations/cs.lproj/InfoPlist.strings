@@ -1,0 +1,10 @@
+/* Čeština (cs): texts macOS shows for the app and its extensions */
+
+/* Locked Gaze uses your camera to correct your gaze in video calls. All processing happens on this Mac. */
+"NSCameraUsageDescription" = "Locked Gaze používá vaši kameru k úpravě vašeho pohledu ve videohovorech. Veškeré zpracování probíhá na tomto Macu.";
+/* Locked Gaze listens for speech in your call so that your Away avatar can nod along. The sound is never recorded and never leaves this Mac. */
+"NSAudioCaptureUsageDescription" = "Locked Gaze poslouchá řeč v hovoru, aby váš avatar mohl přikyvovat. Zvuk se nikdy nenahrává a nikdy neopustí tento Mac.";
+/* Locked Gaze supplies processed video to other camera apps. */
+"NSSystemExtensionUsageDescription" = "Locked Gaze poskytuje zpracované video dalším aplikacím, které používají kameru.";
+/* Adds Locked Gaze Camera to web meetings in Safari. */
+"NSHumanReadableDescription" = "Přidá Locked Gaze Camera do webových schůzek v Safari.";

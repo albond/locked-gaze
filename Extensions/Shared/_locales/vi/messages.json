@@ -1,0 +1,32 @@
+{
+  "extensionDescription": {
+    "message": "Chỉ dành cho máy Mac chặn camera Locked Gaze: thêm camera này vào cuộc họp trên web. Nếu không, hãy để tắt."
+  },
+  "buttonTurnOn": {
+    "message": "Bấm để sử dụng Locked Gaze Camera trên trang web này"
+  },
+  "buttonTurnOff": {
+    "message": "Locked Gaze Camera đang bật cho trang web này. Bấm để tắt."
+  },
+  "buttonAlwaysOn": {
+    "message": "Locked Gaze Camera đang bật cho trang web này"
+  },
+  "buttonInsecure": {
+    "message": "Locked Gaze Camera chỉ hoạt động trên trang web an toàn (https)"
+  },
+  "starting": {
+    "message": "Đang khởi động Locked Gaze…"
+  },
+  "notRunning": {
+    "message": "Locked Gaze hiện không chạy"
+  },
+  "notAvailable": {
+    "message": "Locked Gaze không khả dụng"
+  },
+  "chooseBrowser": {
+    "message": "Chọn “Trình duyệt” trong menu Locked Gaze"
+  },
+  "setUpChrome": {
+    "message": "Mở Locked Gaze và chọn “Thiết lập Google Chrome”"
+  }
+}

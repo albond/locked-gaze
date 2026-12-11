@@ -9,7 +9,7 @@ struct ControlStateStore {
     private struct Snapshot: Codable {
         let mode: GazeMode
         let processID: Int32
-        /// Device management blocks the virtual camera; absent in snapshots before 1.2.
+        /// Device management blocks the virtual camera; absent in older snapshots.
         var virtualCameraBlocked: Bool?
     }
 

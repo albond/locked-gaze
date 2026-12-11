@@ -19,19 +19,19 @@ final class CameraLifecycle {
         self.prepare = prepare; self.start = start; self.stop = stop
     }
     func setEnabled(_ enabled: Bool) async throws {
-        guard !closing else { throw GazeError.message("Locked Gaze is closing.") }
+        guard !closing else { throw GazeError.message(String(localized: "Locked Gaze is closing.")) }
         if (enabled && state == .active) || (!enabled && state == .idle) { return }
         try await change(to: enabled ? .starting : .stopping)
     }
     /// Restarts an active session in place, e.g. after the source camera changes.
     /// Observers see `starting`, never `idle`, so indicators stay enabled.
     func restart() async throws {
-        guard !closing else { throw GazeError.message("Locked Gaze is closing.") }
+        guard !closing else { throw GazeError.message(String(localized: "Locked Gaze is closing.")) }
         guard state == .active else { return }
         try await change(to: .starting, restarting: true)
     }
     private func change(to next: State, restarting: Bool = false) async throws {
-        guard state == .idle || state == .active else { throw GazeError.message("The camera is changing state. Try again in a moment.") }
+        guard state == .idle || state == .active else { throw GazeError.message(String(localized: "The camera is changing state. Try again in a moment.")) }
         operation += 1
         let token = operation
         state = next

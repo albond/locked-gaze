@@ -1,0 +1,250 @@
+/* עברית (he)
+   Left: the English text used in the code, do not change it. Right: the translation, edit it freely.
+   Keep %@, %lld and %d: they are replaced with a name or a number. */
+
+/* Mode names */
+"Off" = "כבוי";
+"Pass-through" = "מקורי";
+"Locked Gaze" = "Locked Gaze";
+"Away" = "הפסקה";
+"Browser" = "דפדפן";
+
+/* Camera state and Dock badge */
+"Web" = "ווב";
+"Starting…" = "מתחיל…";
+"On" = "פעיל";
+"Pass" = "מקורי";
+"Stopping…" = "מפסיק…";
+
+/* Menu, alerts */
+"Source Camera" = "מצלמת מקור";
+"Application resources are missing." = "חסרים קבצים של היישום.";
+"Preview…" = "תצוגה מקדימה…";
+"Set Up Google Chrome…" = "הגדרת Google Chrome…";
+"Set Up Virtual Camera Again…" = "הגדרה חוזרת של המצלמה הווירטואלית…";
+"Settings…" = "הגדרות…";
+"🙏 Please Rate Our App" = "🙏 נשמח לדירוג של היישום שלנו";
+"Quit Locked Gaze" = "סיום ״Locked Gaze״";
+"Locked Gaze is closing." = "היישום Locked Gaze נסגר.";
+"This Mac blocks the Locked Gaze camera" = "ה-Mac הזה חוסם את המצלמה Locked Gaze";
+"Use Locked Gaze in the Browser" = "שימוש ב-Locked Gaze בדפדפן";
+"Not Now" = "לא כעת";
+"The virtual camera is ready. Choose Pass-through or Locked Gaze to use it in other apps." = "המצלמה הווירטואלית מוכנה. כדי להשתמש בה ביישומים אחרים, יש לבחור ״מקורי״ או ״Locked Gaze״.";
+"The camera did not start. Check the source camera, then choose Away again." = "המצלמה לא התחילה לפעול. יש לבדוק את מצלמת המקור ולבחור שוב ״הפסקה״.";
+"Your microphone is in use" = "המיקרופון שלך בשימוש";
+"Make sure you have muted it in the call, to avoid awkward situations. Away replaces only your video." = "חשוב לוודא שהמיקרופון מושתק בשיחה, כדי להימנע ממצבים מביכים. ״הפסקה״ מחליף רק את הווידאו, ועדיין שומעים אותך.";
+"Microphone" = "מיקרופון";
+"OK" = "אישור";
+"This Mac blocks the Locked Gaze virtual camera, so %@ is unavailable. Choose Browser to use Locked Gaze in meetings in your web browser, or choose Set Up Virtual Camera Again in the menu after your IT administrator allows it." = "ה-Mac הזה חוסם את המצלמה הווירטואלית Locked Gaze, ולכן המצב ״%@״ אינו זמין. יש לבחור ״דפדפן״ כדי להשתמש ב-Locked Gaze בפגישות בדפדפן האינטרנט, או לבחור ״הגדרה חוזרת של המצלמה הווירטואלית״ בתפריט לאחר קבלת אישור ממנהל ה-IT.";
+"Away starts from Pass-through or Locked Gaze. Choose one of them first, then Away." = "המצב ״הפסקה״ מתחיל מתוך ״מקורי״ או ״Locked Gaze״. יש לבחור תחילה אחד מהם, ואז ״הפסקה״.";
+"Set Up Google Chrome?" = "להתחיל בתהליך הגדרת Google Chrome?";
+"To use Locked Gaze in web meetings in Chrome (Google Meet, Microsoft Teams, Zoom and others), add the Locked Gaze extension to Chrome. In Safari, turn on Locked Gaze Camera in Safari Settings > Extensions instead. You can do this later from the menu." = "כדי להשתמש ב-Locked Gaze בפגישות אינטרנט ב-Chrome (כגון Google Meet, Microsoft Teams, Zoom ואחרות), יש להוסיף ל-Chrome את התוסף Locked Gaze. ב-Safari, יש להפעיל במקום זאת את Locked Gaze Camera בהגדרות Safari > הרחבות. אפשר לעשות זאת גם מאוחר יותר מהתפריט.";
+"Set Up Chrome…" = "הגדרת Chrome…";
+
+/* Source Camera menu */
+"Automatic (System Preferred)" = "אוטומטית (המועדפת על המערכת)";
+"Selected Camera Unavailable" = "המצלמה שנבחרה אינה זמינה";
+"No Cameras Connected" = "אין מצלמות מחוברות";
+
+/* Mode and Camera panel */
+"Hide Source Cameras" = "הסתרת מצלמות המקור";
+"Show Source Cameras" = "הצגת מצלמות המקור";
+"Mode" = "מצב";
+
+/* What's New, permission window, About */
+"Apple M%@ or a newer chip" = "שבב Apple M%@ או חדש יותר";
+"Locked Gaze requires %@. This Mac has: %@." = "כדי להשתמש ב-Locked Gaze נדרש %@. השבב ב-Mac הזה: %@.";
+"Away wherever you switch modes" = "״הפסקה״ בכל מקום שבו מחליפים מצב";
+"Choose Away in the menu, the Mode and Camera panel, the widget or Control Center. If a microphone is in use, Locked Gaze reminds you to mute it in the call." = "אפשר לבחור ״הפסקה״ בתפריט, בחלונית ״מצב ומצלמה״, בווידג׳ט או במרכז הבקרה. אם המיקרופון בשימוש, Locked Gaze יזכיר לך להשתיק אותו בשיחה.";
+"Natural Eye Movements" = "תנועות עיניים טבעיות";
+"Choose it in Settings: your gaze stays on the camera but now and then moves a little, as people's eyes do, just below the camera or along a line of text. Settings can also show Browser mode." = "אפשר לבחור באפשרות זו בהגדרות: המבט שלך נשאר על המצלמה, אבל מדי פעם זז מעט, כמו אצל אנשים, אל מתחת למצלמה או לאורך שורת טקסט. בהגדרות אפשר גם להציג את מצב הדפדפן.";
+"Kept only in memory" = "נשמר בזיכרון בלבד";
+"The Away avatar is never saved and is gone when you quit Locked Gaze. During Away, your call receives it like your live video." = "אווטאר ההפסקה לעולם אינו נשמר, והוא נמחק ביציאה מ-Locked Gaze. במצב ״הפסקה״, השיחה מקבלת אותו כמו את הווידאו החי שלך.";
+"Private by design" = "פרטיות כבר מהתכנון";
+"Cancel" = "ביטול";
+"Check Again" = "בדיקה חוזרת";
+"Your camera frames stay on your Mac." = "תמונות המצלמה נשארות ב-Mac שלך.";
+"Keep your eyes on the conversation." = "המבט נשאר בשיחה.";
+"Version %@" = "גירסה %@";
+"On-device" = "במכשיר";
+"Private" = "פרטי";
+"Offline" = "לא מקוון";
+"Stay present. Stay yourself." = "להיות בשיחה. להישאר טבעיים.";
+"A little help with eye contact, so you can focus on the people on your screen." = "קצת עזרה בקשר עין, כדי שתהיה אפשרות להתמקד באנשים שעל המסך.";
+"No video uploads. No saved recordings: your Away avatar stays in memory until you quit." = "בלי העלאת וידאו ובלי שמירת הקלטות: אווטאר ההפסקה נשאר בזיכרון עד היציאה מהיישום.";
+"Follow on GitHub" = "מעקב ב-GitHub";
+"Open github.com/albond/locked-gaze in your browser" = "פתיחת github.com/albond/locked-gaze בדפדפן";
+"Follow Locked Gaze on GitHub" = "מעקב אחר Locked Gaze ב-GitHub";
+"Made for Mac by albond" = "נוצר עבור Mac על ידי albond";
+
+/* What's New window */
+"What's New" = "מה חדש";
+"Locked Gaze %@" = "Locked Gaze %@";
+"Continue" = "המשך";
+"What's New in Locked Gaze" = "מה חדש ב-Locked Gaze";
+
+/* Settings */
+"Settings" = "הגדרות";
+"About" = "מידע";
+"Eye Movements" = "תנועות עיניים";
+"Your gaze stays exactly on the camera." = "המבט שלך נשאר בדיוק על המצלמה.";
+"Your gaze stays on the camera, but now and then moves a little, as people's eyes do: just below the camera, or along a line of text, then back." = "המבט שלך נשאר על המצלמה, אבל מדי פעם זז מעט, כמו אצל אנשים: אל מתחת למצלמה או לאורך שורת טקסט, ואז חוזר.";
+"Reading direction" = "כיוון קריאה";
+"Browser Mode" = "מצב דפדפן";
+"Show Browser mode" = "הצגת מצב דפדפן";
+"Always on here: your Mac's management blocks the Locked Gaze camera, so meetings in Safari or Chrome are the way to use Locked Gaze." = "תמיד פעיל כאן: ניהול ה-Mac שלך חוסם את המצלמה Locked Gaze, ולכן הדרך להשתמש ב-Locked Gaze היא בפגישות ב-Safari או ב-Chrome.";
+"Use Locked Gaze in meetings in Safari or Chrome, without the Locked Gaze camera. Adds Browser to the menu and the Mode and Camera panel." = "שימוש ב-Locked Gaze בפגישות ב-Safari או ב-Chrome, ללא המצלמה Locked Gaze. האפשרות מוסיפה את ״דפדפן״ לתפריט ולחלונית ״מצב ומצלמה״.";
+"Changes apply right away, also during a call." = "השינויים חלים מיד, גם במהלך שיחה.";
+"Locked Gaze Settings" = "הגדרות Locked Gaze";
+
+/* Settings: choices */
+"Look Straight" = "מבט ישר";
+"Left to Right" = "משמאל לימין";
+"Right to Left" = "מימין לשמאל";
+
+/* Preview window */
+"Preview" = "תצוגה מקדימה";
+"Original" = "מקורי";
+"Preview frames stay on your Mac and are never saved." = "תמונות התצוגה המקדימה נשארות ב-Mac שלך ולעולם אינן נשמרות.";
+"Away: calls see the avatar on the right while you are away." = "הפסקה: בזמן ההיעדרות שלך, משתתפי השיחה רואים את האווטאר שמימין.";
+"Locked Gaze is off. Choose Locked Gaze to send the view on the right to calls." = "היישום Locked Gaze כבוי. כדי לשלוח לשיחות את התמונה שמימין, יש לבחור ״Locked Gaze״.";
+"Locked Gaze is off. Choose Browser to send the view on the right to calls." = "היישום Locked Gaze כבוי. כדי לשלוח לשיחות את התמונה שמימין, יש לבחור ״דפדפן״.";
+"Pass-through: calls receive the original view on the left." = "מקורי: השיחות מקבלות את התמונה המקורית שמשמאל.";
+"Calls using the Locked Gaze camera see the view on the right." = "בשיחות שמשתמשות במצלמה Locked Gaze רואים את התמונה שמימין.";
+"Away: calls see your avatar while your camera rests." = "הפסקה: משתתפי השיחה רואים את האווטאר שלך בזמן שהמצלמה נחה.";
+"Browser: meetings in your web browser that choose Locked Gaze Camera see the view on the right." = "דפדפן: בפגישות בדפדפן האינטרנט שבהן נבחרה Locked Gaze Camera רואים את התמונה שמימין.";
+"View" = "תצוגה";
+"Show the corrected camera or your Away avatar on the right" = "הצגת התמונה המתוקנת מהמצלמה או אווטאר ההפסקה מימין";
+"Source camera for the preview and the Locked Gaze camera" = "מצלמת המקור לתצוגה המקדימה ולמצלמה Locked Gaze";
+"Locked Gaze view" = "תמונת Locked Gaze";
+"Original camera view" = "התמונה המקורית מהמצלמה";
+"Starting camera…" = "המצלמה מתחילה לפעול…";
+"Preview unavailable" = "התצוגה המקדימה אינה זמינה";
+"Locked Gaze Preview" = "תצוגה מקדימה של Locked Gaze";
+
+/* Away */
+"Done" = "סיום";
+
+/* Away problems */
+"The Away avatar could not be created or shown (error %d)." = "לא ניתן היה ליצור או להציג את אווטאר ההפסקה (שגיאה %d).";
+
+/* Permission windows */
+"Camera Access Required" = "נדרשת גישה למצלמה";
+"Camera access is restricted on this Mac. Check Screen Time, or ask your device administrator. After access is allowed, click Check Again." = "הגישה למצלמה מוגבלת ב-Mac הזה. יש לבדוק את ״זמן מסך״ או לפנות למנהל המכשיר. לאחר אישור הגישה, יש ללחוץ על ״בדיקה חוזרת״.";
+"Turn on Locked Gaze in System Settings > Privacy & Security > Camera. Then click Check Again to continue." = "יש להפעיל את Locked Gaze בהגדרות המערכת > פרטיות ואבטחה > מצלמה. לאחר מכן, יש ללחוץ על ״בדיקה חוזרת״ כדי להמשיך.";
+"Open Camera Extensions and turn on Locked Gaze. Then return here and click Check Again." = "יש לפתוח את ״הרחבות מצלמה״ ולהפעיל את Locked Gaze. לאחר מכן, יש לחזור לכאן וללחוץ על ״בדיקה חוזרת״.";
+"Open Camera Extensions…" = "פתיחת ״הרחבות מצלמה״…";
+"Open Privacy & Security and allow the Locked Gaze camera extension. Then return here and click Check Again." = "יש לפתוח את ״פרטיות ואבטחה״ ולאשר את הרחבת המצלמה של Locked Gaze. לאחר מכן, יש לחזור לכאן וללחוץ על ״בדיקה חוזרת״.";
+"Open Privacy & Security…" = "פתיחת ״פרטיות ואבטחה״…";
+"Camera Extension Approval Required" = "נדרש אישור להרחבת המצלמה";
+"Open System Settings…" = "פתיחת הגדרות המערכת…";
+
+/* Camera extension */
+"Allow the Locked Gaze camera extension in System Settings, then click Check Again. On macOS 15 or later, open General > Login Items & Extensions > Camera Extensions. On macOS 14, open Privacy & Security." = "יש לאשר את הרחבת המצלמה של Locked Gaze בהגדרות המערכת, ואז ללחוץ על ״בדיקה חוזרת״. ב-macOS 15 ואילך, יש לפתוח את כללי > פריטי התחברות והרחבות > הרחבות מצלמה. ב-macOS 14, יש לפתוח את ״פרטיות ואבטחה״.";
+"Restart your Mac to finish installing the camera extension." = "יש להפעיל מחדש את ה-Mac כדי לסיים את התקנת הרחבת המצלמה.";
+"Your organization's policy for this Mac blocks the Locked Gaze camera extension, so other apps can't use the Locked Gaze camera. Ask your IT administrator to allow this system extension: %@. Choose Browser to use Locked Gaze in meetings in your web browser; Preview still works." = "מדיניות הארגון שלך עבור ה-Mac הזה חוסמת את הרחבת המצלמה של Locked Gaze, ולכן יישומים אחרים אינם יכולים להשתמש במצלמה Locked Gaze. יש לבקש ממנהל ה-IT לאשר את הרחבת המערכת הזו: %@. כדי להשתמש ב-Locked Gaze בפגישות בדפדפן האינטרנט, יש לבחור ״דפדפן״. ״תצוגה מקדימה״ ממשיכה לפעול.";
+
+/* Chrome setup window */
+"Save the Locked Gaze Extension for Chrome" = "שמירת התוסף Locked Gaze עבור Chrome";
+"Choose where to keep the extension folder. Chrome loads it from here, so keep the folder; Locked Gaze updates it after app updates." = "יש לבחור היכן לשמור את תיקיית התוסף. Chrome טוען את התוסף מכאן, לכן אין למחוק את התיקייה. Locked Gaze מעדכן אותה לאחר עדכוני היישום.";
+"Save" = "שמירה";
+"Connect Google Chrome" = "חיבור Google Chrome";
+"Click Save so that the Locked Gaze extension in Google Chrome can receive video from Locked Gaze. The file tells Chrome where the Locked Gaze helper is; nothing leaves your Mac." = "יש ללחוץ על ״שמירה״ כדי שהתוסף Locked Gaze ב-Google Chrome יוכל לקבל וידאו מ-Locked Gaze. הקובץ מציין ל-Chrome היכן נמצא רכיב העזר של Locked Gaze. שום מידע אינו יוצא מה-Mac שלך.";
+"Add Locked Gaze to Chrome" = "הוספת Locked Gaze ל-Chrome";
+"Do these steps once, in order." = "יש לבצע את השלבים האלה פעם אחת, לפי הסדר.";
+"Save the extension folder" = "שמירת תיקיית התוסף";
+"Saved to %@. Keep this folder: Chrome loads the extension from it." = "נשמר ב-%@. אין למחוק את התיקייה הזו: Chrome טוען ממנה את התוסף.";
+"Locked Gaze includes the Chrome extension. Choose where to save its folder, for example Documents." = "התוסף ל-Chrome כלול ב-Locked Gaze. יש לבחור היכן לשמור את התיקייה שלו, למשל ב״מסמכים״.";
+"Save Extension Folder…" = "שמירת תיקיית התוסף…";
+"Show in Finder" = "הצגה ב-Finder";
+"Save Elsewhere…" = "שמירה במקום אחר…";
+"Let Chrome start Locked Gaze" = "אישור ל-Chrome להפעיל את Locked Gaze";
+"Done. Chrome can reach Locked Gaze on this Mac; nothing goes online." = "בוצע. Chrome יכול להתחבר ל-Locked Gaze ב-Mac הזה. שום דבר אינו נשלח לאינטרנט.";
+"Save a small file in Chrome's folder; the save window opens there with the name filled in. Just click Save." = "יש לשמור קובץ קטן בתיקייה של Chrome. חלון השמירה נפתח שם כשהשם כבר מלא, וצריך רק ללחוץ על ״שמירה״.";
+"Allow Chrome…" = "אישור ל-Chrome…";
+"Open Chrome's Extensions page" = "פתיחת הדף ״תוספים״ ב-Chrome";
+"Chrome does not let apps open this page, so go there by its address: click Chrome's address bar, paste with ⌘V and press Return." = "הדפדפן Chrome אינו מאפשר ליישומים לפתוח את הדף הזה, לכן יש לעבור אליו לפי הכתובת: ללחוץ על שורת הכתובת של Chrome, להדביק באמצעות ⁦⌘V⁩ ולהקיש על Return.";
+"Copied — Open Chrome Again" = "הועתק — פתיחת Chrome שוב";
+"Copy Address and Open Chrome" = "העתקת הכתובת ופתיחת Chrome";
+"Turn on Developer mode" = "הפעלת ״מצב פיתוח״";
+"The switch is in the top-right corner of that page." = "המתג נמצא בפינה העליונה של הדף.";
+"Click Load unpacked" = "לחיצה על ״טעינת פריט Unpacked״";
+"Choose the folder you saved in step 1: %@." = "יש לבחור את התיקייה ששמרת בשלב 1: %@.";
+"Choose the folder you saved in step 1." = "יש לבחור את התיקייה ששמרת בשלב 1.";
+"Pick the camera in your meeting" = "בחירת המצלמה בפגישה";
+"In Google Meet, Microsoft Teams, Zoom, Webex, Jitsi, Whereby, Slack or Discord in Chrome, choose Locked Gaze Camera, with Browser selected in Locked Gaze. Chrome asks once per site to allow the camera." = "בפגישה ב-Google Meet, Microsoft Teams, Zoom, Webex, Jitsi, Whereby, Slack או Discord ב-Chrome, יש לבחור Locked Gaze Camera, כאשר ״דפדפן״ נבחר ב-Locked Gaze. Chrome מבקש אישור לשימוש במצלמה פעם אחת לכל אתר.";
+"Copy" = "העתקה";
+"Copy the address" = "העתקת הכתובת";
+"Address: chrome://extensions" = "כתובת: chrome://extensions";
+"Step %lld, done" = "שלב %lld, הושלם";
+"Step %lld" = "שלב %lld";
+
+/* Camera problems */
+"Turn on Locked Gaze in System Settings > Privacy & Security > Camera." = "יש להפעיל את Locked Gaze בהגדרות המערכת > פרטיות ואבטחה > מצלמה.";
+"Could not connect to the camera." = "לא ניתן היה להתחבר למצלמה.";
+"The camera could not start." = "לא ניתן היה להפעיל את המצלמה.";
+"The camera stream was interrupted. Reconnect your camera and choose the mode again." = "השידור מהמצלמה נקטע. יש לחבר מחדש את המצלמה ולבחור שוב את המצב.";
+"The source camera was disconnected." = "מצלמת המקור נותקה.";
+"Away could not start. Choose it again." = "לא ניתן היה להפעיל את ״הפסקה״. יש לבחור במצב הזה שוב.";
+"The source camera could not start again. Choose the mode again, or choose Off." = "לא ניתן היה להפעיל שוב את מצלמת המקור. יש לבחור שוב את המצב, או לבחור ״כבוי״.";
+"The source camera did not send a picture, so Away keeps playing. Choose the mode again, or choose Off." = "מצלמת המקור לא שלחה תמונה, ולכן ״הפסקה״ ממשיך לפעול. יש לבחור שוב את המצב, או לבחור ״כבוי״.";
+
+/* Camera problems: state */
+"The camera is changing state. Try again in a moment." = "מצב המצלמה משתנה כעת. יש לנסות שוב בעוד רגע.";
+
+/* Camera problems: modes */
+"Away starts from Pass-through, Locked Gaze or Browser. Choose one of them first, then Away." = "המצב ״הפסקה״ מתחיל מתוך ״מקורי״, ״Locked Gaze״ או ״דפדפן״. יש לבחור תחילה אחד מהם, ואז ״הפסקה״.";
+
+/* Camera problems: choice of camera */
+"The selected camera is unavailable. Reconnect it or choose another source camera." = "המצלמה שנבחרה אינה זמינה. יש לחבר אותה מחדש או לבחור מצלמת מקור אחרת.";
+"Connect a webcam or an iPhone using Continuity Camera." = "יש לחבר מצלמת אינטרנט, או iPhone באמצעות ״המשכיות במצלמה״.";
+
+/* Virtual camera problems */
+"The virtual camera service did not respond. Choose the mode again." = "שירות המצלמה הווירטואלית לא הגיב. יש לבחור שוב את המצב.";
+"The virtual camera connection was interrupted. Choose the mode again." = "החיבור למצלמה הווירטואלית נקטע. יש לבחור שוב את המצב.";
+"The virtual camera stopped responding. Choose the mode again." = "המצלמה הווירטואלית הפסיקה להגיב. יש לבחור שוב את המצב.";
+
+/* Virtual camera problems: start */
+"macOS has not connected the virtual camera yet. Wait a moment and choose the mode again." = "מערכת macOS עדיין לא חיברה את המצלמה הווירטואלית. יש להמתין רגע ולבחור שוב את המצב.";
+
+/* Technical problem */
+"Locked Gaze ran into a technical problem (%@). Quit Locked Gaze and open it again." = "אירעה בעיה טכנית ב-Locked Gaze (%@). יש לצאת מ-Locked Gaze ולפתוח אותו שוב.";
+
+/* Widget */
+"Switch between Off, Pass-through, Locked Gaze and Away." = "מעבר בין ״כבוי״, ״מקורי״, ״Locked Gaze״ ו״הפסקה״.";
+
+/* Control Center */
+"Locked Gaze ›" = "Locked Gaze ›";
+"Mode and Camera" = "מצב ומצלמה";
+"Open a panel to switch the mode and choose the source camera." = "פתיחת חלונית להחלפת המצב ולבחירת מצלמת המקור.";
+"Correct eye contact. Add Pass-through, Away, Browser and Off next to it for a full mode switch." = "תיקון קשר העין. אפשר להוסיף לצידו את ״מקורי״, ״הפסקה״, ״דפדפן״ ו״כבוי״ כדי לעבור בין כל המצבים.";
+"Send your original camera through the Locked Gaze camera." = "שליחת התמונה המקורית מהמצלמה דרך המצלמה Locked Gaze.";
+"Locked Gaze Off" = "כיבוי Locked Gaze";
+"Stop the Locked Gaze camera." = "הפסקת הפעולה של המצלמה Locked Gaze.";
+"Show your Away avatar while you are away. If you have none yet, Locked Gaze asks you to create one." = "הצגת אווטאר ההפסקה בזמן ההיעדרות שלך. אם עדיין אין לך אווטאר, Locked Gaze יבקש ממך ליצור אותו.";
+"Correct eye contact for meetings in your web browser only." = "תיקון קשר העין רק בפגישות בדפדפן האינטרנט.";
+
+/* Shortcuts and Control Center actions */
+"Open Locked Gaze and try again." = "יש לפתוח את Locked Gaze ולנסות שוב.";
+"Choose Locked Gaze Mode" = "בחירת מצב Locked Gaze";
+"Switch Locked Gaze off, to pass-through, to eye contact correction, to your Away avatar, or to eye contact correction for web browsers only." = "כיבוי Locked Gaze, או מעבר לתמונה המקורית, לתיקון קשר העין, לאווטאר ההפסקה או לתיקון קשר העין בדפדפני אינטרנט בלבד.";
+"Set Locked Gaze" = "הגדרת Locked Gaze";
+"Turn eye contact correction on, or switch Locked Gaze off." = "הפעלת תיקון קשר העין, או כיבוי Locked Gaze.";
+"Set Pass-through" = "מעבר למצב ״מקורי״";
+"Send the original camera through Locked Gaze, or switch Locked Gaze off." = "שליחת התמונה המקורית מהמצלמה דרך Locked Gaze, או כיבוי Locked Gaze.";
+"Switch Locked Gaze Off" = "כיבוי Locked Gaze";
+"Set Away" = "מעבר למצב ״הפסקה״";
+"Show your Away avatar while you are away, or switch Locked Gaze off." = "הצגת אווטאר ההפסקה בזמן ההיעדרות שלך, או כיבוי Locked Gaze.";
+"Set Browser" = "מעבר למצב ״דפדפן״";
+"Correct eye contact for meetings in your web browser only, or switch Locked Gaze off." = "תיקון קשר העין רק בפגישות בדפדפן האינטרנט, או כיבוי Locked Gaze.";
+"Show Locked Gaze Mode and Camera" = "הצגת ״מצב ומצלמה״ של Locked Gaze";
+"Open a panel to switch the Locked Gaze mode and choose the source camera." = "פתיחת חלונית להחלפת המצב של Locked Gaze ולבחירת מצלמת המקור.";
+"Look at the dot and blink once" = "יש להביט בנקודה ולמצמץ פעם אחת";
+"Stay in view, alone, with nothing in front of your face" = "יש להישאר בתמונה, ללא אנשים נוספים וללא שום דבר מול הפנים";
+"Ready" = "מוכן";
+"Done. You can step away." = "הושלם. אפשר להתרחק.";
+"Locked Gaze could not see your face. Sit in front of the camera and choose Away again." = "Locked Gaze לא הצליח לראות את הפנים שלך. יש לשבת מול המצלמה ולבחור שוב ״הפסקה״.";
+"Locked Gaze did not see you blink. Choose Away again, look at the dot and blink once." = "Locked Gaze לא זיהה מצמוץ. יש לבחור שוב ״הפסקה״, להביט בנקודה ולמצמץ פעם אחת.";
+"The camera stopped sending frames. Choose Away again." = "המצלמה הפסיקה לשלוח תמונה. יש לבחור שוב ״הפסקה״.";
+"Choose Away once to see it here" = "יש לבחור ״הפסקה״ פעם אחת כדי לראות אותה כאן";
+"Choose Away when you step away, look at the dot in the middle of the screen and blink once. The call sees your avatar while your camera rests. Choose Pass-through or Locked Gaze to come back." = "כשצריך להתרחק, יש לבחור ״הפסקה״, להביט בנקודה שבמרכז המסך ולמצמץ פעם אחת. משתתפי השיחה יראו את האווטאר שלך בזמן שהמצלמה נחה. כדי לחזור, יש לבחור ״מקורי״ או ״Locked Gaze״.";

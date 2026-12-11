@@ -1,0 +1,250 @@
+/* Українська (uk)
+   Left: the English text used in the code, do not change it. Right: the translation, edit it freely.
+   Keep %@, %lld and %d: they are replaced with a name or a number. */
+
+/* Mode names */
+"Off" = "Вимкнено";
+"Pass-through" = "Оригінал";
+"Locked Gaze" = "Locked Gaze";
+"Away" = "Перерва";
+"Browser" = "Браузер";
+
+/* Camera state and Dock badge */
+"Web" = "Веб";
+"Starting…" = "Запуск…";
+"On" = "Увімкнено";
+"Pass" = "Ориг.";
+"Stopping…" = "Зупинка…";
+
+/* Menu, alerts */
+"Source Camera" = "Камера-джерело";
+"Application resources are missing." = "Бракує ресурсів програми.";
+"Preview…" = "Перегляд…";
+"Set Up Google Chrome…" = "Налаштувати Google Chrome…";
+"Set Up Virtual Camera Again…" = "Налаштувати віртуальну камеру знову…";
+"Settings…" = "Параметри…";
+"🙏 Please Rate Our App" = "🙏 Будь ласка, оцініть нашу програму";
+"Quit Locked Gaze" = "Завершити програму «Locked Gaze»";
+"Locked Gaze is closing." = "Locked Gaze завершує роботу.";
+"This Mac blocks the Locked Gaze camera" = "Цей Mac блокує камеру Locked Gaze";
+"Use Locked Gaze in the Browser" = "Використовувати Locked Gaze у браузері";
+"Not Now" = "Не зараз";
+"The virtual camera is ready. Choose Pass-through or Locked Gaze to use it in other apps." = "Віртуальна камера готова. Виберіть «Оригінал» або Locked Gaze, щоб користуватися нею в інших програмах.";
+"The camera did not start. Check the source camera, then choose Away again." = "Камера не запустилася. Перевірте камеру-джерело та знову виберіть «Перерва».";
+"Your microphone is in use" = "Ваш мікрофон зараз працює";
+"Make sure you have muted it in the call, to avoid awkward situations. Away replaces only your video." = "Переконайтеся, що у дзвінку мікрофон вимкнено, інакше вас почують і може вийти незручно. «Перерва» замінює лише відео, а не звук.";
+"Microphone" = "Мікрофон";
+"OK" = "OK";
+"This Mac blocks the Locked Gaze virtual camera, so %@ is unavailable. Choose Browser to use Locked Gaze in meetings in your web browser, or choose Set Up Virtual Camera Again in the menu after your IT administrator allows it." = "Цей Mac блокує віртуальну камеру Locked Gaze, тому режим «%@» недоступний. Виберіть «Браузер», щоб користуватися Locked Gaze на зустрічах у браузері, або виберіть у меню «Налаштувати віртуальну камеру знову», коли ІТ-адміністратор дозволить камеру.";
+"Away starts from Pass-through or Locked Gaze. Choose one of them first, then Away." = "«Перерва» вмикається з режиму «Оригінал» або Locked Gaze. Спершу виберіть один із них, а потім — «Перерва».";
+"Set Up Google Chrome?" = "Налаштувати Google Chrome?";
+"To use Locked Gaze in web meetings in Chrome (Google Meet, Microsoft Teams, Zoom and others), add the Locked Gaze extension to Chrome. In Safari, turn on Locked Gaze Camera in Safari Settings > Extensions instead. You can do this later from the menu." = "Щоб користуватися Locked Gaze на вебзустрічах у Chrome (Google Meet, Microsoft Teams, Zoom та інших), додайте до Chrome розширення Locked Gaze. У Safari натомість увімкніть Locked Gaze Camera в меню «Параметри Safari > Розширення». Це можна зробити пізніше з меню.";
+"Set Up Chrome…" = "Налаштувати Chrome…";
+
+/* Source Camera menu */
+"Automatic (System Preferred)" = "Автоматично (вибір системи)";
+"Selected Camera Unavailable" = "Вибрана камера недоступна";
+"No Cameras Connected" = "Немає під’єднаних камер";
+
+/* Mode and Camera panel */
+"Hide Source Cameras" = "Сховати камери-джерела";
+"Show Source Cameras" = "Показати камери-джерела";
+"Mode" = "Режим";
+
+/* What's New, permission window, About */
+"Apple M%@ or a newer chip" = "Apple M%@ або новіший чіп";
+"Locked Gaze requires %@. This Mac has: %@." = "Для Locked Gaze потрібен %@. Чіп цього Mac: %@.";
+"Away wherever you switch modes" = "«Перерва» всюди, де ви перемикаєте режими";
+"Choose Away in the menu, the Mode and Camera panel, the widget or Control Center. If a microphone is in use, Locked Gaze reminds you to mute it in the call." = "Виберіть «Перерва» через меню, панель «Режим і камера», віджет або Центр керування. Якщо мікрофон працює, Locked Gaze нагадає вимкнути його у дзвінку.";
+"Natural Eye Movements" = "Природні рухи очей";
+"Choose it in Settings: your gaze stays on the camera but now and then moves a little, as people's eyes do, just below the camera or along a line of text. Settings can also show Browser mode." = "Виберіть цю опцію в параметрах: ваш погляд залишається на камері, але час від часу трохи зміщується, як це буває в людей, — трохи нижче камери або вздовж рядка тексту. У параметрах також можна ввімкнути показ режиму «Браузер».";
+"Kept only in memory" = "Зберігається лише в пам’яті";
+"The Away avatar is never saved and is gone when you quit Locked Gaze. During Away, your call receives it like your live video." = "Аватар для перерви ніколи не зберігається на диску й зникає, коли ви завершуєте роботу Locked Gaze. У режимі «Перерва» учасники дзвінка отримують його як ваше живе відео.";
+"Private by design" = "Приватність за задумом";
+"Cancel" = "Скасувати";
+"Check Again" = "Перевірити знову";
+"Your camera frames stay on your Mac." = "Кадри з камери залишаються на вашому Mac.";
+"Keep your eyes on the conversation." = "Не відводьте очей від розмови.";
+"Version %@" = "Версія %@";
+"On-device" = "На пристрої";
+"Private" = "Приватно";
+"Offline" = "Офлайн";
+"Stay present. Stay yourself." = "Будьте присутні. Будьте собою.";
+"A little help with eye contact, so you can focus on the people on your screen." = "Невелика допомога із зоровим контактом, щоб ви могли зосередитися на людях на екрані.";
+"No video uploads. No saved recordings: your Away avatar stays in memory until you quit." = "Відео нікуди не вивантажується. Записи не зберігаються: аватар для перерви залишається в пам’яті, доки ви не завершите програму.";
+"Follow on GitHub" = "Стежити на GitHub";
+"Open github.com/albond/locked-gaze in your browser" = "Відкрити github.com/albond/locked-gaze у браузері";
+"Follow Locked Gaze on GitHub" = "Стежити за Locked Gaze на GitHub";
+"Made for Mac by albond" = "Створено для Mac, автор — albond";
+
+/* What's New window */
+"What's New" = "Що нового";
+"Locked Gaze %@" = "Locked Gaze %@";
+"Continue" = "Продовжити";
+"What's New in Locked Gaze" = "Що нового в Locked Gaze";
+
+/* Settings */
+"Settings" = "Параметри";
+"About" = "Про програму";
+"Eye Movements" = "Рухи очей";
+"Your gaze stays exactly on the camera." = "Ваш погляд спрямовано точно в камеру.";
+"Your gaze stays on the camera, but now and then moves a little, as people's eyes do: just below the camera, or along a line of text, then back." = "Ваш погляд залишається на камері, але час від часу трохи зміщується, як це буває в людей: трохи нижче камери або вздовж рядка тексту, а потім повертається.";
+"Reading direction" = "Напрямок читання";
+"Browser Mode" = "Режим «Браузер»";
+"Show Browser mode" = "Показувати режим «Браузер»";
+"Always on here: your Mac's management blocks the Locked Gaze camera, so meetings in Safari or Chrome are the way to use Locked Gaze." = "Тут завжди ввімкнено: система керування вашим Mac блокує камеру Locked Gaze, тому користуватися Locked Gaze можна на зустрічах у Safari або Chrome.";
+"Use Locked Gaze in meetings in Safari or Chrome, without the Locked Gaze camera. Adds Browser to the menu and the Mode and Camera panel." = "Користуйтеся Locked Gaze на зустрічах у Safari або Chrome без камери Locked Gaze. Додає «Браузер» у меню та на панель «Режим і камера».";
+"Changes apply right away, also during a call." = "Зміни застосовуються одразу, навіть під час дзвінка.";
+"Locked Gaze Settings" = "Параметри Locked Gaze";
+
+/* Settings: choices */
+"Look Straight" = "Дивитися прямо";
+"Left to Right" = "Зліва направо";
+"Right to Left" = "Справа наліво";
+
+/* Preview window */
+"Preview" = "Перегляд";
+"Original" = "Оригінал";
+"Preview frames stay on your Mac and are never saved." = "Кадри перегляду залишаються на вашому Mac і ніколи не зберігаються.";
+"Away: calls see the avatar on the right while you are away." = "«Перерва»: поки вас немає, учасники дзвінків бачать аватар праворуч.";
+"Locked Gaze is off. Choose Locked Gaze to send the view on the right to calls." = "Locked Gaze вимкнено. Виберіть Locked Gaze, щоб передавати у дзвінки зображення праворуч.";
+"Locked Gaze is off. Choose Browser to send the view on the right to calls." = "Locked Gaze вимкнено. Виберіть «Браузер», щоб передавати у дзвінки зображення праворуч.";
+"Pass-through: calls receive the original view on the left." = "«Оригінал»: у дзвінки передається оригінальне зображення ліворуч.";
+"Calls using the Locked Gaze camera see the view on the right." = "У дзвінках із камерою Locked Gaze видно зображення праворуч.";
+"Away: calls see your avatar while your camera rests." = "«Перерва»: учасники дзвінків бачать ваш аватар, поки камера відпочиває.";
+"Browser: meetings in your web browser that choose Locked Gaze Camera see the view on the right." = "«Браузер»: на зустрічах у браузері, де вибрано Locked Gaze Camera, видно зображення праворуч.";
+"View" = "Вигляд";
+"Show the corrected camera or your Away avatar on the right" = "Показувати праворуч відкориговане зображення з камери або аватар для перерви";
+"Source camera for the preview and the Locked Gaze camera" = "Камера-джерело для перегляду та камери Locked Gaze";
+"Locked Gaze view" = "Зображення Locked Gaze";
+"Original camera view" = "Оригінальне зображення з камери";
+"Starting camera…" = "Запуск камери…";
+"Preview unavailable" = "Перегляд недоступний";
+"Locked Gaze Preview" = "Перегляд Locked Gaze";
+
+/* Away */
+"Done" = "Готово";
+
+/* Away problems */
+"The Away avatar could not be created or shown (error %d)." = "Не вдалося створити або показати аватар для перерви (помилка %d).";
+
+/* Permission windows */
+"Camera Access Required" = "Потрібен доступ до камери";
+"Camera access is restricted on this Mac. Check Screen Time, or ask your device administrator. After access is allowed, click Check Again." = "Доступ до камери на цьому Mac обмежено. Перевірте «Екранний час» або зверніться до адміністратора пристрою. Коли доступ буде дозволено, клацніть «Перевірити знову».";
+"Turn on Locked Gaze in System Settings > Privacy & Security > Camera. Then click Check Again to continue." = "Увімкніть Locked Gaze в меню «Системні параметри > Приватність і безпека > Камера». Потім клацніть «Перевірити знову», щоб продовжити.";
+"Open Camera Extensions and turn on Locked Gaze. Then return here and click Check Again." = "Відкрийте «Розширення камер» і ввімкніть Locked Gaze. Потім поверніться сюди та клацніть «Перевірити знову».";
+"Open Camera Extensions…" = "Відкрити «Розширення камер»…";
+"Open Privacy & Security and allow the Locked Gaze camera extension. Then return here and click Check Again." = "Відкрийте «Приватність і безпека» та дозвольте розширення камери Locked Gaze. Потім поверніться сюди та клацніть «Перевірити знову».";
+"Open Privacy & Security…" = "Відкрити «Приватність і безпека»…";
+"Camera Extension Approval Required" = "Потрібно дозволити розширення камери";
+"Open System Settings…" = "Відкрити «Системні параметри»…";
+
+/* Camera extension */
+"Allow the Locked Gaze camera extension in System Settings, then click Check Again. On macOS 15 or later, open General > Login Items & Extensions > Camera Extensions. On macOS 14, open Privacy & Security." = "Дозвольте розширення камери Locked Gaze у програмі «Системні параметри», а потім клацніть «Перевірити знову». У macOS 15 або новішої версії відкрийте «Загальні > Автозапуск і розширення > Розширення камер». У macOS 14 відкрийте «Приватність і безпека».";
+"Restart your Mac to finish installing the camera extension." = "Перезапустіть Mac, щоб завершити встановлення розширення камери.";
+"Your organization's policy for this Mac blocks the Locked Gaze camera extension, so other apps can't use the Locked Gaze camera. Ask your IT administrator to allow this system extension: %@. Choose Browser to use Locked Gaze in meetings in your web browser; Preview still works." = "Політика вашої організації для цього Mac блокує розширення камери Locked Gaze, тому інші програми не можуть використовувати камеру Locked Gaze. Попросіть ІТ-адміністратора дозволити це системне розширення: %@. Виберіть «Браузер», щоб користуватися Locked Gaze на зустрічах у браузері; «Перегляд» і далі працює.";
+
+/* Chrome setup window */
+"Save the Locked Gaze Extension for Chrome" = "Збереження розширення Locked Gaze для Chrome";
+"Choose where to keep the extension folder. Chrome loads it from here, so keep the folder; Locked Gaze updates it after app updates." = "Виберіть, де зберігати папку розширення. Chrome завантажує його звідси, тому не видаляйте папку; Locked Gaze оновлює її після оновлень програми.";
+"Save" = "Зберегти";
+"Connect Google Chrome" = "Під’єднання Google Chrome";
+"Click Save so that the Locked Gaze extension in Google Chrome can receive video from Locked Gaze. The file tells Chrome where the Locked Gaze helper is; nothing leaves your Mac." = "Клацніть «Зберегти», щоб розширення Locked Gaze у Google Chrome могло отримувати відео з Locked Gaze. Цей файл повідомляє Chrome, де розташована допоміжна програма Locked Gaze; жодні дані не залишають ваш Mac.";
+"Add Locked Gaze to Chrome" = "Додайте Locked Gaze до Chrome";
+"Do these steps once, in order." = "Виконайте ці кроки один раз, по черзі.";
+"Save the extension folder" = "Збережіть папку розширення";
+"Saved to %@. Keep this folder: Chrome loads the extension from it." = "Збережено в %@. Не видаляйте цю папку: Chrome завантажує з неї розширення.";
+"Locked Gaze includes the Chrome extension. Choose where to save its folder, for example Documents." = "Розширення для Chrome входить до складу Locked Gaze. Виберіть, де зберегти його папку, наприклад у «Документах».";
+"Save Extension Folder…" = "Зберегти папку розширення…";
+"Show in Finder" = "Показати у Finder";
+"Save Elsewhere…" = "Зберегти в іншому місці…";
+"Let Chrome start Locked Gaze" = "Дозвольте Chrome запускати Locked Gaze";
+"Done. Chrome can reach Locked Gaze on this Mac; nothing goes online." = "Готово. Chrome має зв’язок із Locked Gaze на цьому Mac; нічого не передається в інтернет.";
+"Save a small file in Chrome's folder; the save window opens there with the name filled in. Just click Save." = "Збережіть невеликий файл у папці Chrome; вікно збереження відкриється одразу там, з уже вказаною назвою. Просто клацніть «Зберегти».";
+"Allow Chrome…" = "Дозволити Chrome…";
+"Open Chrome's Extensions page" = "Відкрийте в Chrome сторінку «Розширення»";
+"Chrome does not let apps open this page, so go there by its address: click Chrome's address bar, paste with ⌘V and press Return." = "Chrome не дозволяє програмам відкривати цю сторінку, тому перейдіть на неї за адресою: клацніть адресний рядок Chrome, вставте адресу за допомогою ⌘V і натисніть Return.";
+"Copied — Open Chrome Again" = "Скопійовано — відкрити Chrome ще раз";
+"Copy Address and Open Chrome" = "Скопіювати адресу й відкрити Chrome";
+"Turn on Developer mode" = "Увімкніть «Режим розробника»";
+"The switch is in the top-right corner of that page." = "Перемикач розташовано у верхньому правому куті тієї сторінки.";
+"Click Load unpacked" = "Клацніть «Завантажити розпаковане розширення»";
+"Choose the folder you saved in step 1: %@." = "Виберіть папку, яку ви зберегли на кроці 1: %@.";
+"Choose the folder you saved in step 1." = "Виберіть папку, яку ви зберегли на кроці 1.";
+"Pick the camera in your meeting" = "Виберіть камеру на зустрічі";
+"In Google Meet, Microsoft Teams, Zoom, Webex, Jitsi, Whereby, Slack or Discord in Chrome, choose Locked Gaze Camera, with Browser selected in Locked Gaze. Chrome asks once per site to allow the camera." = "У Google Meet, Microsoft Teams, Zoom, Webex, Jitsi, Whereby, Slack або Discord у Chrome виберіть Locked Gaze Camera, коли в Locked Gaze вибрано «Браузер». Chrome один раз для кожного сайту запитає дозвіл на доступ до камери.";
+"Copy" = "Скопіювати";
+"Copy the address" = "Скопіювати адресу";
+"Address: chrome://extensions" = "Адреса: chrome://extensions";
+"Step %lld, done" = "Крок %lld, виконано";
+"Step %lld" = "Крок %lld";
+
+/* Camera problems */
+"Turn on Locked Gaze in System Settings > Privacy & Security > Camera." = "Увімкніть Locked Gaze в меню «Системні параметри > Приватність і безпека > Камера».";
+"Could not connect to the camera." = "Не вдалося під’єднатися до камери.";
+"The camera could not start." = "Не вдалося запустити камеру.";
+"The camera stream was interrupted. Reconnect your camera and choose the mode again." = "Відеопотік із камери перервався. Під’єднайте камеру ще раз і знову виберіть режим.";
+"The source camera was disconnected." = "Камеру-джерело від’єднано.";
+"Away could not start. Choose it again." = "Не вдалося запустити режим «Перерва». Виберіть його ще раз.";
+"The source camera could not start again. Choose the mode again, or choose Off." = "Не вдалося знову запустити камеру-джерело. Виберіть режим ще раз або виберіть «Вимкнено».";
+"The source camera did not send a picture, so Away keeps playing. Choose the mode again, or choose Off." = "Камера-джерело не надіслала зображення, тому режим «Перерва» триває. Виберіть режим ще раз або виберіть «Вимкнено».";
+
+/* Camera problems: state */
+"The camera is changing state. Try again in a moment." = "Камера змінює стан. Спробуйте ще раз за мить.";
+
+/* Camera problems: modes */
+"Away starts from Pass-through, Locked Gaze or Browser. Choose one of them first, then Away." = "«Перерва» вмикається з режиму «Оригінал», Locked Gaze або «Браузер». Спершу виберіть один із них, а потім — «Перерва».";
+
+/* Camera problems: choice of camera */
+"The selected camera is unavailable. Reconnect it or choose another source camera." = "Вибрана камера недоступна. Під’єднайте її ще раз або виберіть іншу камеру-джерело.";
+"Connect a webcam or an iPhone using Continuity Camera." = "Під’єднайте вебкамеру або iPhone за допомогою функції «Неперервна камера».";
+
+/* Virtual camera problems */
+"The virtual camera service did not respond. Choose the mode again." = "Служба віртуальної камери не відповіла. Виберіть режим ще раз.";
+"The virtual camera connection was interrupted. Choose the mode again." = "Зв’язок із віртуальною камерою перервався. Виберіть режим ще раз.";
+"The virtual camera stopped responding. Choose the mode again." = "Віртуальна камера перестала відповідати. Виберіть режим ще раз.";
+
+/* Virtual camera problems: start */
+"macOS has not connected the virtual camera yet. Wait a moment and choose the mode again." = "macOS ще не під’єднала віртуальну камеру. Зачекайте трохи та виберіть режим ще раз.";
+
+/* Technical problem */
+"Locked Gaze ran into a technical problem (%@). Quit Locked Gaze and open it again." = "У Locked Gaze сталася технічна проблема (%@). Завершіть роботу Locked Gaze і відкрийте програму знову.";
+
+/* Widget */
+"Switch between Off, Pass-through, Locked Gaze and Away." = "Перемикайтеся між режимами «Вимкнено», «Оригінал», Locked Gaze і «Перерва».";
+
+/* Control Center */
+"Locked Gaze ›" = "Locked Gaze ›";
+"Mode and Camera" = "Режим і камера";
+"Open a panel to switch the mode and choose the source camera." = "Відкрити панель, щоб перемкнути режим і вибрати камеру-джерело.";
+"Correct eye contact. Add Pass-through, Away, Browser and Off next to it for a full mode switch." = "Коригувати зоровий контакт. Додайте поруч «Оригінал», «Перерва», «Браузер» і «Вимкнено», щоб отримати повний перемикач режимів.";
+"Send your original camera through the Locked Gaze camera." = "Передавати оригінальне зображення з вашої камери через камеру Locked Gaze.";
+"Locked Gaze Off" = "Locked Gaze: вимкнено";
+"Stop the Locked Gaze camera." = "Зупинити камеру Locked Gaze.";
+"Show your Away avatar while you are away. If you have none yet, Locked Gaze asks you to create one." = "Показувати ваш аватар для перерви, поки вас немає. Якщо його ще немає, Locked Gaze запропонує його створити.";
+"Correct eye contact for meetings in your web browser only." = "Коригувати зоровий контакт лише на зустрічах у браузері.";
+
+/* Shortcuts and Control Center actions */
+"Open Locked Gaze and try again." = "Відкрийте Locked Gaze і спробуйте ще раз.";
+"Choose Locked Gaze Mode" = "Вибрати режим Locked Gaze";
+"Switch Locked Gaze off, to pass-through, to eye contact correction, to your Away avatar, or to eye contact correction for web browsers only." = "Вимкнути Locked Gaze або перемкнути на оригінальне зображення, корекцію зорового контакту, аватар для перерви чи корекцію зорового контакту лише для браузерів.";
+"Set Locked Gaze" = "Задати режим Locked Gaze";
+"Turn eye contact correction on, or switch Locked Gaze off." = "Увімкнути корекцію зорового контакту або вимкнути Locked Gaze.";
+"Set Pass-through" = "Задати режим «Оригінал»";
+"Send the original camera through Locked Gaze, or switch Locked Gaze off." = "Передавати оригінальне зображення з камери через Locked Gaze або вимкнути Locked Gaze.";
+"Switch Locked Gaze Off" = "Вимкнути Locked Gaze";
+"Set Away" = "Задати режим «Перерва»";
+"Show your Away avatar while you are away, or switch Locked Gaze off." = "Показувати ваш аватар для перерви, поки вас немає, або вимкнути Locked Gaze.";
+"Set Browser" = "Задати режим «Браузер»";
+"Correct eye contact for meetings in your web browser only, or switch Locked Gaze off." = "Коригувати зоровий контакт лише на зустрічах у браузері або вимкнути Locked Gaze.";
+"Show Locked Gaze Mode and Camera" = "Показати «Режим і камера» Locked Gaze";
+"Open a panel to switch the Locked Gaze mode and choose the source camera." = "Відкрити панель, щоб перемкнути режим Locked Gaze і вибрати камеру-джерело.";
+"Look at the dot and blink once" = "Подивіться на точку й кліпніть один раз";
+"Stay in view, alone, with nothing in front of your face" = "Будьте в кадрі самі, і щоб нічого не було перед обличчям";
+"Ready" = "Готово";
+"Done. You can step away." = "Готово. Можете відійти.";
+"Locked Gaze could not see your face. Sit in front of the camera and choose Away again." = "Locked Gaze не бачить вашого обличчя. Сядьте перед камерою та ще раз виберіть «Перерва».";
+"Locked Gaze did not see you blink. Choose Away again, look at the dot and blink once." = "Locked Gaze не помітив, щоб ви кліпнули. Ще раз виберіть «Перерва», подивіться на точку й кліпніть один раз.";
+"The camera stopped sending frames. Choose Away again." = "Камера перестала надсилати кадри. Ще раз виберіть «Перерва».";
+"Choose Away once to see it here" = "Виберіть «Перерва» один раз, щоб побачити аватар тут";
+"Choose Away when you step away, look at the dot in the middle of the screen and blink once. The call sees your avatar while your camera rests. Choose Pass-through or Locked Gaze to come back." = "Відходячи, виберіть «Перерва», подивіться на точку посередині екрана й кліпніть один раз. Учасники дзвінка бачитимуть ваш аватар, а камера відпочиватиме. Щоб повернутися, виберіть «Оригінал» або Locked Gaze.";

@@ -20,26 +20,26 @@
   <a href="#download-for-mac"><img src="https://img.shields.io/badge/macOS-14%2B-000?logo=apple&amp;logoColor=white&amp;style=flat-square" alt="macOS 14 or later"></a>
   <a href="#download-for-mac"><img src="https://img.shields.io/badge/Apple_Silicon-M2_or_newer-555?logo=apple&amp;logoColor=white&amp;style=flat-square" alt="Apple Silicon M2 or newer; see requirements"></a>
   <a href="https://developer.apple.com/documentation/swiftui"><img src="https://img.shields.io/badge/SwiftUI-%2B%20AppKit-1F6FEB?style=flat-square" alt="SwiftUI and AppKit"></a>
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/Source-1.2.0-E57B4F?style=flat-square" alt="Source version 1.2.0 — see what's new"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/Source-1.3.0-E57B4F?style=flat-square" alt="Source version 1.3.0 — see what's new"></a>
 </p>
 <p align="center">
   <a href="#your-conversation-your-mac"><img src="https://img.shields.io/badge/Processing-On--device-2EA043?style=flat-square" alt="On-device processing"></a>
   <a href="#your-conversation-your-mac"><img src="https://img.shields.io/badge/Works-Offline-2EA043?style=flat-square" alt="Works offline"></a>
-  <a href="#your-conversation-your-mac"><img src="https://img.shields.io/badge/Recording-None-2EA043?style=flat-square" alt="No recording"></a>
+  <a href="#your-conversation-your-mac"><img src="https://img.shields.io/badge/Saved_video-None-2EA043?style=flat-square" alt="No saved video"></a>
   <a href="https://github.com/albond/locked-gaze"><img src="https://img.shields.io/github/stars/albond/locked-gaze?style=flat-square" alt="Star Locked Gaze on GitHub"></a>
   <a href="#support-the-project"><img src="https://img.shields.io/badge/Tip_jar-BTC%20%E2%80%A2%20ETH%20%E2%80%A2%20USDC%20%E2%80%A2%20USDT%20%E2%80%A2%20EURC-E57B4F?style=flat-square" alt="Tip jar: BTC, ETH, USDC, USDT, or EURC"></a>
 </p>
 
 <p align="center">
-  <a href="#three-modes-one-camera">How it works</a> · <a href="#your-conversation-your-mac">Privacy</a> · <a href="#one-click-from-control-center">Control Center</a> · <a href="#web-meetings-on-managed-macs">Browser</a> · <a href="#download-for-mac">Download</a> · <a href="CHANGELOG.md">What's New</a> · <a href="#support-the-project">Tip jar</a>
+  <a href="#four-modes-one-camera">How it works</a> · <a href="#your-conversation-your-mac">Privacy</a> · <a href="#one-click-to-switch">Controls</a> · <a href="#web-meetings-on-managed-macs">Browser</a> · <a href="#download-for-mac">Download</a> · <a href="CHANGELOG.md">What's New</a> · <a href="#support-the-project">Tip jar</a>
 </p>
 
 Reading notes, following a presentation, or watching the person on screen can pull your gaze away from the camera. Locked Gaze helps bring it back, so you can focus on what you want to say.
 
 <p align="center">
-  <picture><source media="(prefers-color-scheme: dark)" srcset="Resources/Screenshots/readme/night/01-preview.jpg"><img width="92%" src="Resources/Screenshots/readme/01-preview.jpg" alt="Preview window: in the original camera view on the left she looks down; in the Locked Gaze view on the right she looks at the camera."></picture>
+  <img width="92%" src="Resources/Screenshots/readme/01-preview.jpg" alt="Preview window: in the original camera view on the left she looks to the side; in the Locked Gaze view on the right she looks at the camera.">
 </p>
-<p align="center"><sub>Preview shows your camera and the corrected view side by side before a call. The camera shows a sample video; the dark-mode pictures are redrawn from real screenshots.</sub></p>
+<p align="center"><sub>Preview shows your camera and the corrected view side by side before a call. The people in the pictures are generated.</sub></p>
 
 ## Your conversation, your Mac
 
@@ -47,47 +47,56 @@ Reading notes, following a presentation, or watching the person on screen can pu
   <tr>
     <td align="center" width="33%" valign="top"><br><img src="Resources/Stickers/on-device.svg" width="72" alt=""><br><strong>On your device</strong><br><sub>Eye-contact correction runs entirely on your Mac. Video is never uploaded for processing.</sub><br><br></td>
     <td align="center" width="33%" valign="top"><br><img src="Resources/Stickers/offline.svg" width="72" alt=""><br><strong>Offline</strong><br><sub>No account, no network access, no analytics. Locked Gaze works the same on a plane.</sub><br><br></td>
-    <td align="center" width="33%" valign="top"><br><img src="Resources/Stickers/nothing-recorded.svg" width="72" alt=""><br><strong>Nothing recorded</strong><br><sub>Your camera frames stay on your Mac. Locked Gaze does not record your camera feed.</sub><br><br></td>
+    <td align="center" width="33%" valign="top"><br><img src="Resources/Stickers/nothing-recorded.svg" width="72" alt=""><br><strong>Nothing saved</strong><br><sub>Your camera frames stay on your Mac and are never saved. Your Away avatar lives only in memory and is gone when you quit.</sub><br><br></td>
   </tr>
 </table>
 
-## Three modes, one camera
+## Four modes, one camera
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="Resources/Screenshots/readme/night/02-menu.jpg"><img align="right" width="50%" hspace="12" src="Resources/Screenshots/readme/02-menu.jpg" alt="The Locked Gaze menu in the menu bar: Off, Pass-through and Locked Gaze, then Source Camera and Preview."></picture>
-
-Choose **Locked Gaze** once as the camera in your video app, then switch from the menu bar whenever you like.
+Choose **Locked Gaze** once as the camera in your video app, then switch whenever you like.
 
 - **Locked Gaze** brings your gaze back toward the camera.
 - **Pass-through** sends your original video, with no camera switch in the call.
+- **Away** lets you step away: an avatar of you stays in the call while your camera rests.
 - **Off** stops the camera.
 
-Pick a webcam as the source, or use your iPhone through Continuity Camera. **Preview** shows both views before a call; nothing is recorded.
+Pick a webcam as the source, or use your iPhone through Continuity Camera. **Preview** shows both views before a call; nothing is saved.
+
+## Step away, your avatar stays
+
+<p align="center">
+  <img width="92%" src="Resources/Screenshots/readme/02-away.jpg" alt="Preview window in Away: the camera view on the left shows her turned to the side; on the right her avatar faces the camera.">
+</p>
+
+Choose **Away**, look at the dot in the middle of the screen and blink once. Your Mac makes an avatar from that one picture, so it looks like you do right now. It breathes, blinks, now and then tilts its head, and nods a little while somebody speaks in the call. Choose another mode to come back with a smooth crossfade.
+
+The avatar lives only in memory and is gone when you quit. To nod along, Locked Gaze follows how loud the sound on your Mac is, on macOS 14.2 or later and only during Away; macOS asks you first. The sound is never recorded, and your microphone is not used.
+
+## One click to switch
+
+<img align="right" width="50%" hspace="12" src="Resources/Screenshots/readme/03-switch.jpg" alt="The Mode and Camera panel with Off, Pass-through, Locked Gaze and Away and the list of source cameras, above a medium and a small Locked Gaze widget.">
+
+**Menu bar.** Every mode is in the Locked Gaze menu.
+
+**Control Center.** On macOS 26 or later, add the **Locked Gaze**, **Pass-through**, **Away** and **Locked Gaze Off** controls side by side: the lit control shows the current mode. **Mode and Camera** opens a panel with the mode switch and the list of source cameras.
+
+**Desktop widget.** It shows the current mode and changes it in one click.
 
 <br clear="all">
 
-## One click from Control Center
+## Eyes that move naturally
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="Resources/Screenshots/readme/night/03-control-center.jpg"><img align="left" width="46%" hspace="12" src="Resources/Screenshots/readme/03-control-center.jpg" alt="Control Center with the Off, Pass-through and Locked Gaze controls and the Mode and Camera button, next to its panel with the mode switch and source cameras."></picture>
+<img align="left" width="40%" hspace="12" src="Resources/Screenshots/readme/04-settings.jpg" alt="Locked Gaze Settings: Look Straight or Natural Eye Movements, the reading direction, and the Browser mode switch.">
 
-On **macOS 26 or later**, add the **Locked Gaze**, **Pass-through** and **Locked Gaze Off** controls side by side: the lit control shows the current mode, and clicking another one switches to it.
+In Settings, keep your gaze straight on the camera, or choose **Natural Eye Movements**: now and then your gaze looks just below the camera or moves a little along a line of text, then returns. It follows your reading direction, left to right or right to left.
 
-**Mode and Camera** opens a panel with a three-way switch and the list of source cameras.
-
-<br clear="all">
-
-## A switch on your desktop
-
-<picture><source media="(prefers-color-scheme: dark)" srcset="Resources/Screenshots/readme/night/04-widget.jpg"><img align="right" width="50%" hspace="12" src="Resources/Screenshots/readme/04-widget.jpg" alt="The Locked Gaze widget on the desktop, next to the Calendar widgets, showing On with the Locked Gaze position selected."></picture>
-
-The **Locked Gaze** widget shows the current mode and changes it in one click. It comes in light, dark, tinted and clear styles.
-
-You can also keep using the menu bar.
+Locked Gaze speaks 37 languages and follows the language of your Mac.
 
 <br clear="all">
 
 ## Web meetings on managed Macs
 
-If your organization blocks camera extensions, Browser mode adds **Locked Gaze Camera** to web meetings in Safari or Chrome: Google Meet, Microsoft Teams, Zoom, Webex, Jitsi, Whereby, Slack, Discord and Preply, and any other site you turn on from the extension button. Video goes from Locked Gaze straight to your browser on your Mac; nothing is sent online.
+If your organization blocks camera extensions, Browser mode adds **Locked Gaze Camera** to web meetings in Safari or Chrome: Google Meet, Microsoft Teams, Zoom, Webex, Jitsi, Whereby, Slack, Discord and Preply, and any other site you turn on from the extension button. Video goes from Locked Gaze straight to your browser on your Mac; nothing is sent online. Away works there too: the meeting sees your avatar.
 
 ## Download for Mac
 
@@ -104,7 +113,7 @@ Locked Gaze is available **free on the Mac App Store**, ready to use with everyt
 
 Requires **macOS 14 Sonoma or later** and an **Apple M2 or newer chip**, including base, Pro, Max, and Ultra models. Camera access and approval of the Locked Gaze camera extension are required.
 
-[What's new in 1.2.0](CHANGELOG.md#120): Browser mode for web meetings in Safari and Chrome on Macs that block the Locked Gaze camera. The source version badge refers to this repository; the App Store page shows the version currently available to download.
+[What's new in 1.3.0](CHANGELOG.md#130): the Away avatar, natural eye movements and 37 languages. The source version badge refers to this repository; the App Store page shows the version currently available to download.
 
 The source edition here includes the native application and model interface specifications. Model weights are not included; building a working gaze-correction app requires compatible models supplied separately. [Give the project a star](https://github.com/albond/locked-gaze) to follow it.
 

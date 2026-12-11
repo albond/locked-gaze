@@ -6,7 +6,7 @@ final class ExtensionInstaller: NSObject, @preconcurrency OSSystemExtensionReque
     enum ApprovalError: LocalizedError {
         case required, pending
         var errorDescription: String? {
-            "Allow the Locked Gaze camera extension in System Settings, then click Check Again. On macOS 15 or later, open General > Login Items & Extensions > Camera Extensions. On macOS 14, open Privacy & Security."
+            String(localized: "Allow the Locked Gaze camera extension in System Settings, then click Check Again. On macOS 15 or later, open General > Login Items & Extensions > Camera Extensions. On macOS 14, open Privacy & Security.")
         }
     }
     /// Error 10: device management forbids the extension, so the virtual camera cannot work here.
@@ -32,7 +32,7 @@ final class ExtensionInstaller: NSObject, @preconcurrency OSSystemExtensionReque
 
     func activate() async throws {
         guard !unsignedBuild() else {
-            throw GazeError.message("The virtual camera requires an Apple Developer signed build. This development build supports interface and offline processing checks only.")
+            throw GazeError.technical("This unsigned development build cannot install the virtual camera")
         }
         guard continuation == nil else { throw ApprovalError.pending }
         // Do not re-activate/replace an already enabled matching extension:
@@ -58,7 +58,7 @@ final class ExtensionInstaller: NSObject, @preconcurrency OSSystemExtensionReque
     func request(_ request: OSSystemExtensionRequest, didFinishWithResult result: OSSystemExtensionRequest.Result) {
         guard request === self.request else { return }
         if result == .completed { complete(.success(())) }
-        else { complete(.failure(GazeError.message("Restart your Mac to finish installing the camera extension."))) }
+        else { complete(.failure(GazeError.message(String(localized: "Restart your Mac to finish installing the camera extension.")))) }
     }
     func request(_ request: OSSystemExtensionRequest, didFailWithError error: Error) {
         if request === propertiesRequest {
@@ -96,8 +96,9 @@ final class ExtensionInstaller: NSObject, @preconcurrency OSSystemExtensionReque
         pending?.resume(returning: enabled)
     }
     static func policyMessage(team: String?) -> String {
-        let source = team.map { " from team \($0)" } ?? ""
-        return "Your organization's policy for this Mac blocks the Locked Gaze camera extension, so other apps can't use the Locked Gaze camera. Ask your IT administrator to allow the system extension \(CameraContract.extensionID)\(source). Choose Browser to use Locked Gaze in meetings in your web browser; Preview still works."
+        // The identifiers the administrator needs, joined outside the sentence so it translates whole.
+        let identifiers = [CameraContract.extensionID, team.map { "Team ID \($0)" }].compactMap { $0 }.joined(separator: ", ")
+        return String(localized: "Your organization's policy for this Mac blocks the Locked Gaze camera extension, so other apps can't use the Locked Gaze camera. Ask your IT administrator to allow this system extension: \(identifiers). Choose Browser to use Locked Gaze in meetings in your web browser; Preview still works.")
     }
     /// The signing team, from the App Group name "<team>.local.lockedgaze.app".
     private static var teamID: String? {

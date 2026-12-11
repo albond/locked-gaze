@@ -1,0 +1,10 @@
+/* 简体中文 (zh-Hans): texts macOS shows for the app and its extensions */
+
+/* Locked Gaze uses your camera to correct your gaze in video calls. All processing happens on this Mac. */
+"NSCameraUsageDescription" = "Locked Gaze 使用你的摄像头来校正视频通话中的目光方向。所有处理都在这台 Mac 上进行。";
+/* Locked Gaze listens for speech in your call so that your Away avatar can nod along. The sound is never recorded and never leaves this Mac. */
+"NSAudioCaptureUsageDescription" = "Locked Gaze 会侦听通话中的说话声，让你的虚拟形象能够点头回应。声音绝不会被录制，也绝不会离开这台 Mac。";
+/* Locked Gaze supplies processed video to other camera apps. */
+"NSSystemExtensionUsageDescription" = "Locked Gaze 将处理后的视频提供给其他使用摄像头的 App。";
+/* Adds Locked Gaze Camera to web meetings in Safari. */
+"NSHumanReadableDescription" = "将 Locked Gaze Camera 添加到 Safari 中的网页会议。";

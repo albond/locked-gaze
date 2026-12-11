@@ -2,7 +2,7 @@ import Darwin
 import Foundation
 import Security
 
-/// Local, one-way frame channel from Locked Gaze to its browser helper (LG-009).
+/// Local, one-way frame channel from Locked Gaze to its browser helper.
 /// Plain Mach messages: no sockets and no network. The helper sends only "subscribe" and
 /// "unsubscribe" with a port for frames; Locked Gaze answers with JPEG frames. Each side
 /// checks the other's code signature from the kernel's audit token, so no other process
@@ -22,8 +22,7 @@ enum BrowserContract {
     static let jpegQuality = 0.7
     /// Native Messaging host name and the Chrome extensions allowed to start the helper.
     static let chromeHostName = "local.lockedgaze.browser"
-    /// The development extension's ID, fixed by the public key in its manifest. Add the
-    /// Chrome Web Store ID once the extension is published.
+    /// The bundled extension's ID, fixed by the public key in its manifest.
     static let chromeExtensionIDs = ["nlbakekjhdidpffgiaencjgpaleoimpf"]
     /// Larger frames are dropped by the receiver.
     static let maxPayload = 2_000_000
@@ -90,8 +89,7 @@ enum BrowserContract {
     }
 }
 
-// Public functions of <servers/bootstrap.h>, which the Darwin module does not import. Only
-// functions declared available there may be listed: App Review rejects private ones.
+// Public functions of <servers/bootstrap.h>, which the Darwin module does not import.
 @_silgen_name("bootstrap_check_in")
 private func bootstrapCheckIn(_ bootstrap: mach_port_t, _ name: UnsafePointer<CChar>, _ port: UnsafeMutablePointer<mach_port_t>) -> kern_return_t
 @_silgen_name("bootstrap_look_up")

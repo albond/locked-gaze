@@ -1,0 +1,32 @@
+{
+  "extensionDescription": {
+    "message": "Μόνο για Mac που αποκλείουν την κάμερα Locked Gaze: προστίθεται σε συσκέψεις ιστού. Αλλιώς, αφήστε την ανενεργή."
+  },
+  "buttonTurnOn": {
+    "message": "Κάντε κλικ για χρήση του Locked Gaze Camera σε αυτόν τον ιστότοπο"
+  },
+  "buttonTurnOff": {
+    "message": "Το Locked Gaze Camera είναι ενεργό σε αυτόν τον ιστότοπο. Κάντε κλικ για απενεργοποίηση."
+  },
+  "buttonAlwaysOn": {
+    "message": "Το Locked Gaze Camera είναι ενεργό σε αυτόν τον ιστότοπο"
+  },
+  "buttonInsecure": {
+    "message": "Το Locked Gaze Camera λειτουργεί μόνο σε ασφαλείς ιστότοπους (https)"
+  },
+  "starting": {
+    "message": "Έναρξη του Locked Gaze…"
+  },
+  "notRunning": {
+    "message": "Το Locked Gaze δεν είναι ανοιχτό"
+  },
+  "notAvailable": {
+    "message": "Το Locked Gaze δεν είναι διαθέσιμο"
+  },
+  "chooseBrowser": {
+    "message": "Επιλέξτε «Περιηγητής» στο μενού του Locked Gaze"
+  },
+  "setUpChrome": {
+    "message": "Ανοίξτε το Locked Gaze και επιλέξτε «Ρύθμιση του Google Chrome»"
+  }
+}

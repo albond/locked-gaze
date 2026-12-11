@@ -11,6 +11,7 @@ struct LockedGazeControls: WidgetBundle {
             LockedGazeControl()
             PassThroughControl()
             OffControl()
+            AwayControl()
             BrowserControl()
         }
     }
@@ -26,7 +27,7 @@ struct ModePanelControl: ControlWidget {
                 // Control Center drops images inside text, so it is a character.
                 Label {
                     Text("Locked Gaze \u{203A}")
-                    Text(mode == .lockedGaze ? "On" : mode.title)
+                    Text(mode == .lockedGaze ? String(localized: "On") : mode.title)
                 } icon: {
                     Image(systemName: ModeControl.symbol(mode, on: mode != .off))
                 }
@@ -44,13 +45,13 @@ struct ModePanelControl: ControlWidget {
 }
 
 /// One Control Center toggle per mode. The lit one is the current mode; side by side
-/// they work as a four-position switch, in any size Control Center offers.
+/// they work as one mode switch, in any size Control Center offers.
 @available(macOS 26.0, *)
 struct LockedGazeControl: ControlWidget {
     var body: some ControlWidgetConfiguration {
         ModeControl.configuration(kind: GazeControlState.kind, mode: .lockedGaze, action: SetLockedGazeIntent())
             .displayName("Locked Gaze")
-            .description("Correct eye contact. Add Pass-through, Browser and Off next to it for a full mode switch.")
+            .description("Correct eye contact. Add Pass-through, Away, Browser and Off next to it for a full mode switch.")
     }
 }
 
@@ -73,6 +74,15 @@ struct OffControl: ControlWidget {
 }
 
 @available(macOS 26.0, *)
+struct AwayControl: ControlWidget {
+    var body: some ControlWidgetConfiguration {
+        ModeControl.configuration(kind: GazeControlState.awayKind, mode: .away, action: SetAwayIntent())
+            .displayName("Away")
+            .description("Show your Away avatar while you are away. If you have none yet, Locked Gaze asks you to create one.")
+    }
+}
+
+@available(macOS 26.0, *)
 struct BrowserControl: ControlWidget {
     var body: some ControlWidgetConfiguration {
         ModeControl.configuration(kind: GazeControlState.browserKind, mode: .browser, action: SetBrowserIntent())
@@ -87,7 +97,7 @@ enum ModeControl {
     where Action.ValueType == Bool {
         StaticControlConfiguration(kind: kind, provider: Provider(mode: mode)) { selected in
             ControlWidgetToggle(mode.title, isOn: selected, action: action) { isOn in
-                Label(isOn ? "On" : "Off", systemImage: symbol(mode, on: isOn))
+                Label(isOn ? String(localized: "On") : String(localized: "Off"), systemImage: symbol(mode, on: isOn))
             }
             .tint(tint(mode))
         }
@@ -104,6 +114,7 @@ enum ModeControl {
         case .off: on ? "eye.slash.fill" : "eye.slash"
         case .passThrough: on ? "video.fill" : "video"
         case .lockedGaze: on ? "eye.fill" : "eye"
+        case .away: on ? "figure.walk.circle.fill" : "figure.walk"
         case .browser: on ? "globe.americas.fill" : "globe"
         }
     }

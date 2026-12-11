@@ -38,7 +38,7 @@ final class LandmarkHead {
               let input = device.makeBuffer(length: 72 * 25600 * 2, options: .storageModeShared),
               let weights = device.makeBuffer(length: 72 * 25600 * 4, options: .storageModeShared),
               let moments = device.makeBuffer(length: 72 * 4 * 4, options: .storageModeShared) else {
-            throw GazeError.message("Invalid native landmark head or unavailable Metal device")
+            throw GazeError.technical("Invalid native landmark head or unavailable Metal device")
         }
         self.device = device; self.queue = queue; self.weights = weights; self.moments = moments
         self.input = input
@@ -47,9 +47,9 @@ final class LandmarkHead {
                                         strides: [72 * 25600, 25600, 160, 1].map { NSNumber(value: $0) }, deallocator: nil)
         let options = MTLCompileOptions(); options.fastMathEnabled = false
         let library = try device.makeLibrary(source: Self.source, options: options)
-        guard let function = library.makeFunction(name: "heatmap_moments") else { throw GazeError.message("Missing Metal landmark kernel") }
+        guard let function = library.makeFunction(name: "heatmap_moments") else { throw GazeError.technical("Missing Metal landmark kernel") }
         kernel = try device.makeComputePipelineState(function: function)
-        guard kernel.maxTotalThreadsPerThreadgroup >= 256 else { throw GazeError.message("Unsupported Metal threadgroup size") }
+        guard kernel.maxTotalThreadsPerThreadgroup >= 256 else { throw GazeError.technical("Unsupported Metal threadgroup size") }
         pointRows = spec.keypoint_weights.map { row in row.enumerated().compactMap { $0.element == 0 ? nil : ($0.offset, $0.element) } }
         confidenceRows = spec.confidence_weights.map { row in row.enumerated().compactMap { $0.element == 0 ? nil : ($0.offset, $0.element) } }
     }
@@ -57,13 +57,13 @@ final class LandmarkHead {
     func decode(_ tensor: MLMultiArray, outputs: [String: LGTensorBuffer]) throws {
         guard tensor.dataType == .float16, tensor.shape.map(\.intValue) == [1, 72, 160, 160],
               let points = outputs["kpts"], points.count == 136,
-              let confidence = outputs["confidence"], confidence.count == 68 else { throw GazeError.message("Invalid landmark heatmaps") }
+              let confidence = outputs["confidence"], confidence.count == 68 else { throw GazeError.technical("Invalid landmark heatmaps") }
         let strides = tensor.strides.map(\.intValue)
-        guard strides.allSatisfy({ $0 > 0 }) else { throw GazeError.message("Invalid heatmap strides") }
+        guard strides.allSatisfy({ $0 > 0 }) else { throw GazeError.technical("Invalid heatmap strides") }
         let elements = 71 * strides[1] + 159 * strides[2] + 159 * strides[3] + 1
-        guard elements <= 72 * 25600 * 4 else { throw GazeError.message("Unbounded heatmap storage") }
+        guard elements <= 72 * 25600 * 4 else { throw GazeError.technical("Unbounded heatmap storage") }
         if input == nil || input!.length < elements * 2 { input = device.makeBuffer(length: elements * 2, options: .storageModeShared) }
-        guard let input, let command = queue.makeCommandBuffer(), let encoder = command.makeComputeCommandEncoder() else { throw GazeError.message("Cannot allocate Metal command") }
+        guard let input, let command = queue.makeCommandBuffer(), let encoder = command.makeComputeCommandEncoder() else { throw GazeError.technical("Cannot allocate Metal command") }
         if input.contents() != tensor.dataPointer { memcpy(input.contents(), tensor.dataPointer, elements * 2) }
         encoder.setComputePipelineState(kernel)
         encoder.setBuffer(input, offset: 0, index: 0); encoder.setBuffer(weights, offset: 0, index: 1)
@@ -72,12 +72,12 @@ final class LandmarkHead {
         encoder.setBytes(&layout, length: MemoryLayout.size(ofValue: layout), index: 3)
         encoder.dispatchThreadgroups(MTLSize(width: 72, height: 1, depth: 1), threadsPerThreadgroup: MTLSize(width: 256, height: 1, depth: 1))
         encoder.endEncoding(); command.commit(); command.waitUntilCompleted()
-        guard command.status == .completed else { throw command.error ?? GazeError.message("Metal landmark inference failed") }
+        guard command.status == .completed else { throw command.error ?? GazeError.technical("Metal landmark inference failed") }
         let values = moments.contents().assumingMemoryBound(to: Float.self)
         var coordinates = [Float](repeating: 0, count: 144), scores = [Float](repeating: 0, count: 72)
         for channel in 0..<72 {
             let x = values[channel * 4], y = values[channel * 4 + 1], variance = values[channel * 4 + 2]
-            guard x.isFinite && y.isFinite && variance.isFinite else { throw GazeError.message("Non-finite landmark moments") }
+            guard x.isFinite && y.isFinite && variance.isFinite else { throw GazeError.technical("Non-finite landmark moments") }
             coordinates[channel] = x; coordinates[72 + channel] = y
             scores[channel] = 1 - min(1, max(0, (0.5 * variance + spec.confidence_b[channel]) / spec.confidence_a[channel]))
         }

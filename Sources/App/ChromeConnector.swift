@@ -3,12 +3,11 @@ import Foundation
 import SwiftUI
 import UniformTypeIdentifiers
 
-/// Sets up Google Chrome for the browser camera (LG-009). Until the extension is on the
-/// Chrome Web Store, Locked Gaze ships it and saves a copy to a folder the user picks, to be
-/// added with Developer mode → Load unpacked; Locked Gaze refreshes that copy after updates.
-/// Chrome finds the bundled helper through a small Native Messaging manifest in the user's
-/// Chrome folder. The sandbox lets Locked Gaze write only where the user picks, so each save
-/// panel opens at the right place with the name filled in; the user only clicks Save.
+/// Sets up Google Chrome for the browser camera. Locked Gaze saves a copy of its extension to a
+/// folder the user picks, to be added with Developer mode → Load unpacked, and refreshes that
+/// copy after updates. Chrome finds the bundled helper through a Native Messaging manifest in the
+/// user's Chrome folder. The sandbox allows writing only where the user picks, so each save panel
+/// opens at the right place with the name filled in.
 @MainActor
 enum ChromeConnector {
     static var helperURL: URL { Bundle.main.bundleURL.appendingPathComponent("Contents/Helpers/LockedGazeBrowserHost") }
@@ -74,9 +73,9 @@ enum ChromeConnector {
     @discardableResult static func saveExtension() -> Bool {
         guard let source = bundledExtension else { return false }
         let panel = NSSavePanel()
-        panel.title = "Save the Locked Gaze Extension for Chrome"
-        panel.message = "Choose where to keep the extension folder. Chrome loads it from here, so keep the folder; Locked Gaze updates it after app updates."
-        panel.prompt = "Save"
+        panel.title = String(localized: "Save the Locked Gaze Extension for Chrome")
+        panel.message = String(localized: "Choose where to keep the extension folder. Chrome loads it from here, so keep the folder; Locked Gaze updates it after app updates.")
+        panel.prompt = String(localized: "Save")
         panel.nameFieldStringValue = "Locked Gaze Chrome Extension"
         panel.directoryURL = userHome.appendingPathComponent("Documents", isDirectory: true)
         panel.canCreateDirectories = true
@@ -133,9 +132,9 @@ enum ChromeConnector {
     /// Registers the helper with Chrome. Returns true once the manifest is saved.
     @discardableResult static func connect() -> Bool {
         let panel = NSSavePanel()
-        panel.title = "Connect Google Chrome"
-        panel.message = "Click Save to let the Locked Gaze extension in Google Chrome receive the Locked Gaze camera. The file tells Chrome where the Locked Gaze helper is; nothing leaves your Mac."
-        panel.prompt = "Save"
+        panel.title = String(localized: "Connect Google Chrome")
+        panel.message = String(localized: "Click Save so that the Locked Gaze extension in Google Chrome can receive video from Locked Gaze. The file tells Chrome where the Locked Gaze helper is; nothing leaves your Mac.")
+        panel.prompt = String(localized: "Save")
         panel.nameFieldStringValue = "\(BrowserContract.chromeHostName).json"
         panel.directoryURL = userHome.appendingPathComponent("Library/Application Support/Google/Chrome/NativeMessagingHosts", isDirectory: true)
         panel.canCreateDirectories = true
@@ -183,12 +182,12 @@ final class ChromeSetupWindow: NSObject, NSWindowDelegate {
         model.refresh()
         if window == nil {
             let window = NSWindow(contentRect: .zero, styleMask: [.titled, .closable], backing: .buffered, defer: false)
-            window.title = "Add Locked Gaze to Chrome"
+            window.title = String(localized: "Add Locked Gaze to Chrome")
             window.titlebarAppearsTransparent = true
             window.backgroundColor = CandyTheme.window
             window.isReleasedWhenClosed = false
             window.delegate = self
-            window.contentView = NSHostingView(rootView: ChromeSetupView(model: model, done: { [weak self] in self?.window?.close() }))
+            window.followContent(ChromeSetupView(model: model, done: { [weak self] in self?.window?.close() }))
             window.centerOnActiveScreen()
             self.window = window
         }
@@ -213,15 +212,16 @@ struct ChromeSetupView: View {
                 }
             }
             step(1, "Save the extension folder", complete: model.folderPath != nil,
-                 model.folderPath.map { "Saved to \($0). Keep this folder: Chrome loads the extension from it." }
+                 model.folderPath.map { "Saved to \(ltr($0)). Keep this folder: Chrome loads the extension from it." }
                     ?? "Locked Gaze includes the Chrome extension. Choose where to save its folder, for example Documents.") {
                 if model.folderPath == nil {
                     Button("Save Extension Folder…", action: model.saveFolder).buttonStyle(CandyButtonStyle(primary: true))
                 } else {
                     HStack(spacing: 10) {
-                        Button("Show in Finder", action: model.showFolder).buttonStyle(CandyButtonStyle())
-                        Button("Save Elsewhere…", action: model.saveFolder).buttonStyle(CandyButtonStyle())
+                        Button(action: model.showFolder) { Text("Show in Finder").frame(maxHeight: .infinity) }.buttonStyle(CandyButtonStyle())
+                        Button(action: model.saveFolder) { Text("Save Elsewhere…").frame(maxHeight: .infinity) }.buttonStyle(CandyButtonStyle())
                     }
+                    .fixedSize(horizontal: false, vertical: true) // Both as tall as the taller one.
                 }
             }
             step(2, "Let Chrome start Locked Gaze", complete: model.connected,
@@ -239,7 +239,7 @@ struct ChromeSetupView: View {
             }
             step(4, "Turn on Developer mode", complete: false, "The switch is in the top-right corner of that page.") { EmptyView() }
             step(5, "Click Load unpacked", complete: false,
-                 model.folderPath.map { "Choose the folder you saved in step 1: \($0)." } ?? "Choose the folder you saved in step 1.") {
+                 model.folderPath.map { "Choose the folder you saved in step 1: \(ltr($0))." } ?? "Choose the folder you saved in step 1.") {
                 if model.folderPath != nil { Button("Show in Finder", action: model.showFolder).buttonStyle(CandyButtonStyle()) }
             }
             step(6, "Pick the camera in your meeting", complete: false,
@@ -250,16 +250,19 @@ struct ChromeSetupView: View {
                 Button("Done", action: done).keyboardShortcut(.defaultAction).buttonStyle(CandyButtonStyle(primary: model.copied))
             }
         }
-        .padding(28).frame(width: 480)
+        .padding(28).scrollsIfTallerThanScreen().frame(width: 480)
         .foregroundStyle(CandyTheme.text).tint(CandyTheme.accentInk)
         .background(CandyBackground())
     }
+
+    /// Keeps a path in its own order inside a right-to-left sentence.
+    private func ltr(_ path: String) -> String { "\u{2066}\(path)\u{2069}" }
 
     /// The address as it appears in Chrome's address bar; it can also be selected and copied by hand.
     private var addressField: some View {
         HStack(spacing: 8) {
             Image(systemName: "lock.fill").font(.system(size: 11)).foregroundStyle(CandyTheme.secondary).accessibilityHidden(true)
-            Text("chrome://extensions").font(.system(size: 14, design: .monospaced)).textSelection(.enabled)
+            Text(verbatim: "chrome://extensions").font(.system(size: 14, design: .monospaced)).textSelection(.enabled)
             Spacer(minLength: 8)
             Button(action: model.copyAddress) { Label("Copy", systemImage: "doc.on.doc") }
                 .buttonStyle(.borderless).help("Copy the address")
@@ -271,12 +274,12 @@ struct ChromeSetupView: View {
         .accessibilityLabel("Address: chrome://extensions")
     }
 
-    private func step<Action: View>(_ number: Int, _ title: String, complete: Bool, _ detail: String,
+    private func step<Action: View>(_ number: Int, _ title: LocalizedStringKey, complete: Bool, _ detail: LocalizedStringKey,
                                     @ViewBuilder action: () -> Action) -> some View {
         HStack(alignment: .top, spacing: 12) {
             Group {
                 if complete { Image(systemName: "checkmark").font(.system(size: 13, weight: .bold)) }
-                else { Text("\(number)").font(.system(size: 14, weight: .bold, design: .rounded)) }
+                else { Text(number, format: .number).font(.system(size: 14, weight: .bold, design: .rounded)) }
             }
             .frame(width: 28, height: 28)
             .background(Circle().fill(CandyTheme.accent))

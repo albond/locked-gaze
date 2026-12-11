@@ -2,7 +2,8 @@
   "manifest_version": 3,
   "name": "Locked Gaze Camera",
   "version": "1.2.0",
-  "description": "Only for Macs that block the Locked Gaze camera: adds it to web meetings. Otherwise leave it off.",
+  "default_locale": "en",
+  "description": "__MSG_extensionDescription__",
   "permissions": [
     "nativeMessaging",
     "scripting"
@@ -67,7 +68,7 @@
     "https://*/*"
   ],
   "action": {
-    "default_title": "Click to use Locked Gaze Camera on this site",
+    "default_title": "__MSG_buttonTurnOn__",
     "default_icon": {
       "16": "icons/icon-16.png",
       "32": "icons/icon-32.png",

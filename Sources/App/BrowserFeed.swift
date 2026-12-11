@@ -5,7 +5,7 @@ import OSLog
 import UniformTypeIdentifiers
 import VideoToolbox
 
-/// Serves processed frames to the browser helper while it is subscribed (LG-009).
+/// Serves processed frames to the browser helper while it is subscribed.
 /// Frames leave only as JPEG in Mach messages to a helper whose code signature matches
 /// Locked Gaze's own team; nothing is stored, and nothing is encoded without a subscriber.
 final class BrowserFeed: @unchecked Sendable {
