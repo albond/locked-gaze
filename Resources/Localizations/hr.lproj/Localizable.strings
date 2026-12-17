@@ -51,15 +51,10 @@
 "Show Source Cameras" = "Prikaži izvorne kamere";
 "Mode" = "Način rada";
 
-/* What's New, permission window, About */
+/* Permission window, About */
 "Apple M%@ or a newer chip" = "Apple M%@ ili noviji čip";
 "Locked Gaze requires %@. This Mac has: %@." = "Locked Gaze zahtijeva %@. Ovaj Mac ima: %@.";
-"Away wherever you switch modes" = "“Pauza” svugdje gdje mijenjate način rada";
-"Choose Away in the menu, the Mode and Camera panel, the widget or Control Center. If a microphone is in use, Locked Gaze reminds you to mute it in the call." = "Odaberite “Pauza” kroz izbornik, prozor “Način rada i kamera”, widget ili Kontrolni centar. Ako se mikrofon koristi, Locked Gaze podsjetit će vas da ga isključite u pozivu.";
 "Natural Eye Movements" = "Prirodni pokreti očiju";
-"Choose it in Settings: your gaze stays on the camera but now and then moves a little, as people's eyes do, just below the camera or along a line of text. Settings can also show Browser mode." = "Odaberite ovu opciju u postavkama: vaš pogled ostaje na kameri, ali se povremeno malo pomakne, kao i kod svih ljudi – malo ispod kamere ili duž retka teksta. U postavkama možete prikazati i način rada “Preglednik”.";
-"Kept only in memory" = "Čuva se samo u memoriji";
-"The Away avatar is never saved and is gone when you quit Locked Gaze. During Away, your call receives it like your live video." = "Avatar za pauzu nikad se ne sprema na disk i nestaje kad zatvorite Locked Gaze. U načinu rada “Pauza” drugi ga u pozivu primaju kao i vaš video uživo.";
 "Private by design" = "Privatnost od samog početka";
 "Cancel" = "Odustani";
 "Check Again" = "Provjeri ponovno";
@@ -76,12 +71,6 @@
 "Open github.com/albond/locked-gaze in your browser" = "Otvori github.com/albond/locked-gaze u pregledniku";
 "Follow Locked Gaze on GitHub" = "Prati Locked Gaze na GitHubu";
 "Made for Mac by albond" = "Za Mac izradio albond";
-
-/* What's New window */
-"What's New" = "Što je novo";
-"Locked Gaze %@" = "Locked Gaze %@";
-"Continue" = "Nastavi";
-"What's New in Locked Gaze" = "Što je novo u aplikaciji Locked Gaze";
 
 /* Settings */
 "Settings" = "Postavke";
@@ -247,4 +236,3 @@
 "Locked Gaze did not see you blink. Choose Away again, look at the dot and blink once." = "Locked Gaze nije vidio treptaj. Ponovno odaberite “Pauza”, pogledajte točku i trepnite jednom.";
 "The camera stopped sending frames. Choose Away again." = "Kamera je prestala slati slike. Ponovno odaberite “Pauza”.";
 "Choose Away once to see it here" = "Odaberite “Pauza” jednom da biste je vidjeli ovdje";
-"Choose Away when you step away, look at the dot in the middle of the screen and blink once. The call sees your avatar while your camera rests. Choose Pass-through or Locked Gaze to come back." = "Kad odlazite, odaberite “Pauza”, pogledajte točku na sredini zaslona i trepnite jednom. Drugi u pozivu vide vaš avatar dok se vaša kamera odmara. Za povratak odaberite “Izvornik” ili “Locked Gaze”.";

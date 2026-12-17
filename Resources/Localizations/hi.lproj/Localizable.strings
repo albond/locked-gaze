@@ -51,15 +51,10 @@
 "Show Source Cameras" = "सोर्स कैमरे दिखाएँ";
 "Mode" = "मोड";
 
-/* What's New, permission window, About */
+/* Permission window, About */
 "Apple M%@ or a newer chip" = "Apple M%@ या उससे नई चिप";
 "Locked Gaze requires %@. This Mac has: %@." = "Locked Gaze के लिए यह ज़रूरी है: %@। इस Mac की चिप: %@।";
-"Away wherever you switch modes" = "जहाँ भी मोड बदलें, वहीं “ब्रेक”";
-"Choose Away in the menu, the Mode and Camera panel, the widget or Control Center. If a microphone is in use, Locked Gaze reminds you to mute it in the call." = "मेन्यू, “मोड और कैमरा” पैनल, विजेट या कंट्रोल सेंटर में “ब्रेक” चुनें। अगर माइक्रोफ़ोन इस्तेमाल में है, तो Locked Gaze आपको उसे कॉल में म्यूट करने की याद दिलाता है।";
 "Natural Eye Movements" = "आँखों की स्वाभाविक हरकत";
-"Choose it in Settings: your gaze stays on the camera but now and then moves a little, as people's eyes do, just below the camera or along a line of text. Settings can also show Browser mode." = "इसे सेटिंग में चुनें: आपकी नज़र कैमरे पर रहती है, लेकिन असली आँखों की तरह बीच-बीच में कैमरे के ठीक नीचे या टेक्स्ट की लाइन के साथ थोड़ी हिलती है। सेटिंग से ब्राउज़र मोड भी दिखाया जा सकता है।";
-"Kept only in memory" = "सिर्फ़ मेमरी में रहता है";
-"The Away avatar is never saved and is gone when you quit Locked Gaze. During Away, your call receives it like your live video." = "ब्रेक अवतार कभी सहेजा नहीं जाता और Locked Gaze बंद करने पर मिट जाता है। “ब्रेक” के दौरान यह आपके लाइव वीडियो की तरह ही कॉल में जाता है।";
 "Private by design" = "गोपनीयता को ध्यान में रखकर बनाया गया";
 "Cancel" = "रद्द करें";
 "Check Again" = "फिर जाँचें";
@@ -76,12 +71,6 @@
 "Open github.com/albond/locked-gaze in your browser" = "github.com/albond/locked-gaze को ब्राउज़र में खोलें";
 "Follow Locked Gaze on GitHub" = "GitHub पर Locked Gaze को फ़ॉलो करें";
 "Made for Mac by albond" = "albond ने Mac के लिए बनाया";
-
-/* What's New window */
-"What's New" = "क्या नया है";
-"Locked Gaze %@" = "Locked Gaze %@";
-"Continue" = "जारी रखें";
-"What's New in Locked Gaze" = "Locked Gaze में क्या नया है";
 
 /* Settings */
 "Settings" = "सेटिंग";
@@ -247,4 +236,3 @@
 "Locked Gaze did not see you blink. Choose Away again, look at the dot and blink once." = "Locked Gaze को पलक झपकना नहीं दिखा। “ब्रेक” दोबारा चुनें, बिंदु को देखें और एक बार पलक झपकाएँ।";
 "The camera stopped sending frames. Choose Away again." = "कैमरे से तस्वीर आनी बंद हो गई। “ब्रेक” दोबारा चुनें।";
 "Choose Away once to see it here" = "इसे यहाँ देखने के लिए एक बार “ब्रेक” चुनें";
-"Choose Away when you step away, look at the dot in the middle of the screen and blink once. The call sees your avatar while your camera rests. Choose Pass-through or Locked Gaze to come back." = "दूर जाते समय “ब्रेक” चुनें, स्क्रीन के बीच में बिंदु को देखें और एक बार पलक झपकाएँ। जब तक आपका कैमरा आराम करता है, कॉल में आपका अवतार दिखता है। वापस आने पर “मूल” या “Locked Gaze” चुनें।";

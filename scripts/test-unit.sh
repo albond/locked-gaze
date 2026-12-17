@@ -21,6 +21,8 @@ suite LifecycleTests -parse-as-library $core/GazeError.swift $core/CameraLifecyc
 suite GazeModeTests -parse-as-library $core/GazeError.swift $core/CameraLifecycle.swift $core/GazeMode.swift $core/GazeModeController.swift
 suite StartupRetryTests -parse-as-library $core/GazeError.swift $core/StartupRetry.swift Sources/Shared/CameraContract.swift
 suite ControlStateTests $core/GazeMode.swift Sources/ControlSupport/ControlStateStore.swift
+suite CameraReturnTests -parse-as-library $core/CameraReturn.swift
+suite ConnectionGlitchTests $core/PixelCopy.swift $core/ConnectionGlitch.swift
 suite PreviewFeedTests $core/PixelCopy.swift $core/PreviewFeed.swift
 suite SourceCameraMenuTests $core/GazeError.swift $core/CameraSelection.swift Sources/App/SourceCameraMenu.swift
 suite ModePanelTests $core/GazeError.swift $core/GazeMode.swift $core/CameraSelection.swift Sources/Shared/CameraContract.swift Sources/App/ModePanel.swift

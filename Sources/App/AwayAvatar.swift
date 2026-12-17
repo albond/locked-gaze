@@ -31,8 +31,10 @@ struct AwaySettings {
     /// Lash band above the drawn lid and the softening of its edge, in eye-patch pixels.
     var blinkLash: Float = 2
     var blinkFeather: Float = 1.5
-    /// Frames of the fade between the live picture and Away.
+    /// Frames of the fade from the live picture into Away.
     var fadeFrames = 12
+    /// The way back to the live picture.
+    var glitch = ConnectionGlitch.Settings()
 }
 
 /// The two frames Away is made from, with their 68 face points (136 floats each).

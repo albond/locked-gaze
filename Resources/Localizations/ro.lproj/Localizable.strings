@@ -51,15 +51,10 @@
 "Show Source Cameras" = "Afișați camerele sursă";
 "Mode" = "Mod";
 
-/* What's New, permission window, About */
+/* Permission window, About */
 "Apple M%@ or a newer chip" = "un cip Apple M%@ sau mai nou";
 "Locked Gaze requires %@. This Mac has: %@." = "Locked Gaze necesită %@. Acest Mac are: %@.";
-"Away wherever you switch modes" = "„Absență” oriunde schimbați modul";
-"Choose Away in the menu, the Mode and Camera panel, the widget or Control Center. If a microphone is in use, Locked Gaze reminds you to mute it in the call." = "Alegeți „Absență” din meniu, din panoul „Mod și cameră”, din widget sau din Centru de control. Dacă un microfon este în uz, Locked Gaze vă amintește să îl dezactivați în apel.";
 "Natural Eye Movements" = "Mișcări naturale ale ochilor";
-"Choose it in Settings: your gaze stays on the camera but now and then moves a little, as people's eyes do, just below the camera or along a line of text. Settings can also show Browser mode." = "Alegeți această opțiune în Configurări: privirea rămâne spre cameră, dar din când în când se mișcă puțin, ca a oricui, chiar sub cameră sau de-a lungul unui rând de text. Din Configurări puteți afișa și modul Browser.";
-"Kept only in memory" = "Doar în memorie";
-"The Away avatar is never saved and is gone when you quit Locked Gaze. During Away, your call receives it like your live video." = "Avatarul de absență nu se salvează niciodată și dispare când închideți Locked Gaze. În „Absență”, apelul îl primește la fel ca pe imaginea dvs. în direct.";
 "Private by design" = "Intimitate din start";
 "Cancel" = "Anulați";
 "Check Again" = "Verificați din nou";
@@ -76,12 +71,6 @@
 "Open github.com/albond/locked-gaze in your browser" = "Deschideți github.com/albond/locked-gaze în browser";
 "Follow Locked Gaze on GitHub" = "Urmăriți Locked Gaze pe GitHub";
 "Made for Mac by albond" = "Creat pentru Mac de albond";
-
-/* What's New window */
-"What's New" = "Noutăți";
-"Locked Gaze %@" = "Locked Gaze %@";
-"Continue" = "Continuați";
-"What's New in Locked Gaze" = "Noutăți în Locked Gaze";
 
 /* Settings */
 "Settings" = "Configurări";
@@ -247,4 +236,3 @@
 "Locked Gaze did not see you blink. Choose Away again, look at the dot and blink once." = "Locked Gaze nu v-a văzut clipind. Alegeți din nou „Absență”, priviți punctul și clipiți o dată.";
 "The camera stopped sending frames. Choose Away again." = "Camera nu mai trimite imagini. Alegeți din nou „Absență”.";
 "Choose Away once to see it here" = "Alegeți o dată „Absență” pentru a o vedea aici";
-"Choose Away when you step away, look at the dot in the middle of the screen and blink once. The call sees your avatar while your camera rests. Choose Pass-through or Locked Gaze to come back." = "Alegeți „Absență” când plecați, priviți punctul din mijlocul ecranului și clipiți o dată. În apel se vede avatarul dvs., cât timp camera se odihnește. Alegeți „Original” sau „Locked Gaze” pentru a reveni.";

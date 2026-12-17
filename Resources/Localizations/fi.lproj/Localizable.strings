@@ -51,15 +51,10 @@
 "Show Source Cameras" = "Näytä lähdekamerat";
 "Mode" = "Tila";
 
-/* What's New, permission window, About */
+/* Permission window, About */
 "Apple M%@ or a newer chip" = "Apple M%@ tai uudempi siru";
 "Locked Gaze requires %@. This Mac has: %@." = "Locked Gazen vaatimus: %@. Tämän Macin siru: %@.";
-"Away wherever you switch modes" = "”Tauko” kaikkialla, missä vaihdat tilaa";
-"Choose Away in the menu, the Mode and Camera panel, the widget or Control Center. If a microphone is in use, Locked Gaze reminds you to mute it in the call." = "Valitse ”Tauko” täältä: valikko, ”Tila ja kamera” -paneeli, widgetti tai Ohjauskeskus. Jos mikrofoni on käytössä, Locked Gaze muistuttaa mykistämään sen puhelussa.";
 "Natural Eye Movements" = "Luonnolliset silmänliikkeet";
-"Choose it in Settings: your gaze stays on the camera but now and then moves a little, as people's eyes do, just below the camera or along a line of text. Settings can also show Browser mode." = "Valitse tämä asetuksista: katseesi pysyy kamerassa mutta liikahtaa välillä hieman, kuten silmät liikkuvat, aivan kameran alle tai tekstiriviä pitkin. Asetuksista saa näkyviin myös tilan ”Selain”.";
-"Kept only in memory" = "Vain muistissa";
-"The Away avatar is never saved and is gone when you quit Locked Gaze. During Away, your call receives it like your live video." = "Taukoavataria ei koskaan tallenneta, ja se katoaa, kun lopetat Locked Gazen. Kun ”Tauko” on käytössä, puhelu vastaanottaa avatarin kuten livevideosi.";
 "Private by design" = "Suunniteltu suojaamaan yksityisyyttäsi";
 "Cancel" = "Kumoa";
 "Check Again" = "Tarkista uudelleen";
@@ -76,12 +71,6 @@
 "Open github.com/albond/locked-gaze in your browser" = "Avaa github.com/albond/locked-gaze selaimessa";
 "Follow Locked Gaze on GitHub" = "Seuraa Locked Gazea GitHubissa";
 "Made for Mac by albond" = "Tehnyt Macille: albond";
-
-/* What's New window */
-"What's New" = "Uutta";
-"Locked Gaze %@" = "Locked Gaze %@";
-"Continue" = "Jatka";
-"What's New in Locked Gaze" = "Uutta Locked Gazessa";
 
 /* Settings */
 "Settings" = "Asetukset";
@@ -247,4 +236,3 @@
 "Locked Gaze did not see you blink. Choose Away again, look at the dot and blink once." = "Locked Gaze ei havainnut silmänräpäystä. Valitse ”Tauko” uudelleen, katso pistettä ja räpäytä silmiäsi kerran.";
 "The camera stopped sending frames. Choose Away again." = "Kamera lakkasi lähettämästä kuvaa. Valitse ”Tauko” uudelleen.";
 "Choose Away once to see it here" = "Valitse ”Tauko” kerran, niin näet sen tässä";
-"Choose Away when you step away, look at the dot in the middle of the screen and blink once. The call sees your avatar while your camera rests. Choose Pass-through or Locked Gaze to come back." = "Kun poistut, valitse ”Tauko”, katso näytön keskellä olevaa pistettä ja räpäytä silmiäsi kerran. Muut puhelussa näkevät avatarisi ja kamerasi lepää. Palaa valitsemalla ”Suora” tai ”Locked Gaze”.";

@@ -22,7 +22,7 @@ enum PixelCopy {
     }
 
     /// Writes `from` blended toward `toward` by `weight` (0 keeps `from`, 1 gives `toward`) into
-    /// `target`, all 32BGRA of one size; strides may differ. Used for Away crossfades.
+    /// `target`, all 32BGRA of one size; strides may differ. Used for the fade into Away.
     static func blendBGRA(_ from: CVPixelBuffer, toward: CVPixelBuffer, weight: Float, into target: CVPixelBuffer) -> Bool {
         let width = CVPixelBufferGetWidth(target), height = CVPixelBufferGetHeight(target)
         guard [from, toward, target].allSatisfy({ CVPixelBufferGetWidth($0) == width && CVPixelBufferGetHeight($0) == height

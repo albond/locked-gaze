@@ -51,15 +51,10 @@
 "Show Source Cameras" = "Pokaż kamery źródłowe";
 "Mode" = "Tryb";
 
-/* What's New, permission window, About */
+/* Permission window, About */
 "Apple M%@ or a newer chip" = "Apple M%@ lub nowszy czip";
 "Locked Gaze requires %@. This Mac has: %@." = "Wymagania Locked Gaze: %@. Ten Mac ma: %@.";
-"Away wherever you switch modes" = "„Przerwa” wszędzie tam, gdzie przełączasz tryby";
-"Choose Away in the menu, the Mode and Camera panel, the widget or Control Center. If a microphone is in use, Locked Gaze reminds you to mute it in the call." = "Wybierz „Przerwa” przez menu, panel „Tryb i kamera”, widżet lub Centrum sterowania. Jeśli mikrofon jest używany, Locked Gaze przypomni o wyciszeniu go w rozmowie.";
 "Natural Eye Movements" = "Naturalne ruchy oczu";
-"Choose it in Settings: your gaze stays on the camera but now and then moves a little, as people's eyes do, just below the camera or along a line of text. Settings can also show Browser mode." = "Wybierz tę opcję w ustawieniach: Twój wzrok pozostaje na kamerze, ale od czasu do czasu lekko się przesuwa, jak to u ludzi – tuż pod kamerę lub wzdłuż wiersza tekstu. W ustawieniach możesz też włączyć pokazywanie trybu „Przeglądarka”.";
-"Kept only in memory" = "Przechowywany tylko w pamięci";
-"The Away avatar is never saved and is gone when you quit Locked Gaze. During Away, your call receives it like your live video." = "Awatar na przerwę nigdy nie jest zapisywany na dysku i znika po zakończeniu Locked Gaze. W trybie „Przerwa” uczestnicy rozmowy otrzymują go tak jak Twój obraz na żywo.";
 "Private by design" = "Prywatność od podstaw";
 "Cancel" = "Anuluj";
 "Check Again" = "Sprawdź ponownie";
@@ -76,12 +71,6 @@
 "Open github.com/albond/locked-gaze in your browser" = "Otwórz github.com/albond/locked-gaze w przeglądarce";
 "Follow Locked Gaze on GitHub" = "Obserwuj Locked Gaze na GitHub";
 "Made for Mac by albond" = "Stworzone dla Maca przez albond";
-
-/* What's New window */
-"What's New" = "Co nowego";
-"Locked Gaze %@" = "Locked Gaze %@";
-"Continue" = "Dalej";
-"What's New in Locked Gaze" = "Co nowego w Locked Gaze";
 
 /* Settings */
 "Settings" = "Ustawienia";
@@ -247,4 +236,3 @@
 "Locked Gaze did not see you blink. Choose Away again, look at the dot and blink once." = "Locked Gaze nie zauważył mrugnięcia. Wybierz ponownie „Przerwa”, spójrz na kropkę i mrugnij raz.";
 "The camera stopped sending frames. Choose Away again." = "Kamera przestała wysyłać obraz. Wybierz ponownie „Przerwa”.";
 "Choose Away once to see it here" = "Wybierz raz „Przerwa”, aby zobaczyć ją tutaj";
-"Choose Away when you step away, look at the dot in the middle of the screen and blink once. The call sees your avatar while your camera rests. Choose Pass-through or Locked Gaze to come back." = "Gdy odchodzisz, wybierz „Przerwa”, spójrz na kropkę na środku ekranu i mrugnij raz. Uczestnicy rozmowy widzą Twój awatar, a kamera odpoczywa. Aby wrócić, wybierz „Oryginał” lub „Locked Gaze”.";

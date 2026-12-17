@@ -51,15 +51,10 @@
 "Show Source Cameras" = "Hiển thị các camera nguồn";
 "Mode" = "Chế độ";
 
-/* What's New, permission window, About */
+/* Permission window, About */
 "Apple M%@ or a newer chip" = "Apple M%@ hoặc chip mới hơn";
 "Locked Gaze requires %@. This Mac has: %@." = "Locked Gaze yêu cầu %@. Máy Mac này có: %@.";
-"Away wherever you switch modes" = "“Vắng mặt” ở mọi nơi bạn chuyển chế độ";
-"Choose Away in the menu, the Mode and Camera panel, the widget or Control Center. If a microphone is in use, Locked Gaze reminds you to mute it in the call." = "Chọn “Vắng mặt” trong menu, bảng “Chế độ và camera”, widget hoặc Trung tâm điều khiển. Nếu micrô đang được sử dụng, Locked Gaze sẽ nhắc bạn tắt tiếng micrô trong cuộc gọi.";
 "Natural Eye Movements" = "Chuyển động mắt tự nhiên";
-"Choose it in Settings: your gaze stays on the camera but now and then moves a little, as people's eyes do, just below the camera or along a line of text. Settings can also show Browser mode." = "Chọn mục này trong “Cài đặt”: ánh mắt của bạn vẫn hướng vào camera nhưng thỉnh thoảng di chuyển một chút như mắt người thật, ngay bên dưới camera hoặc dọc theo một dòng chữ. Trong “Cài đặt”, bạn cũng có thể hiển thị chế độ “Trình duyệt”.";
-"Kept only in memory" = "Chỉ lưu trong bộ nhớ tạm";
-"The Away avatar is never saved and is gone when you quit Locked Gaze. During Away, your call receives it like your live video." = "Avatar Vắng mặt không bao giờ được lưu và sẽ biến mất khi bạn thoát Locked Gaze. Trong chế độ “Vắng mặt”, cuộc gọi nhận avatar giống như video trực tiếp của bạn.";
 "Private by design" = "Được thiết kế để bảo vệ quyền riêng tư";
 "Cancel" = "Hủy";
 "Check Again" = "Kiểm tra lại";
@@ -76,12 +71,6 @@
 "Open github.com/albond/locked-gaze in your browser" = "Mở github.com/albond/locked-gaze trong trình duyệt của bạn";
 "Follow Locked Gaze on GitHub" = "Theo dõi Locked Gaze trên GitHub";
 "Made for Mac by albond" = "albond tạo ra cho máy Mac";
-
-/* What's New window */
-"What's New" = "Tính năng mới";
-"Locked Gaze %@" = "Locked Gaze %@";
-"Continue" = "Tiếp tục";
-"What's New in Locked Gaze" = "Tính năng mới trong Locked Gaze";
 
 /* Settings */
 "Settings" = "Cài đặt";
@@ -247,4 +236,3 @@
 "Locked Gaze did not see you blink. Choose Away again, look at the dot and blink once." = "Locked Gaze không thấy bạn chớp mắt. Hãy chọn lại “Vắng mặt”, nhìn vào chấm và chớp mắt một lần.";
 "The camera stopped sending frames. Choose Away again." = "Camera đã ngừng gửi hình ảnh. Hãy chọn lại “Vắng mặt”.";
 "Choose Away once to see it here" = "Chọn “Vắng mặt” một lần để xem tại đây";
-"Choose Away when you step away, look at the dot in the middle of the screen and blink once. The call sees your avatar while your camera rests. Choose Pass-through or Locked Gaze to come back." = "Chọn “Vắng mặt” khi bạn rời đi, nhìn vào chấm ở giữa màn hình và chớp mắt một lần. Những người trong cuộc gọi thấy avatar của bạn trong khi camera của bạn nghỉ. Chọn “Gốc” hoặc “Locked Gaze” để quay lại.";

@@ -51,15 +51,10 @@
 "Show Source Cameras" = "הצגת מצלמות המקור";
 "Mode" = "מצב";
 
-/* What's New, permission window, About */
+/* Permission window, About */
 "Apple M%@ or a newer chip" = "שבב Apple M%@ או חדש יותר";
 "Locked Gaze requires %@. This Mac has: %@." = "כדי להשתמש ב-Locked Gaze נדרש %@. השבב ב-Mac הזה: %@.";
-"Away wherever you switch modes" = "״הפסקה״ בכל מקום שבו מחליפים מצב";
-"Choose Away in the menu, the Mode and Camera panel, the widget or Control Center. If a microphone is in use, Locked Gaze reminds you to mute it in the call." = "אפשר לבחור ״הפסקה״ בתפריט, בחלונית ״מצב ומצלמה״, בווידג׳ט או במרכז הבקרה. אם המיקרופון בשימוש, Locked Gaze יזכיר לך להשתיק אותו בשיחה.";
 "Natural Eye Movements" = "תנועות עיניים טבעיות";
-"Choose it in Settings: your gaze stays on the camera but now and then moves a little, as people's eyes do, just below the camera or along a line of text. Settings can also show Browser mode." = "אפשר לבחור באפשרות זו בהגדרות: המבט שלך נשאר על המצלמה, אבל מדי פעם זז מעט, כמו אצל אנשים, אל מתחת למצלמה או לאורך שורת טקסט. בהגדרות אפשר גם להציג את מצב הדפדפן.";
-"Kept only in memory" = "נשמר בזיכרון בלבד";
-"The Away avatar is never saved and is gone when you quit Locked Gaze. During Away, your call receives it like your live video." = "אווטאר ההפסקה לעולם אינו נשמר, והוא נמחק ביציאה מ-Locked Gaze. במצב ״הפסקה״, השיחה מקבלת אותו כמו את הווידאו החי שלך.";
 "Private by design" = "פרטיות כבר מהתכנון";
 "Cancel" = "ביטול";
 "Check Again" = "בדיקה חוזרת";
@@ -76,12 +71,6 @@
 "Open github.com/albond/locked-gaze in your browser" = "פתיחת github.com/albond/locked-gaze בדפדפן";
 "Follow Locked Gaze on GitHub" = "מעקב אחר Locked Gaze ב-GitHub";
 "Made for Mac by albond" = "נוצר עבור Mac על ידי albond";
-
-/* What's New window */
-"What's New" = "מה חדש";
-"Locked Gaze %@" = "Locked Gaze %@";
-"Continue" = "המשך";
-"What's New in Locked Gaze" = "מה חדש ב-Locked Gaze";
 
 /* Settings */
 "Settings" = "הגדרות";
@@ -247,4 +236,3 @@
 "Locked Gaze did not see you blink. Choose Away again, look at the dot and blink once." = "Locked Gaze לא זיהה מצמוץ. יש לבחור שוב ״הפסקה״, להביט בנקודה ולמצמץ פעם אחת.";
 "The camera stopped sending frames. Choose Away again." = "המצלמה הפסיקה לשלוח תמונה. יש לבחור שוב ״הפסקה״.";
 "Choose Away once to see it here" = "יש לבחור ״הפסקה״ פעם אחת כדי לראות אותה כאן";
-"Choose Away when you step away, look at the dot in the middle of the screen and blink once. The call sees your avatar while your camera rests. Choose Pass-through or Locked Gaze to come back." = "כשצריך להתרחק, יש לבחור ״הפסקה״, להביט בנקודה שבמרכז המסך ולמצמץ פעם אחת. משתתפי השיחה יראו את האווטאר שלך בזמן שהמצלמה נחה. כדי לחזור, יש לבחור ״מקורי״ או ״Locked Gaze״.";

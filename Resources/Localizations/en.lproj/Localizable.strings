@@ -50,15 +50,10 @@
 "Show Source Cameras" = "Show Source Cameras";
 "Mode" = "Mode";
 
-/* What's New, permission window, About */
+/* Permission window, About */
 "Apple M%@ or a newer chip" = "Apple M%@ or a newer chip";
 "Locked Gaze requires %@. This Mac has: %@." = "Locked Gaze requires %@. This Mac has: %@.";
-"Away wherever you switch modes" = "Away wherever you switch modes";
-"Choose Away in the menu, the Mode and Camera panel, the widget or Control Center. If a microphone is in use, Locked Gaze reminds you to mute it in the call." = "Choose Away in the menu, the Mode and Camera panel, the widget or Control Center. If a microphone is in use, Locked Gaze reminds you to mute it in the call.";
 "Natural Eye Movements" = "Natural Eye Movements";
-"Choose it in Settings: your gaze stays on the camera but now and then moves a little, as people's eyes do, just below the camera or along a line of text. Settings can also show Browser mode." = "Choose it in Settings: your gaze stays on the camera but now and then moves a little, as people's eyes do, just below the camera or along a line of text. Settings can also show Browser mode.";
-"Kept only in memory" = "Kept only in memory";
-"The Away avatar is never saved and is gone when you quit Locked Gaze. During Away, your call receives it like your live video." = "The Away avatar is never saved and is gone when you quit Locked Gaze. During Away, your call receives it like your live video.";
 "Private by design" = "Private by design";
 "Cancel" = "Cancel";
 "Check Again" = "Check Again";
@@ -75,12 +70,6 @@
 "Open github.com/albond/locked-gaze in your browser" = "Open github.com/albond/locked-gaze in your browser";
 "Follow Locked Gaze on GitHub" = "Follow Locked Gaze on GitHub";
 "Made for Mac by albond" = "Made for Mac by albond";
-
-/* What's New window */
-"What's New" = "What's New";
-"Locked Gaze %@" = "Locked Gaze %@";
-"Continue" = "Continue";
-"What's New in Locked Gaze" = "What's New in Locked Gaze";
 
 /* Settings */
 "Settings" = "Settings";
@@ -246,4 +235,3 @@
 "Locked Gaze did not see you blink. Choose Away again, look at the dot and blink once." = "Locked Gaze did not see you blink. Choose Away again, look at the dot and blink once.";
 "The camera stopped sending frames. Choose Away again." = "The camera stopped sending frames. Choose Away again.";
 "Choose Away once to see it here" = "Choose Away once to see it here";
-"Choose Away when you step away, look at the dot in the middle of the screen and blink once. The call sees your avatar while your camera rests. Choose Pass-through or Locked Gaze to come back." = "Choose Away when you step away, look at the dot in the middle of the screen and blink once. The call sees your avatar while your camera rests. Choose Pass-through or Locked Gaze to come back.";

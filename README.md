@@ -20,7 +20,7 @@
   <a href="#download-for-mac"><img src="https://img.shields.io/badge/macOS-14%2B-000?logo=apple&amp;logoColor=white&amp;style=flat-square" alt="macOS 14 or later"></a>
   <a href="#download-for-mac"><img src="https://img.shields.io/badge/Apple_Silicon-M2_or_newer-555?logo=apple&amp;logoColor=white&amp;style=flat-square" alt="Apple Silicon M2 or newer; see requirements"></a>
   <a href="https://developer.apple.com/documentation/swiftui"><img src="https://img.shields.io/badge/SwiftUI-%2B%20AppKit-1F6FEB?style=flat-square" alt="SwiftUI and AppKit"></a>
-  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/Source-1.3.0-E57B4F?style=flat-square" alt="Source version 1.3.0 — see what's new"></a>
+  <a href="CHANGELOG.md"><img src="https://img.shields.io/badge/Source-1.3.1-E57B4F?style=flat-square" alt="Source version 1.3.1 — see what's new"></a>
 </p>
 <p align="center">
   <a href="#your-conversation-your-mac"><img src="https://img.shields.io/badge/Processing-On--device-2EA043?style=flat-square" alt="On-device processing"></a>
@@ -68,7 +68,7 @@ Pick a webcam as the source, or use your iPhone through Continuity Camera. **Pre
   <img width="92%" src="Resources/Screenshots/readme/02-away.jpg" alt="Preview window in Away: the camera view on the left shows her turned to the side; on the right her avatar faces the camera.">
 </p>
 
-Choose **Away**, look at the dot in the middle of the screen and blink once. Your Mac makes an avatar from that one picture, so it looks like you do right now. It breathes, blinks, now and then tilts its head, and nods a little while somebody speaks in the call. Choose another mode to come back with a smooth crossfade.
+Choose **Away**, look at the dot in the middle of the screen and blink once. Your Mac makes an avatar from that one picture, so it looks like you do right now. It breathes, blinks, now and then tilts its head, and nods a little while somebody speaks in the call. Choose another mode to come back.
 
 The avatar lives only in memory and is gone when you quit. To nod along, Locked Gaze follows how loud the sound on your Mac is, on macOS 14.2 or later and only during Away; macOS asks you first. The sound is never recorded, and your microphone is not used.
 
@@ -113,7 +113,7 @@ Locked Gaze is available **free on the Mac App Store**, ready to use with everyt
 
 Requires **macOS 14 Sonoma or later** and an **Apple M2 or newer chip**, including base, Pro, Max, and Ultra models. Camera access and approval of the Locked Gaze camera extension are required.
 
-[What's new in 1.3.0](CHANGELOG.md#130): the Away avatar, natural eye movements and 37 languages. The source version badge refers to this repository; the App Store page shows the version currently available to download.
+[What's new in 1.3.1](CHANGELOG.md#131): a reliable return from Away. [New in 1.3.0](CHANGELOG.md#130): the Away avatar, natural eye movements and 37 languages. The source version badge refers to this repository; the App Store page shows the version currently available to download.
 
 The source edition here includes the native application and model interface specifications. Model weights are not included; building a working gaze-correction app requires compatible models supplied separately. [Give the project a star](https://github.com/albond/locked-gaze) to follow it.
 

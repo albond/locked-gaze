@@ -51,15 +51,10 @@
 "Show Source Cameras" = "소스 카메라 보기";
 "Mode" = "모드";
 
-/* What's New, permission window, About */
+/* Permission window, About */
 "Apple M%@ or a newer chip" = "Apple M%@ 이상의 칩";
 "Locked Gaze requires %@. This Mac has: %@." = "Locked Gaze 사용에 필요한 사양: %@. 이 Mac의 칩: %@.";
-"Away wherever you switch modes" = "모드를 전환하는 모든 곳에서 ‘자리 비움’ 사용";
-"Choose Away in the menu, the Mode and Camera panel, the widget or Control Center. If a microphone is in use, Locked Gaze reminds you to mute it in the call." = "메뉴, ‘모드 및 카메라’ 패널, 위젯 또는 제어 센터에서 ‘자리 비움’을 선택하십시오. 마이크가 사용 중이면 Locked Gaze가 통화에서 마이크 소리를 끄도록 알려 줍니다.";
 "Natural Eye Movements" = "자연스러운 눈 움직임";
-"Choose it in Settings: your gaze stays on the camera but now and then moves a little, as people's eyes do, just below the camera or along a line of text. Settings can also show Browser mode." = "설정에서 선택하십시오. 시선은 카메라에 머무르면서 사람의 눈이 그렇듯 가끔 카메라 바로 아래나 글줄을 따라 조금씩 움직입니다. 설정에서 브라우저 모드를 표시할 수도 있습니다.";
-"Kept only in memory" = "메모리에만 보관";
-"The Away avatar is never saved and is gone when you quit Locked Gaze. During Away, your call receives it like your live video." = "자리 비움 아바타는 저장되지 않으며 Locked Gaze를 종료하면 사라집니다. ‘자리 비움’ 중에는 아바타가 실시간 비디오와 똑같이 통화에 전송됩니다.";
 "Private by design" = "개인정보를 보호하는 설계";
 "Cancel" = "취소";
 "Check Again" = "다시 확인";
@@ -76,12 +71,6 @@
 "Open github.com/albond/locked-gaze in your browser" = "브라우저에서 github.com/albond/locked-gaze 열기";
 "Follow Locked Gaze on GitHub" = "GitHub에서 Locked Gaze 팔로우";
 "Made for Mac by albond" = "albond가 Mac용으로 제작";
-
-/* What's New window */
-"What's New" = "새로운 기능";
-"Locked Gaze %@" = "Locked Gaze %@";
-"Continue" = "계속";
-"What's New in Locked Gaze" = "Locked Gaze의 새로운 기능";
 
 /* Settings */
 "Settings" = "설정";
@@ -247,4 +236,3 @@
 "Locked Gaze did not see you blink. Choose Away again, look at the dot and blink once." = "Locked Gaze가 눈 깜박임을 확인하지 못했습니다. ‘자리 비움’을 다시 선택하고 점을 바라보며 눈을 한 번 깜박이십시오.";
 "The camera stopped sending frames. Choose Away again." = "카메라에서 더 이상 영상이 전송되지 않습니다. ‘자리 비움’을 다시 선택하십시오.";
 "Choose Away once to see it here" = "여기에서 보려면 ‘자리 비움’을 한 번 선택하십시오";
-"Choose Away when you step away, look at the dot in the middle of the screen and blink once. The call sees your avatar while your camera rests. Choose Pass-through or Locked Gaze to come back." = "자리를 비울 때 ‘자리 비움’을 선택하고 화면 가운데의 점을 바라보며 눈을 한 번 깜박이십시오. 카메라가 쉬는 동안 상대방에게 내 아바타가 보입니다. 돌아오면 ‘원본’ 또는 ‘Locked Gaze’를 선택하십시오.";

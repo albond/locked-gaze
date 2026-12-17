@@ -41,26 +41,6 @@ enum AppStoreLinks {
     static let writeReview = URL(string: "macappstore://apps.apple.com/app/id\(appID)?action=write-review")!
 }
 
-/// Highlights of this version for What's New.
-enum ReleaseNotes {
-    struct Item { let symbol: String; let title: String; let detail: String }
-    static let items = [
-        Item(symbol: "figure.walk", title: String(localized: "Away"),
-             detail: String(localized: "Choose Away when you step away, look at the dot in the middle of the screen and blink once. The call sees your avatar while your camera rests. Choose Pass-through or Locked Gaze to come back.")),
-        Item(symbol: "switch.2", title: String(localized: "Away wherever you switch modes"),
-             detail: String(localized: "Choose Away in the menu, the Mode and Camera panel, the widget or Control Center. If a microphone is in use, Locked Gaze reminds you to mute it in the call.")),
-        Item(symbol: "eye", title: String(localized: "Natural Eye Movements"),
-             detail: String(localized: "Choose it in Settings: your gaze stays on the camera but now and then moves a little, as people's eyes do, just below the camera or along a line of text. Settings can also show Browser mode.")),
-        Item(symbol: "lock.shield", title: String(localized: "Kept only in memory"),
-             detail: String(localized: "The Away avatar is never saved and is gone when you quit Locked Gaze. During Away, your call receives it like your live video.")),
-    ]
-    /// Once after an update; never on a first install or after a downgrade.
-    static func shouldShow(lastLaunched: String?, current: String, launchedBefore: Bool) -> Bool {
-        guard let lastLaunched else { return launchedBefore }
-        return current.compare(lastLaunched, options: .numeric) == .orderedDescending
-    }
-}
-
 enum MenuIcon {
     /// Off: outlined iris. Pass-through: outlined iris with a pupil. Locked Gaze: filled iris.
     /// Browser: an iris drawn as a small globe. Away: the walking figure, without the eye.

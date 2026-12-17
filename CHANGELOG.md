@@ -1,5 +1,11 @@
 # What's New
 
+## 1.3.1
+
+- Coming back from Away is reliable: Locked Gaze connects your camera anew and waits for it if it needs a moment, for example after your Mac slept. Your avatar stays in the call meanwhile. If the camera does not come back, it is turned off again.
+- The way back from Away now looks like a short connection drop instead of a crossfade, so it no longer shows that you sit in a different place than your avatar.
+- The What's New window no longer opens after an update.
+
 ## 1.3.0
 
 - Locked Gaze speaks your language: the app, its controls and the Safari and Chrome extensions come in 37 languages and follow the language of your Mac. The translations are machine-made; corrections are welcome.

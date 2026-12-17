@@ -51,15 +51,10 @@
 "Show Source Cameras" = "إظهار الكاميرات المصدر";
 "Mode" = "الوضع";
 
-/* What's New, permission window, About */
+/* Permission window, About */
 "Apple M%@ or a newer chip" = "شريحة Apple M%@ أو أحدث";
 "Locked Gaze requires %@. This Mac has: %@." = "يتطلب Locked Gaze ما يلي: %@. الشريحة في هذا الـ Mac: %@.";
-"Away wherever you switch modes" = "وضع “استراحة” أينما تبدّل الأوضاع";
-"Choose Away in the menu, the Mode and Camera panel, the widget or Control Center. If a microphone is in use, Locked Gaze reminds you to mute it in the call." = "اختر “استراحة” من القائمة أو لوحة “الوضع والكاميرا” أو الأداة أو مركز التحكم. إذا كان الميكروفون قيد الاستخدام، فسيذكّرك Locked Gaze بكتم صوته في المكالمة.";
 "Natural Eye Movements" = "حركات عين طبيعية";
-"Choose it in Settings: your gaze stays on the camera but now and then moves a little, as people's eyes do, just below the camera or along a line of text. Settings can also show Browser mode." = "اختر هذا الخيار من الإعدادات: يبقى نظرك على الكاميرا، لكنه يتحرك قليلاً من حين لآخر كما تفعل عيون الناس، أسفل الكاميرا مباشرةً أو على امتداد سطر من النص. يمكن أيضًا إظهار وضع المتصفح من الإعدادات.";
-"Kept only in memory" = "محفوظ في الذاكرة فقط";
-"The Away avatar is never saved and is gone when you quit Locked Gaze. During Away, your call receives it like your live video." = "لا يُحفظ أفاتار الاستراحة أبدًا، ويختفي عند إنهاء Locked Gaze. أثناء وضع “استراحة”، تستقبله المكالمة مثل الفيديو المباشر.";
 "Private by design" = "الخصوصية أساس التصميم";
 "Cancel" = "إلغاء";
 "Check Again" = "إعادة التحقق";
@@ -76,12 +71,6 @@
 "Open github.com/albond/locked-gaze in your browser" = "فتح github.com/albond/locked-gaze في المتصفح";
 "Follow Locked Gaze on GitHub" = "متابعة Locked Gaze على GitHub";
 "Made for Mac by albond" = "صُمم لأجهزة Mac بواسطة albond";
-
-/* What's New window */
-"What's New" = "ما الجديد";
-"Locked Gaze %@" = "Locked Gaze %@";
-"Continue" = "متابعة";
-"What's New in Locked Gaze" = "ما الجديد في Locked Gaze";
 
 /* Settings */
 "Settings" = "الإعدادات";
@@ -247,4 +236,3 @@
 "Locked Gaze did not see you blink. Choose Away again, look at the dot and blink once." = "لم يلاحظ Locked Gaze أنك رمشت. اختر “استراحة” مرة أخرى وانظر إلى النقطة وارمش مرة واحدة.";
 "The camera stopped sending frames. Choose Away again." = "توقفت الكاميرا عن إرسال الصور. اختر “استراحة” مرة أخرى.";
 "Choose Away once to see it here" = "اختر “استراحة” مرة واحدة لرؤيتها هنا";
-"Choose Away when you step away, look at the dot in the middle of the screen and blink once. The call sees your avatar while your camera rests. Choose Pass-through or Locked Gaze to come back." = "اختر “استراحة” عندما تبتعد، ثم انظر إلى النقطة في منتصف الشاشة وارمش مرة واحدة. سيرى المشاركون في المكالمة الأفاتار بينما ترتاح الكاميرا. اختر “الأصلي” أو “Locked Gaze” عند العودة.";

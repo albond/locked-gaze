@@ -51,15 +51,10 @@
 "Show Source Cameras" = "显示源摄像头";
 "Mode" = "模式";
 
-/* What's New, permission window, About */
+/* Permission window, About */
 "Apple M%@ or a newer chip" = "Apple M%@ 或更新的芯片";
 "Locked Gaze requires %@. This Mac has: %@." = "Locked Gaze 需要 %@。这台 Mac 的芯片：%@。";
-"Away wherever you switch modes" = "在任何切换模式的地方都能使用“暂离”";
-"Choose Away in the menu, the Mode and Camera panel, the widget or Control Center. If a microphone is in use, Locked Gaze reminds you to mute it in the call." = "在菜单、“模式与摄像头”面板、小组件或控制中心中选取“暂离”。如果麦克风正在使用中，Locked Gaze 会提醒你在通话中静音。";
 "Natural Eye Movements" = "自然的眼部动作";
-"Choose it in Settings: your gaze stays on the camera but now and then moves a little, as people's eyes do, just below the camera or along a line of text. Settings can also show Browser mode." = "可在设置中选取：你的目光会停留在摄像头上，但会像人眼一样偶尔轻微移动，看向摄像头稍下方或沿着一行文字移动。你还可以在设置中显示浏览器模式。";
-"Kept only in memory" = "仅保留在内存中";
-"The Away avatar is never saved and is gone when you quit Locked Gaze. During Away, your call receives it like your live video." = "暂离虚拟形象绝不会被存储，退出 Locked Gaze 后即会消失。“暂离”期间，通话会像接收实时视频一样接收它。";
 "Private by design" = "为保护隐私而设计";
 "Cancel" = "取消";
 "Check Again" = "再次检查";
@@ -76,12 +71,6 @@
 "Open github.com/albond/locked-gaze in your browser" = "在浏览器中打开 github.com/albond/locked-gaze";
 "Follow Locked Gaze on GitHub" = "在 GitHub 上关注 Locked Gaze";
 "Made for Mac by albond" = "由 albond 专为 Mac 打造";
-
-/* What's New window */
-"What's New" = "新功能";
-"Locked Gaze %@" = "Locked Gaze %@";
-"Continue" = "继续";
-"What's New in Locked Gaze" = "Locked Gaze 的新功能";
 
 /* Settings */
 "Settings" = "设置";
@@ -247,4 +236,3 @@
 "Locked Gaze did not see you blink. Choose Away again, look at the dot and blink once." = "Locked Gaze 未检测到你眨眼。请重新选取“暂离”，看着圆点并眨一次眼。";
 "The camera stopped sending frames. Choose Away again." = "摄像头已停止发送画面。请重新选取“暂离”。";
 "Choose Away once to see it here" = "选取一次“暂离”即可在此查看";
-"Choose Away when you step away, look at the dot in the middle of the screen and blink once. The call sees your avatar while your camera rests. Choose Pass-through or Locked Gaze to come back." = "离开时选取“暂离”，看着屏幕中央的圆点并眨一次眼。摄像头休息期间，通话中的其他人会看到你的虚拟形象。回来后，选取“原始画面”或“Locked Gaze”。";

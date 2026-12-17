@@ -9,9 +9,9 @@
 	<key>CFBundleName</key>
 	<string>Locked Gaze Browser Helper</string>
 	<key>CFBundleShortVersionString</key>
-	<string>1.3.0</string>
+	<string>1.3.1</string>
 	<key>CFBundleVersion</key>
-	<string>47</string>
+	<string>49</string>
 	<key>LGAppGroup</key>
 	<string>$(TeamIdentifierPrefix)local.lockedgaze.app</string>
 </dict>

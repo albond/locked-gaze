@@ -51,15 +51,10 @@
 "Show Source Cameras" = "Vis kildekameraer";
 "Mode" = "Modus";
 
-/* What's New, permission window, About */
+/* Permission window, About */
 "Apple M%@ or a newer chip" = "Apple M%@ eller en nyere chip";
 "Locked Gaze requires %@. This Mac has: %@." = "Locked Gaze krever %@. Denne Macen har: %@.";
-"Away wherever you switch modes" = "«Pause» overalt der du bytter modus";
-"Choose Away in the menu, the Mode and Camera panel, the widget or Control Center. If a microphone is in use, Locked Gaze reminds you to mute it in the call." = "Velg «Pause» i menyen, panelet «Modus og kamera», widgeten eller Kontrollsenter. Hvis en mikrofon er i bruk, minner Locked Gaze deg på å slå den av i samtalen.";
 "Natural Eye Movements" = "Naturlige øyebevegelser";
-"Choose it in Settings: your gaze stays on the camera but now and then moves a little, as people's eyes do, just below the camera or along a line of text. Settings can also show Browser mode." = "Velg det i «Innstillinger»: Blikket blir på kameraet, men beveger seg litt nå og da, slik øyne gjør, rett under kameraet eller langs en tekstlinje. I «Innstillinger» kan du også vise modusen «Nettleser».";
-"Kept only in memory" = "Finnes bare i minnet";
-"The Away avatar is never saved and is gone when you quit Locked Gaze. During Away, your call receives it like your live video." = "Pauseavataren lagres aldri og forsvinner når du avslutter Locked Gaze. Under «Pause» mottar samtalen den på samme måte som direktevideoen din.";
 "Private by design" = "Laget for å beskytte personvernet";
 "Cancel" = "Avbryt";
 "Check Again" = "Kontroller på nytt";
@@ -76,12 +71,6 @@
 "Open github.com/albond/locked-gaze in your browser" = "Åpne github.com/albond/locked-gaze i nettleseren";
 "Follow Locked Gaze on GitHub" = "Følg Locked Gaze på GitHub";
 "Made for Mac by albond" = "Laget for Mac av albond";
-
-/* What's New window */
-"What's New" = "Nytt";
-"Locked Gaze %@" = "Locked Gaze %@";
-"Continue" = "Fortsett";
-"What's New in Locked Gaze" = "Nytt i Locked Gaze";
 
 /* Settings */
 "Settings" = "Innstillinger";
@@ -247,4 +236,3 @@
 "Locked Gaze did not see you blink. Choose Away again, look at the dot and blink once." = "Locked Gaze så ikke at du blunket. Velg «Pause» på nytt, se på prikken og blunk én gang.";
 "The camera stopped sending frames. Choose Away again." = "Kameraet sluttet å sende bilder. Velg «Pause» på nytt.";
 "Choose Away once to see it here" = "Velg «Pause» én gang for å se den her";
-"Choose Away when you step away, look at the dot in the middle of the screen and blink once. The call sees your avatar while your camera rests. Choose Pass-through or Locked Gaze to come back." = "Velg «Pause» når du går fra skjermen, se på prikken midt på skjermen og blunk én gang. De andre i samtalen ser avataren din mens kameraet hviler. Velg «Original» eller «Locked Gaze» for å komme tilbake.";

@@ -56,7 +56,7 @@ final class GazeModeController {
         guard !awayChanging else { throw GazeError.message(String(localized: "The camera is changing state. Try again in a moment.")) }
         if mode == .away { return try await startAway() }
         if away && browsing {
-            // Back to Browser fades into the live picture; any other mode ends Away at once.
+            // Back to Browser waits for the live picture; any other mode ends Away at once.
             if mode == .browser {
                 awayChanging = true; onChange?()
                 defer { awayChanging = false; onChange?() }

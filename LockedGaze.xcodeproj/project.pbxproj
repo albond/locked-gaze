@@ -358,17 +358,6 @@
 			<key>lastKnownFileType</key>
 			<string>sourcecode.swift</string>
 		</dict>
-		<key>3FD2EF1C423471ECC041F1FF</key>
-		<dict>
-			<key>isa</key>
-			<string>PBXFileReference</string>
-			<key>path</key>
-			<string>Sources/App/WhatsNewWindow.swift</string>
-			<key>sourceTree</key>
-			<string>&lt;group&gt;</string>
-			<key>lastKnownFileType</key>
-			<string>sourcecode.swift</string>
-		</dict>
 		<key>AF086B9EDF5D21B7535C7202</key>
 		<dict>
 			<key>isa</key>
@@ -534,12 +523,34 @@
 			<key>lastKnownFileType</key>
 			<string>sourcecode.swift</string>
 		</dict>
+		<key>05E129CB9F447D7DCFF299B5</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>path</key>
+			<string>Sources/Core/CameraReturn.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+		</dict>
 		<key>45793160F525BC71776FB449</key>
 		<dict>
 			<key>isa</key>
 			<string>PBXFileReference</string>
 			<key>path</key>
 			<string>Sources/Core/CameraSelection.swift</string>
+			<key>sourceTree</key>
+			<string>&lt;group&gt;</string>
+			<key>lastKnownFileType</key>
+			<string>sourcecode.swift</string>
+		</dict>
+		<key>ED69016BF0F4C2E9033A73F0</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXFileReference</string>
+			<key>path</key>
+			<string>Sources/Core/ConnectionGlitch.swift</string>
 			<key>sourceTree</key>
 			<string>&lt;group&gt;</string>
 			<key>lastKnownFileType</key>
@@ -2000,7 +2011,6 @@
 				<string>A0F20A5905DB785DE1FFC52C</string>
 				<string>78ABCD10088A115A98C848C2</string>
 				<string>E26D999A86947B67F4844FA6</string>
-				<string>3FD2EF1C423471ECC041F1FF</string>
 				<string>AF086B9EDF5D21B7535C7202</string>
 				<string>B845ED89CD9AC39BF93F5089</string>
 				<string>DAFA1937FD6E9F63BC50A99F</string>
@@ -2016,7 +2026,9 @@
 				<string>F7AC0278E11CFEA2B46C9BC0</string>
 				<string>4B324CCB000D3A0BEEA02CE8</string>
 				<string>49D65FB831A4BEEC3B82DC07</string>
+				<string>05E129CB9F447D7DCFF299B5</string>
 				<string>45793160F525BC71776FB449</string>
+				<string>ED69016BF0F4C2E9033A73F0</string>
 				<string>295F831CF5309F9359F2D1A8</string>
 				<string>863BA2AAD440A3718DDF8CDA</string>
 				<string>ECA09BEED71AD8FC5EAF5BDF</string>
@@ -2295,13 +2307,6 @@
 			<key>fileRef</key>
 			<string>E26D999A86947B67F4844FA6</string>
 		</dict>
-		<key>09F4F72A66159EE0D5F10284</key>
-		<dict>
-			<key>isa</key>
-			<string>PBXBuildFile</string>
-			<key>fileRef</key>
-			<string>3FD2EF1C423471ECC041F1FF</string>
-		</dict>
 		<key>884EA16F46192369BE17EE08</key>
 		<dict>
 			<key>isa</key>
@@ -2365,12 +2370,26 @@
 			<key>fileRef</key>
 			<string>49D65FB831A4BEEC3B82DC07</string>
 		</dict>
+		<key>438115060239D67267FBF463</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+			<key>fileRef</key>
+			<string>05E129CB9F447D7DCFF299B5</string>
+		</dict>
 		<key>0FD377C41B7FE943180DFF78</key>
 		<dict>
 			<key>isa</key>
 			<string>PBXBuildFile</string>
 			<key>fileRef</key>
 			<string>45793160F525BC71776FB449</string>
+		</dict>
+		<key>3DBA9A12F34C1465D03CFCFB</key>
+		<dict>
+			<key>isa</key>
+			<string>PBXBuildFile</string>
+			<key>fileRef</key>
+			<string>ED69016BF0F4C2E9033A73F0</string>
 		</dict>
 		<key>44B3B82CD64EEA31B6E6A52F</key>
 		<dict>
@@ -2515,7 +2534,6 @@
 				<string>D017671ACA2CD874E6F167A7</string>
 				<string>7C4B237A7482EC317CFA7F18</string>
 				<string>1D374634814F22C287F61CCF</string>
-				<string>09F4F72A66159EE0D5F10284</string>
 				<string>884EA16F46192369BE17EE08</string>
 				<string>84D7599723D81DF62FBBD877</string>
 				<string>522386694E8F67E9CB44E135</string>
@@ -2525,7 +2543,9 @@
 				<string>BFE0E78A30AC69AB7083EED3</string>
 				<string>7039C79789E51AEDFCF7C296</string>
 				<string>2DC6CED889C2C000245C6096</string>
+				<string>438115060239D67267FBF463</string>
 				<string>0FD377C41B7FE943180DFF78</string>
+				<string>3DBA9A12F34C1465D03CFCFB</string>
 				<string>44B3B82CD64EEA31B6E6A52F</string>
 				<string>78058CE2BCAC0EA461A25B7D</string>
 				<string>82070004DAB4C3A1AF843F74</string>

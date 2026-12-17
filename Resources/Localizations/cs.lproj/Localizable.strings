@@ -51,15 +51,10 @@
 "Show Source Cameras" = "Zobrazit zdrojové kamery";
 "Mode" = "Režim";
 
-/* What's New, permission window, About */
+/* Permission window, About */
 "Apple M%@ or a newer chip" = "Apple M%@ nebo novější čip";
 "Locked Gaze requires %@. This Mac has: %@." = "Locked Gaze vyžaduje %@. Tento Mac má: %@.";
-"Away wherever you switch modes" = "„Přestávka“ všude, kde přepínáte režimy";
-"Choose Away in the menu, the Mode and Camera panel, the widget or Control Center. If a microphone is in use, Locked Gaze reminds you to mute it in the call." = "Vyberte „Přestávka“ v nabídce, na panelu „Režim a kamera“, ve widgetu nebo přes Ovládací centrum. Pokud se používá mikrofon, Locked Gaze vám připomene, abyste ho v hovoru ztlumili.";
 "Natural Eye Movements" = "Přirozené pohyby očí";
-"Choose it in Settings: your gaze stays on the camera but now and then moves a little, as people's eyes do, just below the camera or along a line of text. Settings can also show Browser mode." = "Vyberte tuto volbu v nastavení: váš pohled zůstane na kameře, ale občas se trochu pohne, jak to lidské oči dělají – těsně pod kameru nebo podél řádku textu. V nastavení lze také zobrazit režim „Prohlížeč“.";
-"Kept only in memory" = "Uchovává se jen v paměti";
-"The Away avatar is never saved and is gone when you quit Locked Gaze. During Away, your call receives it like your live video." = "Avatar na přestávku se nikdy neukládá na disk a po ukončení Locked Gaze zmizí. V režimu „Přestávka“ ho ostatní v hovoru dostávají stejně jako vaše živé video.";
 "Private by design" = "Soukromí od základu";
 "Cancel" = "Zrušit";
 "Check Again" = "Zkontrolovat znovu";
@@ -76,12 +71,6 @@
 "Open github.com/albond/locked-gaze in your browser" = "Otevřít github.com/albond/locked-gaze v prohlížeči";
 "Follow Locked Gaze on GitHub" = "Sledovat Locked Gaze na GitHubu";
 "Made for Mac by albond" = "Pro Mac vytvořil albond";
-
-/* What's New window */
-"What's New" = "Co je nového";
-"Locked Gaze %@" = "Locked Gaze %@";
-"Continue" = "Pokračovat";
-"What's New in Locked Gaze" = "Co je nového v Locked Gaze";
 
 /* Settings */
 "Settings" = "Nastavení";
@@ -247,4 +236,3 @@
 "Locked Gaze did not see you blink. Choose Away again, look at the dot and blink once." = "Locked Gaze nezaznamenal mrknutí. Vyberte „Přestávka“ znovu, podívejte se na tečku a jednou mrkněte.";
 "The camera stopped sending frames. Choose Away again." = "Kamera přestala posílat snímky. Vyberte „Přestávka“ znovu.";
 "Choose Away once to see it here" = "Chcete-li avatar vidět zde, vyberte jednou „Přestávka“";
-"Choose Away when you step away, look at the dot in the middle of the screen and blink once. The call sees your avatar while your camera rests. Choose Pass-through or Locked Gaze to come back." = "Když odcházíte, vyberte „Přestávka“, podívejte se na tečku uprostřed obrazovky a jednou mrkněte. Ostatní v hovoru uvidí váš avatar a kamera bude odpočívat. Vrátíte se výběrem „Originál“ nebo „Locked Gaze“.";

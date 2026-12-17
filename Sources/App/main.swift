@@ -28,7 +28,6 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
         set { UserDefaults.standard.set(newValue, forKey: "browserModeEnabled"); refresh() }
     }
     private let settings = SettingsWindow()
-    private let whatsNew = WhatsNewWindow()
     private var selectedCameraID: String? { UserDefaults.standard.string(forKey: "sourceCameraID") }
     private let previewFeed = PreviewFeed(width: CameraContract.width, height: CameraContract.height)
     /// Frames for the browser extensions. Open in every mode but Off; it encodes
@@ -236,9 +235,7 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
                 }
             }
         }
-        let launchedBefore = GazeControlState.hasPublishedState
         refresh()
-        showWhatsNewAfterUpdate(launchedBefore: launchedBefore)
         // Browser needs no camera until a site asks, so it is restored at launch; the camera
         // modes start Off.
         if UserDefaults.standard.string(forKey: "restoredMode") == GazeMode.browser.rawValue {
@@ -417,15 +414,6 @@ final class AppDelegate: NSObject, NSApplicationDelegate, NSMenuDelegate {
     }
     @objc private func showSettings() { syncSettings(); settings.show() }
     @objc private func rateApp() { NSWorkspace.shared.open(AppStoreLinks.writeReview) }
-    private func showWhatsNewAfterUpdate(launchedBefore: Bool) {
-        let version = Bundle.main.object(forInfoDictionaryKey: "CFBundleShortVersionString") as? String ?? ""
-        let defaults = UserDefaults.standard
-        if ReleaseNotes.shouldShow(lastLaunched: defaults.string(forKey: "lastLaunchedVersion"), current: version,
-                                   launchedBefore: launchedBefore) {
-            whatsNew.show(version: version)
-        }
-        defaults.set(version, forKey: "lastLaunchedVersion")
-    }
     private var currentPresentation: CameraPresentation {
         CameraPresentation(state: state, correcting: modes.correcting, browsing: modes.browsing, away: modes.away,
                            awayChanging: modes.awayChanging || preview.model.makingAway, closing: terminating)

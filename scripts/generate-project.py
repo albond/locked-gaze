@@ -119,7 +119,7 @@ directory=root/'LockedGaze.xcodeproj';directory.mkdir(exist_ok=True)
 (directory/'project.pbxproj').write_bytes(plistlib.dumps(dict(archiveVersion='1',classes={},objectVersion='56',objects=objects,rootObject=project),sort_keys=False))
 # The camera extension keeps its own version: macOS replaces an installed extension whenever it
 # changes. Change it only when installed Macs must receive a new extension.
-versions={'APPL':('1.3.0','47'),'SYSX':('1.0.1','15')}
+versions={'APPL':('1.3.1','49'),'SYSX':('1.0.1','15')}
 for filename,identifier,kind in [('App-Info.plist','local.lockedgaze.app','APPL'),('Camera-Info.plist','local.lockedgaze.app.camera','SYSX')]:
     info=dict(CFBundleIdentifier='$(PRODUCT_BUNDLE_IDENTIFIER)',CFBundleExecutable='$(EXECUTABLE_NAME)',CFBundleDevelopmentRegion='en',CFBundleName='Locked Gaze',CFBundleDisplayName='Locked Gaze',CFBundlePackageType=kind,CFBundleVersion=versions[kind][1],CFBundleShortVersionString=versions[kind][0],LSMinimumSystemVersion='$(MACOSX_DEPLOYMENT_TARGET)',NSSystemExtensionUsageDescription='Locked Gaze supplies processed video to other camera apps.')
     if kind=="APPL":info.update(LSApplicationCategoryType="public.app-category.photography",ITSAppUsesNonExemptEncryption=False,CFBundleIconFile="AppIcon",LGAppGroup="$(TeamIdentifierPrefix)local.lockedgaze.app",LSUIElement=True,NSCameraUsageDescription='Locked Gaze uses your camera to correct your gaze in video calls. All processing happens on this Mac.',NSAudioCaptureUsageDescription='Locked Gaze listens for speech in your call so that your Away avatar can nod along. The sound is never recorded and never leaves this Mac.',NSCameraUseContinuityCameraDeviceType=True,NSHighResolutionCapable=True)

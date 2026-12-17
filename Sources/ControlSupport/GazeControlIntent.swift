@@ -26,10 +26,6 @@ enum GazeControlState {
     }
     /// Device management blocks the virtual camera, so Pass-through and Locked Gaze cannot run.
     static var virtualCameraBlocked: Bool { store?.virtualCameraBlocked ?? false }
-    /// True once a host since 1.0.1 has launched on this Mac; read it before the first publish.
-    static var hasPublishedState: Bool {
-        store.map { FileManager.default.fileExists(atPath: $0.url.path) } ?? false
-    }
     @MainActor static var setMode: ((GazeMode) async throws -> Void)?
     @MainActor static var showPanel: (() -> Void)?
     @MainActor static func publish(_ mode: GazeMode, virtualCameraBlocked: Bool = false) {

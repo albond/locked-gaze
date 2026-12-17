@@ -51,15 +51,10 @@
 "Show Source Cameras" = "Toon broncamera’s";
 "Mode" = "Modus";
 
-/* What's New, permission window, About */
+/* Permission window, About */
 "Apple M%@ or a newer chip" = "een Apple M%@-chip of nieuwer";
 "Locked Gaze requires %@. This Mac has: %@." = "Locked Gaze vereist %@. Deze Mac heeft: %@.";
-"Away wherever you switch modes" = "‘Afwezig’, overal waar je van modus wisselt";
-"Choose Away in the menu, the Mode and Camera panel, the widget or Control Center. If a microphone is in use, Locked Gaze reminds you to mute it in the call." = "Kies ‘Afwezig’ in het menu, het paneel ‘Modus en camera’, de widget of het bedieningspaneel. Als een microfoon in gebruik is, herinnert Locked Gaze je eraan die in het gesprek uit te schakelen.";
 "Natural Eye Movements" = "Natuurlijke oogbewegingen";
-"Choose it in Settings: your gaze stays on the camera but now and then moves a little, as people's eyes do, just below the camera or along a line of text. Settings can also show Browser mode." = "Kies dit in Instellingen: je blik blijft op de camera gericht, maar beweegt af en toe een beetje, zoals bij iedereen, net onder de camera of langs een regel tekst. In Instellingen kun je ook de Browser-modus tonen.";
-"Kept only in memory" = "Alleen in het geheugen";
-"The Away avatar is never saved and is gone when you quit Locked Gaze. During Away, your call receives it like your live video." = "De afwezigheidsavatar wordt nooit bewaard en verdwijnt als je Locked Gaze stopt. Tijdens ‘Afwezig’ komt de avatar in het gesprek binnen zoals je livevideo.";
 "Private by design" = "Privacy als uitgangspunt";
 "Cancel" = "Annuleer";
 "Check Again" = "Controleer opnieuw";
@@ -76,12 +71,6 @@
 "Open github.com/albond/locked-gaze in your browser" = "Open github.com/albond/locked-gaze in je browser";
 "Follow Locked Gaze on GitHub" = "Volg Locked Gaze op GitHub";
 "Made for Mac by albond" = "Gemaakt voor de Mac door albond";
-
-/* What's New window */
-"What's New" = "Wat is er nieuw?";
-"Locked Gaze %@" = "Locked Gaze %@";
-"Continue" = "Ga door";
-"What's New in Locked Gaze" = "Wat is er nieuw in Locked Gaze?";
 
 /* Settings */
 "Settings" = "Instellingen";
@@ -247,4 +236,3 @@
 "Locked Gaze did not see you blink. Choose Away again, look at the dot and blink once." = "Locked Gaze heeft je niet zien knipperen. Kies opnieuw ‘Afwezig’, kijk naar de stip en knipper één keer met je ogen.";
 "The camera stopped sending frames. Choose Away again." = "De camera stuurt geen beeld meer. Kies opnieuw ‘Afwezig’.";
 "Choose Away once to see it here" = "Kies één keer ‘Afwezig’ om dit hier te zien";
-"Choose Away when you step away, look at the dot in the middle of the screen and blink once. The call sees your avatar while your camera rests. Choose Pass-through or Locked Gaze to come back." = "Kies ‘Afwezig’ als je even weggaat, kijk naar de stip in het midden van het scherm en knipper één keer met je ogen. In het gesprek is je avatar te zien terwijl je camera rust. Kies ‘Origineel’ of ‘Locked Gaze’ om terug te komen.";

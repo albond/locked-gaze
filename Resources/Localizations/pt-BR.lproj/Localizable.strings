@@ -51,15 +51,10 @@
 "Show Source Cameras" = "Mostrar câmeras de origem";
 "Mode" = "Modo";
 
-/* What's New, permission window, About */
+/* Permission window, About */
 "Apple M%@ or a newer chip" = "um chip Apple M%@ ou posterior";
 "Locked Gaze requires %@. This Mac has: %@." = "O Locked Gaze requer %@. Este Mac tem: %@.";
-"Away wherever you switch modes" = "“Ausência” onde quer que você troque de modo";
-"Choose Away in the menu, the Mode and Camera panel, the widget or Control Center. If a microphone is in use, Locked Gaze reminds you to mute it in the call." = "Escolha “Ausência” no menu, no painel “Modo e Câmera”, no widget ou na Central de Controle. Se um microfone estiver em uso, o Locked Gaze lembra você de silenciá-lo na chamada.";
 "Natural Eye Movements" = "Movimentos Naturais dos Olhos";
-"Choose it in Settings: your gaze stays on the camera but now and then moves a little, as people's eyes do, just below the camera or along a line of text. Settings can also show Browser mode." = "Escolha essa opção em Ajustes: seu olhar continua na câmera, mas de vez em quando se move um pouco, como o de qualquer pessoa, logo abaixo da câmera ou ao longo de uma linha de texto. Em Ajustes, também é possível mostrar o modo Navegador.";
-"Kept only in memory" = "Somente na memória";
-"The Away avatar is never saved and is gone when you quit Locked Gaze. During Away, your call receives it like your live video." = "O avatar de ausência nunca é salvo e desaparece quando você encerra o Locked Gaze. Em “Ausência”, a chamada o recebe como se fosse seu vídeo ao vivo.";
 "Private by design" = "Privacidade desde o início";
 "Cancel" = "Cancelar";
 "Check Again" = "Verificar Novamente";
@@ -76,12 +71,6 @@
 "Open github.com/albond/locked-gaze in your browser" = "Abrir github.com/albond/locked-gaze no navegador";
 "Follow Locked Gaze on GitHub" = "Seguir o Locked Gaze no GitHub";
 "Made for Mac by albond" = "Feito para Mac por albond";
-
-/* What's New window */
-"What's New" = "Novidades";
-"Locked Gaze %@" = "Locked Gaze %@";
-"Continue" = "Continuar";
-"What's New in Locked Gaze" = "Novidades do Locked Gaze";
 
 /* Settings */
 "Settings" = "Ajustes";
@@ -247,4 +236,3 @@
 "Locked Gaze did not see you blink. Choose Away again, look at the dot and blink once." = "O Locked Gaze não viu você piscar. Escolha “Ausência” novamente, olhe para o ponto e pisque uma vez.";
 "The camera stopped sending frames. Choose Away again." = "A câmera parou de enviar imagens. Escolha “Ausência” novamente.";
 "Choose Away once to see it here" = "Escolha “Ausência” uma vez para vê-la aqui";
-"Choose Away when you step away, look at the dot in the middle of the screen and blink once. The call sees your avatar while your camera rests. Choose Pass-through or Locked Gaze to come back." = "Escolha “Ausência” quando se afastar, olhe para o ponto no centro da tela e pisque uma vez. A chamada mostra seu avatar enquanto a câmera descansa. Escolha “Original” ou “Locked Gaze” para voltar.";
